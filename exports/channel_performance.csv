@@ -1,0 +1,5 @@
+channel,txns,customers,net_spend,avg_txn_value,pct_of_txns
+Online App,17227,2250,36490812.89,2118.23,34.12
+Website,13730,2209,28676234.64,2088.58,27.19
+In-Store,12053,2145,25220920.48,2092.5,23.87
+Marketplace,7479,1977,16024330.99,2142.58,14.81

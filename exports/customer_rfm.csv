@@ -1,0 +1,2420 @@
+customer_id,recency_days,frequency,monetary,top_category,top_category_pct_of_spend,r_score,f_score,m_score,rfm_total_score,rfm_segment
+CUST02197,3,73,354503.94,Electronics,72.83,5,5,5,15,High-Value
+CUST02447,2,68,313045.91,Electronics,73.06,5,5,5,15,High-Value
+CUST01841,6,61,296795.26,Electronics,76.01,4,5,5,14,High-Value
+CUST00769,1,75,274002.66,Electronics,64.63,5,5,5,15,High-Value
+CUST00998,6,72,271265.06,Electronics,68.89,4,5,5,14,High-Value
+CUST02362,1,67,269866.5,Electronics,69.72,5,5,5,15,High-Value
+CUST01157,9,59,259699.78,Electronics,65.07,4,5,5,14,High-Value
+CUST00869,4,67,259192.88,Electronics,61.03,5,5,5,15,High-Value
+CUST01156,3,56,255418.69,Electronics,73.73,5,5,5,15,High-Value
+CUST02129,2,58,252849.2,Electronics,70.99,5,5,5,15,High-Value
+CUST02483,3,61,252335.12,Electronics,71.76,5,5,5,15,High-Value
+CUST01069,4,71,251874.61,Electronics,38.39,5,5,5,15,High-Value
+CUST00718,12,49,247798.63,Electronics,74.46,3,5,5,13,Frequent Buyer
+CUST02011,5,57,246355.91,Electronics,65.77,4,5,5,14,High-Value
+CUST02276,1,56,243844.87,Electronics,67.31,5,5,5,15,High-Value
+CUST01936,5,59,243350.65,Electronics,71.45,4,5,5,14,High-Value
+CUST00903,1,70,239893.4,Sports & Outdoors,27.59,5,5,5,15,High-Value
+CUST01911,1,74,234928.19,Home & Kitchen,36.27,5,5,5,15,High-Value
+CUST00429,3,55,233558.28,Electronics,62.41,5,5,5,15,High-Value
+CUST00350,2,70,232701.62,Electronics,44.4,5,5,5,15,High-Value
+CUST02458,4,61,231788.8,Electronics,67.91,5,5,5,15,High-Value
+CUST02147,1,58,230045.34,Electronics,65.63,5,5,5,15,High-Value
+CUST00628,10,47,226095.97,Electronics,75.32,3,5,5,13,Frequent Buyer
+CUST01315,3,54,225927.7,Electronics,72.13,5,5,5,15,High-Value
+CUST02242,6,79,222746.85,Apparel,52.86,4,5,5,14,High-Value
+CUST02217,1,61,222723.26,Electronics,64.3,5,5,5,15,High-Value
+CUST01949,6,61,222377.27,Home & Kitchen,40.43,4,5,5,14,High-Value
+CUST01567,4,65,220760.81,Sports & Outdoors,38.05,5,5,5,15,High-Value
+CUST02384,9,75,220292.22,Home & Kitchen,40.59,4,5,5,14,High-Value
+CUST01139,5,57,220147.05,Home & Kitchen,38.86,4,5,5,14,High-Value
+CUST00018,2,64,216649.7,Home & Kitchen,43.66,5,5,5,15,High-Value
+CUST01617,8,56,216579.63,Electronics,68.65,4,5,5,14,High-Value
+CUST01236,2,61,215853.4,Electronics,56.16,5,5,5,15,High-Value
+CUST00230,4,47,215120.31,Electronics,66.32,5,5,5,15,High-Value
+CUST00287,3,51,214899.29,Electronics,80.07,5,5,5,15,High-Value
+CUST00455,7,72,213200.4,Apparel,39.54,4,5,5,14,High-Value
+CUST00845,1,49,212000.99,Electronics,69.6,5,5,5,15,High-Value
+CUST01707,4,51,211821.12,Electronics,66.27,5,5,5,15,High-Value
+CUST01221,1,58,208578.12,Electronics,36.8,5,5,5,15,High-Value
+CUST00583,1,64,207446.62,Home & Kitchen,30.9,5,5,5,15,High-Value
+CUST00269,2,52,206101.63,Electronics,72.55,5,5,5,15,High-Value
+CUST01444,3,66,205458.86,Apparel,35.53,5,5,5,15,High-Value
+CUST00205,3,44,205235.59,Electronics,67.63,5,5,5,15,High-Value
+CUST01278,8,66,204876.38,Electronics,39.11,4,5,5,14,High-Value
+CUST01732,1,72,202599.16,Electronics,34.54,5,5,5,15,High-Value
+CUST00451,9,60,201484.13,Electronics,57.77,4,5,5,14,High-Value
+CUST02419,1,64,200732.12,Sports & Outdoors,26.88,5,5,5,15,High-Value
+CUST00176,1,58,198574.94,Electronics,67.09,5,5,5,15,High-Value
+CUST01230,3,57,196779.02,Electronics,37.77,5,5,5,15,High-Value
+CUST00775,6,62,195810.76,Electronics,41.67,4,5,5,14,High-Value
+CUST00098,1,67,195325.78,Electronics,39.62,5,5,5,15,High-Value
+CUST00723,4,55,194843.4,Electronics,45.36,5,5,5,15,High-Value
+CUST01660,3,44,194254.69,Electronics,72.72,5,5,5,15,High-Value
+CUST00744,1,49,193767.91,Electronics,66.7,5,5,5,15,High-Value
+CUST00921,2,52,192847.58,Electronics,71.28,5,5,5,15,High-Value
+CUST01743,12,66,192773.6,Apparel,47.96,3,5,5,13,Frequent Buyer
+CUST02216,5,65,192257.38,Electronics,48.61,4,5,5,14,High-Value
+CUST00123,2,59,190849.43,Home & Kitchen,52.32,5,5,5,15,High-Value
+CUST00404,17,65,190638.98,Home & Kitchen,50.3,3,5,5,13,Frequent Buyer
+CUST02046,2,69,190519.03,Home & Kitchen,43.81,5,5,5,15,High-Value
+CUST02390,16,64,190297.9,Electronics,53.87,3,5,5,13,Frequent Buyer
+CUST02119,6,57,190102.39,Home & Kitchen,47.36,4,5,5,14,High-Value
+CUST00742,4,61,189810.43,Home & Kitchen,57.17,4,5,5,14,High-Value
+CUST01624,3,60,189642.59,Electronics,35.77,5,5,5,15,High-Value
+CUST00519,3,58,189071.21,Electronics,65.0,5,5,5,15,High-Value
+CUST00741,2,54,189036.77,Sports & Outdoors,38.0,5,5,5,15,High-Value
+CUST02259,14,66,189029.11,Electronics,35.94,3,5,5,13,Frequent Buyer
+CUST02416,7,63,188473.1,Sports & Outdoors,38.36,4,5,5,14,High-Value
+CUST00337,5,76,188017.23,Electronics,35.84,4,5,5,14,High-Value
+CUST01341,5,38,187836.92,Electronics,68.08,4,5,5,14,High-Value
+CUST01926,3,60,187770.58,Electronics,47.11,5,5,5,15,High-Value
+CUST02351,2,43,187492.53,Electronics,54.84,5,5,5,15,High-Value
+CUST02286,22,76,185885.45,Electronics,41.98,2,5,5,12,Frequent Buyer
+CUST01568,4,45,185826.53,Electronics,54.11,5,5,5,15,High-Value
+CUST01386,5,71,185741.48,Apparel,43.02,4,5,5,14,High-Value
+CUST02385,12,50,185022.52,Electronics,56.84,3,5,5,13,Frequent Buyer
+CUST02038,6,52,184618.08,Electronics,54.65,4,5,5,14,High-Value
+CUST00415,4,65,184388.97,Electronics,43.96,4,5,5,14,High-Value
+CUST01170,1,52,184323.39,Home & Kitchen,44.62,5,5,5,15,High-Value
+CUST00413,3,42,183051.4,Electronics,82.06,5,5,5,15,High-Value
+CUST00140,23,49,182407.89,Electronics,53.33,2,5,5,12,Frequent Buyer
+CUST01244,6,64,180849.05,Apparel,34.77,4,5,5,14,High-Value
+CUST02349,8,47,180387.0,Home & Kitchen,40.32,4,5,5,14,High-Value
+CUST00005,2,51,179607.29,Home & Kitchen,43.77,5,5,5,15,High-Value
+CUST00561,7,39,179591.23,Electronics,70.82,4,5,5,14,High-Value
+CUST00513,6,44,179488.13,Electronics,51.76,4,5,5,14,High-Value
+CUST02152,2,59,179395.38,Home & Kitchen,44.16,5,5,5,15,High-Value
+CUST00525,7,56,179217.94,Electronics,63.08,4,5,5,14,High-Value
+CUST00555,8,47,178914.34,Electronics,59.22,4,5,5,14,High-Value
+CUST02118,10,51,178093.44,Electronics,61.28,4,5,5,14,High-Value
+CUST01894,2,72,178076.98,Electronics,34.92,5,5,5,15,High-Value
+CUST01473,9,59,176441.13,Apparel,30.66,4,5,5,14,High-Value
+CUST02210,8,56,176121.3,Electronics,59.79,4,5,5,14,High-Value
+CUST00449,20,69,175404.71,Electronics,36.74,3,5,5,13,Frequent Buyer
+CUST02493,5,56,175155.42,Electronics,46.07,4,5,5,14,High-Value
+CUST01253,3,58,175025.2,Apparel,38.55,5,5,5,15,High-Value
+CUST02340,6,46,174687.75,Electronics,65.78,4,5,5,14,High-Value
+CUST01764,8,73,174092.38,Electronics,37.53,4,5,5,14,High-Value
+CUST01364,5,64,171970.55,Electronics,33.02,4,5,5,14,High-Value
+CUST00389,14,64,171545.09,Apparel,46.62,3,5,5,13,Frequent Buyer
+CUST00733,2,62,171466.58,Electronics,35.59,5,5,5,15,High-Value
+CUST01433,3,60,171408.34,Home & Kitchen,50.35,5,5,5,15,High-Value
+CUST02060,6,68,171392.14,Electronics,35.15,4,5,5,14,High-Value
+CUST01902,3,62,170503.61,Electronics,40.18,5,5,5,15,High-Value
+CUST01205,2,62,169842.35,Electronics,33.49,5,5,5,15,High-Value
+CUST00028,2,47,169270.33,Electronics,63.25,5,5,5,15,High-Value
+CUST02233,1,52,168501.5,Home & Kitchen,51.41,5,5,5,15,High-Value
+CUST00872,1,64,168400.68,Electronics,42.59,5,5,5,15,High-Value
+CUST02122,2,59,168036.18,Apparel,35.92,5,5,5,15,High-Value
+CUST01810,1,63,167779.47,Electronics,38.24,5,5,5,15,High-Value
+CUST01908,9,63,167698.74,Electronics,32.97,4,5,5,14,High-Value
+CUST02157,12,51,167064.5,Electronics,46.56,3,5,5,13,Frequent Buyer
+CUST01456,2,70,166734.23,Electronics,35.3,5,5,5,15,High-Value
+CUST00732,1,57,166603.39,Home & Kitchen,37.28,5,5,5,15,High-Value
+CUST01642,1,42,166523.25,Electronics,66.15,5,5,5,15,High-Value
+CUST02201,6,52,165848.29,Home & Kitchen,50.75,4,5,5,14,High-Value
+CUST00728,5,45,164353.28,Electronics,37.24,4,5,5,14,High-Value
+CUST02296,12,63,164288.82,Electronics,28.08,3,5,5,13,Frequent Buyer
+CUST00259,7,60,163263.69,Electronics,49.22,4,5,5,14,High-Value
+CUST01408,1,61,163029.16,Electronics,38.13,5,5,5,15,High-Value
+CUST00650,6,51,162876.7,Electronics,49.35,4,5,5,14,High-Value
+CUST00164,10,50,162723.78,Home & Kitchen,43.46,4,5,5,14,High-Value
+CUST01994,6,61,162690.63,Apparel,41.39,4,5,5,14,High-Value
+CUST01685,11,55,161790.63,Electronics,39.73,3,5,5,13,Frequent Buyer
+CUST00129,3,65,161392.9,Electronics,42.54,5,5,5,15,High-Value
+CUST00290,1,59,161316.38,Apparel,38.66,5,5,5,15,High-Value
+CUST00273,2,53,161155.07,Electronics,36.05,5,5,5,15,High-Value
+CUST00069,1,57,160362.3,Electronics,40.52,5,5,5,15,High-Value
+CUST00620,2,57,159848.74,Apparel,39.96,5,5,5,15,High-Value
+CUST00362,15,52,159765.29,Sports & Outdoors,35.14,3,5,5,13,Frequent Buyer
+CUST00227,2,71,159546.18,Electronics,22.67,5,5,5,15,High-Value
+CUST01019,7,56,158853.89,Electronics,39.75,4,5,5,14,High-Value
+CUST02022,4,64,158690.7,Electronics,42.37,4,5,5,14,High-Value
+CUST02476,7,53,158206.27,Electronics,38.95,4,5,5,14,High-Value
+CUST00150,4,45,158039.48,Electronics,41.47,5,5,5,15,High-Value
+CUST02115,7,41,157906.98,Electronics,62.84,4,5,5,14,High-Value
+CUST02097,12,46,157649.78,Electronics,47.77,3,5,5,13,Frequent Buyer
+CUST01371,4,55,157565.04,Electronics,46.65,5,5,5,15,High-Value
+CUST00060,2,71,157449.64,Electronics,32.44,5,5,5,15,High-Value
+CUST01376,7,53,156982.36,Electronics,41.34,4,5,5,14,High-Value
+CUST01826,7,58,156220.93,Electronics,36.31,4,5,5,14,High-Value
+CUST00125,1,52,155781.5,Home & Kitchen,35.55,5,5,5,15,High-Value
+CUST01991,10,66,155514.01,Home & Kitchen,28.17,4,5,5,14,High-Value
+CUST02342,5,49,155142.46,Electronics,39.52,4,5,5,14,High-Value
+CUST01116,4,56,155016.17,Home & Kitchen,41.48,5,5,5,15,High-Value
+CUST00635,1,57,154731.13,Apparel,47.62,5,5,5,15,High-Value
+CUST00766,5,46,154644.65,Home & Kitchen,35.95,4,5,5,14,High-Value
+CUST01153,4,50,153908.81,Sports & Outdoors,35.0,5,5,5,15,High-Value
+CUST02350,3,55,153249.59,Home & Kitchen,36.62,5,5,5,15,High-Value
+CUST01519,11,40,152591.98,Electronics,79.26,3,5,5,13,Frequent Buyer
+CUST01726,4,59,152303.41,Electronics,30.27,5,5,5,15,High-Value
+CUST00155,2,57,152253.92,Home & Kitchen,65.45,5,5,5,15,High-Value
+CUST01491,3,53,151165.26,Electronics,42.95,5,5,5,15,High-Value
+CUST01402,1,48,150572.74,Home & Kitchen,57.59,5,5,5,15,High-Value
+CUST00768,9,56,150522.25,Electronics,53.22,4,5,5,14,High-Value
+CUST02229,4,46,149412.02,Electronics,51.72,5,5,5,15,High-Value
+CUST01356,4,51,149052.01,Electronics,38.03,5,5,5,15,High-Value
+CUST00435,2,64,148516.01,Electronics,46.77,5,5,5,15,High-Value
+CUST00590,3,49,148254.38,Sports & Outdoors,33.38,5,5,5,15,High-Value
+CUST01183,15,48,148086.66,Home & Kitchen,33.16,3,5,5,13,Frequent Buyer
+CUST02160,12,50,147747.68,Electronics,40.8,3,5,5,13,Frequent Buyer
+CUST00679,33,41,147574.17,Electronics,78.69,2,5,5,12,Frequent Buyer
+CUST02489,3,60,147293.9,Home & Kitchen,36.74,5,5,5,15,High-Value
+CUST01220,2,54,146730.62,Apparel,40.73,5,5,5,15,High-Value
+CUST01620,7,47,145816.98,Apparel,45.28,4,5,5,14,High-Value
+CUST01045,28,57,145543.3,Home & Kitchen,41.73,2,5,5,12,Frequent Buyer
+CUST02346,1,66,144750.31,Electronics,39.77,5,5,5,15,High-Value
+CUST01309,8,48,144703.72,Electronics,30.65,4,5,5,14,High-Value
+CUST01952,1,64,144612.85,Electronics,29.67,5,5,5,15,High-Value
+CUST00643,1,49,144593.44,Electronics,36.12,5,5,5,15,High-Value
+CUST02018,2,45,144307.02,Home & Kitchen,45.23,5,5,5,15,High-Value
+CUST01158,11,59,144171.7,Electronics,36.08,3,5,5,13,Frequent Buyer
+CUST01252,8,59,144015.08,Electronics,28.59,4,5,5,14,High-Value
+CUST00608,7,52,144001.57,Electronics,36.33,4,5,5,14,High-Value
+CUST00240,8,49,143973.59,Electronics,39.32,4,5,5,14,High-Value
+CUST00395,3,62,143753.09,Electronics,29.92,5,5,5,15,High-Value
+CUST00797,14,52,143618.69,Electronics,37.23,3,5,5,13,Frequent Buyer
+CUST01807,4,50,143293.44,Apparel,40.95,5,5,5,15,High-Value
+CUST01721,10,54,143199.07,Electronics,43.99,4,5,5,14,High-Value
+CUST00099,6,47,141983.03,Sports & Outdoors,48.59,4,5,5,14,High-Value
+CUST00409,8,47,141866.03,Home & Kitchen,47.96,4,5,5,14,High-Value
+CUST01442,13,46,141437.99,Electronics,42.57,3,5,5,13,Frequent Buyer
+CUST02388,13,49,140871.76,Electronics,44.32,3,5,5,13,Frequent Buyer
+CUST00664,1,52,140412.11,Electronics,40.73,5,5,5,15,High-Value
+CUST01318,1,57,140232.75,Electronics,32.37,5,5,5,15,High-Value
+CUST00085,10,58,139914.93,Home & Kitchen,23.46,4,5,5,14,High-Value
+CUST00188,9,58,139825.06,Electronics,36.18,4,5,5,14,High-Value
+CUST00865,4,49,138934.15,Apparel,35.55,4,5,5,14,High-Value
+CUST01729,3,43,138777.55,Electronics,49.85,5,5,5,15,High-Value
+CUST00726,5,65,138649.04,Electronics,36.43,4,5,5,14,High-Value
+CUST01482,2,47,136245.03,Sports & Outdoors,37.02,5,5,5,15,High-Value
+CUST00075,1,38,136107.7,Sports & Outdoors,43.86,5,5,5,15,High-Value
+CUST02150,11,47,134185.1,Electronics,42.8,3,5,5,13,Frequent Buyer
+CUST01428,8,43,134094.17,Home & Kitchen,42.83,4,5,5,14,High-Value
+CUST00364,11,66,134073.74,Grocery,27.28,3,5,5,13,Frequent Buyer
+CUST00363,1,48,133835.49,Electronics,37.29,5,5,5,15,High-Value
+CUST00940,2,50,133785.73,Electronics,32.88,5,5,5,15,High-Value
+CUST00647,3,50,133474.61,Electronics,49.13,5,5,5,15,High-Value
+CUST02427,3,36,132813.21,Electronics,53.83,5,5,5,15,High-Value
+CUST00917,12,51,132748.04,Electronics,42.53,3,5,5,13,Frequent Buyer
+CUST00763,3,48,132713.56,Electronics,41.52,5,5,5,15,High-Value
+CUST02312,3,53,132085.63,Electronics,38.2,5,5,5,15,High-Value
+CUST01916,4,47,132065.29,Electronics,69.0,5,5,5,15,High-Value
+CUST00826,3,48,130667.95,Sports & Outdoors,41.68,5,5,5,15,High-Value
+CUST01182,9,53,130449.47,Sports & Outdoors,36.33,4,5,5,14,High-Value
+CUST02194,27,51,130138.05,Apparel,38.93,2,5,5,12,Frequent Buyer
+CUST01486,9,52,129982.03,Electronics,32.59,4,5,5,14,High-Value
+CUST01929,6,49,128590.28,Electronics,40.02,4,5,5,14,High-Value
+CUST02299,2,52,128374.16,Electronics,28.64,5,5,5,15,High-Value
+CUST00633,1,62,126580.27,Beauty & Personal Care,26.08,5,5,5,15,High-Value
+CUST00281,1,53,126002.32,Electronics,28.42,5,5,5,15,High-Value
+CUST00523,3,35,125601.03,Electronics,69.74,5,5,5,15,High-Value
+CUST02023,11,36,125409.64,Electronics,63.41,3,5,5,13,Frequent Buyer
+CUST00795,1,43,125381.61,Apparel,33.53,5,5,5,15,High-Value
+CUST00568,2,56,125185.25,Electronics,32.5,5,5,5,15,High-Value
+CUST00735,17,50,124722.1,Electronics,39.9,3,5,5,13,Frequent Buyer
+CUST01001,7,48,124613.12,Electronics,31.41,4,5,5,14,High-Value
+CUST00595,5,50,124506.96,Home & Kitchen,26.49,4,5,5,14,High-Value
+CUST01196,3,42,124298.6,Electronics,70.21,5,5,5,15,High-Value
+CUST01900,3,42,124250.93,Apparel,49.53,5,5,5,15,High-Value
+CUST00136,4,55,124098.09,Electronics,26.35,4,5,5,14,High-Value
+CUST00270,10,45,123746.44,Electronics,41.85,3,5,5,13,Frequent Buyer
+CUST01101,1,48,123425.0,Sports & Outdoors,43.44,5,5,5,15,High-Value
+CUST00988,3,50,123241.67,Electronics,38.25,5,5,5,15,High-Value
+CUST00292,18,50,123237.01,Apparel,34.39,3,5,5,13,Frequent Buyer
+CUST02463,9,45,123170.49,Electronics,32.78,4,5,5,14,High-Value
+CUST00841,8,40,122488.02,Electronics,32.46,4,5,5,14,High-Value
+CUST02434,2,35,121566.51,Electronics,69.5,5,5,5,15,High-Value
+CUST02321,4,52,121558.19,Electronics,25.08,4,5,5,14,High-Value
+CUST01393,2,60,121374.35,Apparel,23.89,5,5,5,15,High-Value
+CUST00423,8,49,121152.74,Electronics,29.64,4,5,5,14,High-Value
+CUST02373,4,50,121141.44,Home & Kitchen,43.33,4,5,5,14,High-Value
+CUST01899,1,47,120858.25,Apparel,38.95,5,5,5,15,High-Value
+CUST00681,3,40,120040.4,Apparel,41.05,5,5,5,15,High-Value
+CUST01206,3,54,119990.88,Electronics,24.93,5,5,5,15,High-Value
+CUST02102,6,37,119679.72,Electronics,81.14,4,5,5,14,High-Value
+CUST01790,1,54,119326.06,Grocery,27.81,5,5,5,15,High-Value
+CUST00424,5,57,119279.41,Electronics,34.21,4,5,5,14,High-Value
+CUST02005,3,55,119042.11,Electronics,34.56,5,5,5,15,High-Value
+CUST00973,9,42,118818.61,Electronics,33.32,4,5,5,14,High-Value
+CUST01161,2,49,118804.12,Electronics,34.55,5,5,5,15,High-Value
+CUST01122,3,35,118717.08,Electronics,47.06,5,5,5,15,High-Value
+CUST02191,4,47,118394.96,Electronics,50.12,5,5,5,15,High-Value
+CUST02052,1,47,118247.22,Electronics,27.86,5,5,5,15,High-Value
+CUST01859,7,34,118029.42,Electronics,84.14,4,5,5,14,High-Value
+CUST01958,6,55,117985.22,Electronics,26.83,4,5,5,14,High-Value
+CUST00485,19,52,117879.68,Electronics,39.57,3,5,5,13,Frequent Buyer
+CUST00811,2,45,117705.09,Electronics,25.95,5,5,5,15,High-Value
+CUST00759,4,49,117551.38,Grocery,32.61,4,5,5,14,High-Value
+CUST00339,3,50,116271.86,Electronics,32.23,5,5,5,15,High-Value
+CUST00511,10,51,116260.84,Beauty & Personal Care,35.28,4,5,5,14,High-Value
+CUST00239,5,53,115730.45,Electronics,24.82,4,5,5,14,High-Value
+CUST02250,15,41,115481.09,Electronics,69.22,3,5,5,13,Frequent Buyer
+CUST02035,7,53,114794.26,Electronics,28.79,4,5,5,14,High-Value
+CUST00109,5,48,114592.8,Electronics,37.62,4,5,5,14,High-Value
+CUST00086,2,42,114534.66,Apparel,46.73,5,5,5,15,High-Value
+CUST00294,22,43,114232.61,Electronics,28.89,2,5,5,12,Frequent Buyer
+CUST01297,2,39,113915.22,Electronics,42.94,5,5,5,15,High-Value
+CUST00881,13,31,113822.98,Electronics,95.35,3,4,5,12,Category-Concentrated
+CUST01555,10,30,113570.09,Electronics,86.21,3,4,5,12,Category-Concentrated
+CUST01768,1,55,113446.31,Grocery,35.33,5,5,5,15,High-Value
+CUST01837,1,45,113400.0,Electronics,41.55,5,5,5,15,High-Value
+CUST01868,1,35,113391.91,Electronics,77.11,5,5,5,15,High-Value
+CUST00475,16,42,113323.03,Electronics,83.51,3,5,5,13,Frequent Buyer
+CUST00908,8,44,112273.84,Electronics,46.1,4,5,5,14,High-Value
+CUST00052,2,38,112174.35,Electronics,45.24,5,5,5,15,High-Value
+CUST00258,19,38,111693.25,Electronics,54.66,3,5,5,13,Frequent Buyer
+CUST02322,3,37,111609.25,Apparel,32.67,5,5,5,15,High-Value
+CUST01382,4,45,111422.36,Apparel,33.52,5,5,5,15,High-Value
+CUST01766,2,49,110355.18,Apparel,50.31,5,5,5,15,High-Value
+CUST01517,3,47,110084.63,Electronics,32.06,5,5,5,15,High-Value
+CUST01390,5,44,109876.01,Electronics,36.22,4,5,5,14,High-Value
+CUST01457,5,32,109851.82,Electronics,79.0,4,4,5,13,High-Value
+CUST00972,17,39,109441.07,Electronics,25.41,3,5,5,13,Frequent Buyer
+CUST02064,4,42,109067.22,Electronics,49.56,5,5,5,15,High-Value
+CUST02228,4,39,108611.61,Electronics,44.36,5,5,5,15,High-Value
+CUST01261,1,47,108267.09,Electronics,35.0,5,5,5,15,High-Value
+CUST02394,2,38,107975.12,Home & Kitchen,28.27,5,5,5,15,High-Value
+CUST00794,1,50,107853.32,Electronics,31.11,5,5,5,15,High-Value
+CUST00304,6,31,107268.76,Electronics,91.73,4,4,5,13,High-Value
+CUST00658,1,36,106940.92,Electronics,79.2,5,5,5,15,High-Value
+CUST02080,34,52,106077.5,Grocery,29.12,2,5,5,12,Frequent Buyer
+CUST01107,7,43,105537.6,Electronics,32.77,4,5,5,14,High-Value
+CUST01940,2,46,105144.2,Grocery,27.47,5,5,5,15,High-Value
+CUST00548,10,44,105116.09,Electronics,37.09,3,5,5,13,Frequent Buyer
+CUST00821,4,39,104972.05,Apparel,35.77,4,5,5,14,High-Value
+CUST01592,6,47,104909.58,Grocery,26.05,4,5,5,14,High-Value
+CUST00254,20,35,104309.03,Electronics,82.35,3,5,5,13,Frequent Buyer
+CUST02130,5,51,103852.91,Apparel,27.08,4,5,5,14,High-Value
+CUST02324,5,47,103595.29,Electronics,23.07,4,5,5,14,High-Value
+CUST00894,12,38,103571.6,Electronics,32.18,3,5,5,13,Frequent Buyer
+CUST02314,13,32,103191.46,Electronics,85.95,3,4,5,12,Category-Concentrated
+CUST00422,1,46,103034.8,Home & Kitchen,31.5,5,5,5,15,High-Value
+CUST01427,5,38,102938.01,Electronics,43.35,4,5,5,14,High-Value
+CUST01575,1,36,101434.02,Electronics,40.53,5,5,5,15,High-Value
+CUST00725,13,41,101185.45,Apparel,33.76,3,5,5,13,Frequent Buyer
+CUST01516,9,41,100658.42,Electronics,67.13,4,5,5,14,High-Value
+CUST00454,18,40,99761.69,Electronics,69.71,3,5,5,13,Frequent Buyer
+CUST00059,2,35,99248.97,Electronics,70.73,5,5,5,15,High-Value
+CUST01836,1,46,99009.27,Apparel,30.29,5,5,5,15,High-Value
+CUST00161,4,49,98914.38,Beauty & Personal Care,26.45,5,5,5,15,High-Value
+CUST01173,4,44,98648.56,Electronics,36.69,4,5,5,14,High-Value
+CUST00808,12,36,98546.78,Electronics,69.66,3,5,5,13,Frequent Buyer
+CUST02264,4,39,98265.67,Electronics,53.47,5,5,5,15,High-Value
+CUST01323,26,40,98252.76,Electronics,29.48,2,5,5,12,Frequent Buyer
+CUST01871,3,34,97427.3,Electronics,63.32,5,5,5,15,High-Value
+CUST01669,4,42,97011.97,Electronics,39.44,5,5,5,15,High-Value
+CUST00596,14,42,96281.88,Electronics,53.33,3,5,5,13,Frequent Buyer
+CUST00206,6,47,96127.88,Home & Kitchen,45.78,4,5,5,14,High-Value
+CUST01165,9,33,95738.04,Electronics,69.17,4,5,5,14,High-Value
+CUST00271,1,49,95407.65,Electronics,26.1,5,5,5,15,High-Value
+CUST01350,2,46,95086.61,Beauty & Personal Care,29.81,5,5,5,15,High-Value
+CUST02096,20,31,95046.17,Electronics,76.38,3,4,5,12,Category-Concentrated
+CUST02031,6,51,94961.31,Grocery,35.74,4,5,5,14,High-Value
+CUST02424,11,37,94553.69,Electronics,43.88,3,5,5,13,Frequent Buyer
+CUST01406,3,38,94540.69,Electronics,69.31,5,5,5,15,High-Value
+CUST00473,4,46,93628.9,Apparel,28.23,5,5,5,15,High-Value
+CUST01608,12,32,93490.27,Electronics,76.82,3,4,5,12,Category-Concentrated
+CUST00812,4,46,93307.06,Electronics,27.67,5,5,5,15,High-Value
+CUST01394,6,40,93230.87,Home & Kitchen,37.89,4,5,5,14,High-Value
+CUST00127,4,38,93053.46,Electronics,55.21,5,5,5,15,High-Value
+CUST00510,13,36,92756.81,Home & Kitchen,25.75,3,5,5,13,Frequent Buyer
+CUST02145,27,36,92212.72,Electronics,72.45,2,5,5,12,Frequent Buyer
+CUST01251,2,43,91352.73,Electronics,27.99,5,5,5,15,High-Value
+CUST01761,13,25,91227.87,Electronics,74.08,3,4,5,12,Category-Concentrated
+CUST01671,2,44,90606.28,Apparel,43.08,5,5,5,15,High-Value
+CUST02317,3,43,90532.88,Home & Kitchen,53.7,5,5,5,15,High-Value
+CUST01834,23,25,90443.07,Electronics,89.13,2,4,5,11,Category-Concentrated
+CUST00734,73,22,89773.77,Electronics,93.9,1,4,5,10,Category-Concentrated
+CUST02459,2,32,89627.52,Electronics,71.9,5,4,5,14,High-Value
+CUST01898,11,35,88997.42,Electronics,75.41,3,5,5,13,Frequent Buyer
+CUST01684,1,34,88957.24,Electronics,39.34,5,5,5,15,High-Value
+CUST02078,10,30,88878.74,Electronics,75.01,4,4,5,13,High-Value
+CUST02049,44,27,88594.4,Electronics,84.6,2,4,5,11,Category-Concentrated
+CUST02484,7,34,88059.28,Electronics,76.45,4,5,5,14,High-Value
+CUST00788,14,30,88022.86,Electronics,74.03,3,4,5,12,Category-Concentrated
+CUST00091,7,44,87944.05,Home & Kitchen,44.03,4,5,5,14,High-Value
+CUST00310,34,44,87924.0,Home & Kitchen,59.74,2,5,5,12,Frequent Buyer
+CUST01441,1,34,87768.1,Electronics,70.43,5,5,5,15,High-Value
+CUST02105,18,24,87620.13,Electronics,96.16,3,4,5,12,Category-Concentrated
+CUST00833,17,30,87593.59,Electronics,90.3,3,4,5,12,Category-Concentrated
+CUST01133,18,45,87408.3,Home & Kitchen,23.42,3,5,5,13,Frequent Buyer
+CUST02328,20,28,87204.73,Electronics,74.23,3,4,5,12,Category-Concentrated
+CUST01213,25,22,87195.3,Electronics,96.9,2,4,5,11,Category-Concentrated
+CUST00157,22,47,87073.52,Home & Kitchen,54.66,2,5,5,12,Frequent Buyer
+CUST00535,1,38,87026.77,Apparel,23.69,5,5,5,15,High-Value
+CUST02231,8,35,86912.91,Home & Kitchen,64.64,4,5,5,14,High-Value
+CUST02008,24,34,86752.03,Electronics,73.88,2,5,5,12,Frequent Buyer
+CUST01397,3,26,86299.45,Electronics,90.17,5,4,5,14,High-Value
+CUST01337,16,33,86211.45,Electronics,73.35,3,5,5,13,Frequent Buyer
+CUST01781,2,44,86017.93,Electronics,42.29,5,5,5,15,High-Value
+CUST00705,6,38,85946.64,Apparel,33.93,4,5,5,14,High-Value
+CUST00778,5,30,85919.51,Electronics,55.46,4,4,5,13,High-Value
+CUST00683,3,38,85727.98,Grocery,26.88,5,5,5,15,High-Value
+CUST02179,3,35,85645.37,Home & Kitchen,49.48,5,5,5,15,High-Value
+CUST01912,14,27,84980.56,Electronics,72.88,3,4,5,12,Category-Concentrated
+CUST01535,9,36,84979.2,Apparel,38.06,4,5,5,14,High-Value
+CUST00693,1,31,84663.8,Electronics,80.85,5,4,5,14,High-Value
+CUST02298,2,38,84604.34,Grocery,28.57,5,5,5,15,High-Value
+CUST01314,3,35,84197.69,Home & Kitchen,40.48,5,5,5,15,High-Value
+CUST00313,17,30,82861.49,Electronics,45.1,3,4,5,12,Standard
+CUST02120,11,27,82572.88,Electronics,72.46,3,4,5,12,Category-Concentrated
+CUST00737,17,36,81542.19,Electronics,39.66,3,5,5,13,Frequent Buyer
+CUST00282,9,38,81533.88,Electronics,71.21,4,5,5,14,High-Value
+CUST01506,5,27,81355.63,Electronics,88.26,4,4,5,13,High-Value
+CUST02241,3,42,81307.22,Apparel,41.67,5,5,5,15,High-Value
+CUST01470,10,40,81046.51,Sports & Outdoors,39.76,4,5,5,14,High-Value
+CUST01432,3,22,81019.77,Electronics,91.98,5,4,5,14,High-Value
+CUST01233,22,36,80544.39,Electronics,40.11,2,5,5,12,Frequent Buyer
+CUST00648,88,18,80427.59,Electronics,94.22,1,3,5,9,Category-Concentrated
+CUST01146,13,33,80171.5,Electronics,75.97,3,5,5,13,Frequent Buyer
+CUST00793,14,34,80128.36,Home & Kitchen,55.66,3,5,5,13,Frequent Buyer
+CUST00656,12,23,80080.44,Electronics,84.91,3,4,5,12,Category-Concentrated
+CUST00051,2,39,79904.85,Home & Kitchen,53.19,5,5,5,15,High-Value
+CUST00217,17,35,79767.15,Electronics,67.55,3,5,5,13,Frequent Buyer
+CUST00034,16,19,79553.47,Electronics,91.18,3,3,5,11,Category-Concentrated
+CUST00319,3,41,79477.49,Electronics,47.35,5,5,5,15,High-Value
+CUST00436,3,46,78871.84,Electronics,45.46,5,5,5,15,High-Value
+CUST00071,6,29,78519.57,Electronics,66.25,4,4,5,13,High-Value
+CUST00659,16,20,78518.26,Electronics,92.56,3,3,5,11,Category-Concentrated
+CUST02409,13,37,78338.47,Sports & Outdoors,29.1,3,5,5,13,Frequent Buyer
+CUST00309,16,38,78317.48,Apparel,37.41,3,5,5,13,Frequent Buyer
+CUST01178,6,22,78192.64,Electronics,89.68,4,4,5,13,High-Value
+CUST01757,8,38,78069.73,Electronics,41.96,4,5,5,14,High-Value
+CUST00558,43,19,77668.26,Electronics,93.66,2,3,5,10,Category-Concentrated
+CUST01551,17,29,77652.2,Electronics,60.98,3,4,5,12,Category-Concentrated
+CUST01080,28,28,77543.04,Electronics,53.37,2,4,5,11,Standard
+CUST00753,10,33,77125.51,Electronics,58.67,3,5,5,13,Frequent Buyer
+CUST01159,12,21,76811.39,Electronics,93.55,3,3,5,11,Category-Concentrated
+CUST00221,4,39,76439.59,Apparel,35.39,4,5,5,14,High-Value
+CUST00587,1,41,76353.57,Electronics,33.56,5,5,5,15,High-Value
+CUST01111,16,32,76322.84,Electronics,50.82,3,5,5,13,Frequent Buyer
+CUST02492,16,20,76319.82,Electronics,93.27,3,3,5,11,Category-Concentrated
+CUST01008,9,33,75892.67,Electronics,52.03,4,5,5,14,High-Value
+CUST01966,8,30,75686.27,Home & Kitchen,44.81,4,4,5,13,High-Value
+CUST00148,65,14,75630.01,Electronics,100.0,1,2,5,8,Potentially Inactive
+CUST01483,36,27,75623.71,Electronics,89.97,2,4,5,11,Category-Concentrated
+CUST02334,27,24,75497.37,Electronics,78.63,2,4,5,11,Category-Concentrated
+CUST02041,1,42,75442.41,Apparel,46.18,5,5,5,15,High-Value
+CUST01015,2,32,75227.33,Electronics,47.09,5,4,5,14,High-Value
+CUST01294,8,36,75014.52,Electronics,58.01,4,5,5,14,High-Value
+CUST00484,8,32,74974.69,Home & Kitchen,42.51,4,4,5,13,High-Value
+CUST00727,21,25,74868.89,Electronics,68.17,2,4,5,11,Category-Concentrated
+CUST01289,4,19,74853.81,Electronics,98.0,5,3,5,13,High-Value
+CUST01041,1,31,74746.74,Electronics,32.5,5,4,5,14,High-Value
+CUST00919,2,44,74359.61,Electronics,50.97,5,5,5,15,High-Value
+CUST01964,2,37,74302.69,Electronics,50.52,5,5,5,15,High-Value
+CUST01886,4,40,73970.72,Sports & Outdoors,33.96,4,5,5,14,High-Value
+CUST02401,8,26,73811.03,Electronics,86.58,4,4,5,13,High-Value
+CUST02282,7,36,73804.67,Electronics,60.84,4,5,5,14,High-Value
+CUST00971,1,39,73695.33,Apparel,40.19,5,5,5,15,High-Value
+CUST00877,38,15,73633.1,Electronics,97.8,2,3,5,10,Category-Concentrated
+CUST01209,13,33,73532.09,Home & Kitchen,55.52,3,5,5,13,Frequent Buyer
+CUST00209,2,33,73303.33,Home & Kitchen,43.51,5,5,5,15,High-Value
+CUST01752,12,26,73222.74,Electronics,73.02,3,4,5,12,Category-Concentrated
+CUST02100,6,31,73156.52,Electronics,50.97,4,4,5,13,High-Value
+CUST00068,2,38,73134.01,Electronics,48.01,5,5,5,15,High-Value
+CUST00897,6,33,72927.08,Electronics,57.08,4,5,5,14,High-Value
+CUST02315,10,19,72878.2,Electronics,86.06,4,3,5,12,High-Value
+CUST00088,27,18,72850.57,Electronics,97.89,2,3,5,10,Category-Concentrated
+CUST01678,8,21,72831.61,Electronics,89.3,4,3,5,12,High-Value
+CUST01690,23,21,72682.92,Electronics,96.35,2,3,5,10,Category-Concentrated
+CUST01693,16,34,72388.58,Home & Kitchen,42.25,3,5,5,13,Frequent Buyer
+CUST01119,4,30,72136.08,Electronics,79.18,5,4,5,14,High-Value
+CUST02204,42,34,72073.01,Home & Kitchen,66.37,2,5,5,12,Frequent Buyer
+CUST02076,7,25,72045.32,Electronics,85.94,4,4,5,13,High-Value
+CUST01185,1,34,72013.37,Sports & Outdoors,40.99,5,5,5,15,High-Value
+CUST01553,7,23,71760.55,Electronics,72.14,4,4,5,13,High-Value
+CUST00193,6,40,71627.15,Home & Kitchen,57.33,4,5,5,14,High-Value
+CUST00855,13,29,71587.63,Electronics,63.3,3,4,5,12,Category-Concentrated
+CUST01217,11,38,71495.97,Electronics,57.5,3,5,5,13,Frequent Buyer
+CUST00029,5,34,71436.74,Electronics,41.3,4,5,5,14,High-Value
+CUST00444,7,29,71403.29,Electronics,62.05,4,4,5,13,High-Value
+CUST00636,9,36,71373.17,Apparel,31.87,4,5,5,14,High-Value
+CUST00762,7,31,71359.72,Electronics,53.44,4,4,5,13,High-Value
+CUST01353,8,42,71248.4,Sports & Outdoors,38.76,4,5,5,14,High-Value
+CUST00964,6,41,71157.92,Apparel,32.18,4,5,5,14,High-Value
+CUST00171,76,27,70982.26,Electronics,70.14,1,4,5,10,Category-Concentrated
+CUST00284,1,29,70856.32,Electronics,44.24,5,4,5,14,High-Value
+CUST00090,42,18,70855.12,Electronics,89.86,2,3,5,10,Category-Concentrated
+CUST02251,37,18,70286.66,Electronics,99.06,2,3,5,10,Category-Concentrated
+CUST01717,2,35,70158.98,Electronics,47.96,5,5,5,15,High-Value
+CUST00442,16,36,69881.09,Apparel,41.08,3,5,5,13,Frequent Buyer
+CUST01895,10,34,69730.16,Apparel,37.02,4,5,5,14,High-Value
+CUST01843,2,34,69345.07,Electronics,43.6,5,5,5,15,High-Value
+CUST01003,5,31,68948.81,Electronics,65.46,4,4,5,13,High-Value
+CUST01847,15,27,68858.48,Electronics,65.37,3,4,5,12,Category-Concentrated
+CUST02205,24,23,68759.84,Electronics,82.89,2,4,5,11,Category-Concentrated
+CUST01137,34,17,68626.84,Electronics,91.02,2,3,5,10,Category-Concentrated
+CUST00026,10,40,68611.88,Apparel,42.45,4,5,5,14,High-Value
+CUST00122,17,19,68609.78,Electronics,79.6,3,3,5,11,Category-Concentrated
+CUST00514,24,31,68535.51,Electronics,65.54,2,4,5,11,Category-Concentrated
+CUST01860,20,31,68387.68,Electronics,57.66,3,4,5,12,Standard
+CUST00700,3,49,68381.42,Apparel,43.09,5,5,5,15,High-Value
+CUST01199,16,37,68311.65,Electronics,38.87,3,5,5,13,Frequent Buyer
+CUST00747,18,29,68129.71,Home & Kitchen,61.47,3,4,5,12,Category-Concentrated
+CUST01288,12,39,67778.12,Electronics,43.22,3,5,5,13,Frequent Buyer
+CUST00926,15,41,67690.01,Electronics,42.25,3,5,5,13,Frequent Buyer
+CUST00936,12,35,67577.5,Electronics,41.7,3,5,5,13,Frequent Buyer
+CUST00228,1,17,67494.42,Electronics,99.28,5,3,5,13,High-Value
+CUST01076,16,25,67370.15,Electronics,57.56,3,4,5,12,Standard
+CUST00267,4,42,67315.64,Apparel,36.37,5,5,5,15,High-Value
+CUST00192,4,27,67214.01,Electronics,57.91,4,4,5,13,High-Value
+CUST02161,10,18,67199.28,Electronics,100.0,4,3,5,12,High-Value
+CUST01325,1,31,67096.24,Electronics,55.46,5,4,5,14,High-Value
+CUST00437,10,33,67091.44,Electronics,35.63,3,5,5,13,Frequent Buyer
+CUST00665,48,38,66943.52,Electronics,40.17,2,5,5,12,Frequent Buyer
+CUST00243,16,30,66918.38,Electronics,55.93,3,4,5,12,Standard
+CUST01493,17,33,66900.56,Home & Kitchen,91.82,3,5,5,13,Frequent Buyer
+CUST00048,17,23,66818.32,Electronics,72.19,3,4,5,12,Category-Concentrated
+CUST00482,41,39,66687.71,Sports & Outdoors,46.87,2,5,5,12,Frequent Buyer
+CUST00618,5,40,66357.13,Apparel,43.68,4,5,5,14,High-Value
+CUST00476,21,35,66350.3,Electronics,51.72,2,5,5,12,Frequent Buyer
+CUST01362,1,18,66258.74,Electronics,97.32,5,3,5,13,High-Value
+CUST01742,25,34,66163.09,Electronics,47.19,2,5,5,12,Frequent Buyer
+CUST00530,8,25,66080.98,Electronics,73.28,4,4,5,13,High-Value
+CUST01606,5,22,65989.63,Electronics,75.64,4,4,5,13,High-Value
+CUST02175,9,21,65896.68,Electronics,80.08,4,3,5,12,High-Value
+CUST00731,12,40,65840.72,Apparel,39.49,3,5,5,13,Frequent Buyer
+CUST02323,18,21,65793.31,Electronics,90.2,3,3,5,11,Category-Concentrated
+CUST02170,14,19,65479.49,Electronics,93.69,3,3,5,11,Category-Concentrated
+CUST02065,7,22,65457.97,Electronics,77.05,4,4,5,13,High-Value
+CUST01938,8,19,65347.29,Electronics,93.12,4,3,5,12,High-Value
+CUST00796,19,28,65160.56,Electronics,65.46,3,4,4,11,Category-Concentrated
+CUST01939,6,25,64973.1,Electronics,46.08,4,4,4,12,Standard
+CUST01793,3,34,64908.62,Sports & Outdoors,35.79,5,5,4,14,Frequent Buyer
+CUST01588,46,24,64900.96,Electronics,97.54,2,4,4,10,Category-Concentrated
+CUST02002,4,23,64454.72,Home & Kitchen,69.79,4,4,4,12,Category-Concentrated
+CUST00851,3,37,64134.34,Apparel,46.95,5,5,4,14,Frequent Buyer
+CUST00184,14,30,64049.74,Home & Kitchen,53.02,3,4,4,11,Standard
+CUST02266,3,24,63967.44,Electronics,53.01,5,4,4,13,Standard
+CUST01851,13,34,63839.83,Electronics,53.44,3,5,4,12,Frequent Buyer
+CUST02406,21,33,63535.36,Electronics,55.37,3,5,4,12,Frequent Buyer
+CUST00588,2,27,63418.08,Electronics,69.23,5,4,4,13,Category-Concentrated
+CUST00820,42,26,63415.91,Electronics,54.69,2,4,4,10,Standard
+CUST00225,25,22,63181.91,Electronics,70.85,2,4,4,10,Category-Concentrated
+CUST00505,116,17,63122.94,Electronics,96.28,1,3,4,8,Category-Concentrated
+CUST01661,4,29,63093.99,Electronics,51.51,5,4,4,13,Standard
+CUST02244,4,34,62916.12,Electronics,35.77,4,5,4,13,Frequent Buyer
+CUST00716,5,30,62901.86,Home & Kitchen,41.3,4,4,4,12,Standard
+CUST00691,3,29,62805.8,Home & Kitchen,51.81,5,4,4,13,Standard
+CUST00316,5,33,62481.22,Apparel,50.38,4,5,4,13,Frequent Buyer
+CUST00039,2,24,62302.55,Electronics,33.58,5,4,4,13,Standard
+CUST00401,1,22,62277.67,Electronics,70.99,5,4,4,13,Category-Concentrated
+CUST02012,15,39,62236.23,Sports & Outdoors,31.97,3,5,4,12,Frequent Buyer
+CUST02135,24,14,62231.02,Electronics,100.0,2,2,4,8,Potentially Inactive
+CUST01110,24,29,62225.16,Home & Kitchen,34.87,2,4,4,10,Standard
+CUST00312,36,19,62158.62,Electronics,94.7,2,3,4,9,Category-Concentrated
+CUST00419,1,27,62020.73,Home & Kitchen,45.84,5,4,4,13,Standard
+CUST01235,7,35,61892.51,Electronics,38.52,4,5,4,13,Frequent Buyer
+CUST00341,36,28,61771.89,Sports & Outdoors,34.26,2,4,4,10,Standard
+CUST01026,12,30,61755.39,Electronics,40.21,3,4,4,11,Standard
+CUST00017,7,17,61604.05,Electronics,51.26,4,3,4,11,Standard
+CUST00902,11,43,61528.88,Electronics,44.71,3,5,4,12,Frequent Buyer
+CUST02020,1,18,61371.27,Electronics,92.5,5,3,4,12,Category-Concentrated
+CUST01081,1,43,61252.27,Home & Kitchen,28.41,5,5,4,14,Frequent Buyer
+CUST01888,1,24,61250.84,Electronics,44.27,5,4,4,13,Standard
+CUST02162,12,34,61171.39,Electronics,44.72,3,5,4,12,Frequent Buyer
+CUST00072,18,31,61137.86,Home & Kitchen,78.6,3,4,4,11,Category-Concentrated
+CUST02166,8,34,61121.07,Electronics,34.77,4,5,4,13,Frequent Buyer
+CUST00332,6,26,61055.11,Electronics,55.83,4,4,4,12,Standard
+CUST00831,11,29,61043.59,Home & Kitchen,69.64,3,4,4,11,Category-Concentrated
+CUST00671,15,35,61038.92,Home & Kitchen,52.9,3,5,4,12,Frequent Buyer
+CUST01654,3,34,61007.42,Apparel,39.24,5,5,4,14,Frequent Buyer
+CUST02422,9,29,60812.79,Electronics,42.4,4,4,4,12,Standard
+CUST01275,11,40,60722.93,Electronics,34.01,3,5,4,12,Frequent Buyer
+CUST01589,3,21,60553.95,Electronics,77.87,5,3,4,12,Category-Concentrated
+CUST01267,3,41,60500.11,Apparel,49.11,5,5,4,14,Frequent Buyer
+CUST01686,6,29,60470.41,Home & Kitchen,56.65,4,4,4,12,Standard
+CUST00438,2,19,60458.69,Electronics,87.2,5,3,4,12,Category-Concentrated
+CUST01549,1,32,60448.96,Sports & Outdoors,40.17,5,4,4,13,Standard
+CUST00557,4,26,60425.1,Home & Kitchen,51.94,4,4,4,12,Standard
+CUST01763,15,36,60415.87,Electronics,43.74,3,5,4,12,Frequent Buyer
+CUST01242,3,34,60367.72,Sports & Outdoors,35.86,5,5,4,14,Frequent Buyer
+CUST01446,99,17,60347.62,Electronics,99.22,1,3,4,8,Category-Concentrated
+CUST00941,9,33,60215.34,Sports & Outdoors,34.56,4,5,4,13,Frequent Buyer
+CUST00798,13,33,60191.36,Home & Kitchen,36.45,3,5,4,12,Frequent Buyer
+CUST00131,9,38,60081.29,Apparel,48.5,4,5,4,13,Frequent Buyer
+CUST00615,2,35,60070.13,Electronics,54.74,5,5,4,14,Frequent Buyer
+CUST00266,4,37,60011.67,Electronics,47.67,5,5,4,14,Frequent Buyer
+CUST01984,12,26,59990.92,Electronics,57.16,3,4,4,11,Standard
+CUST00474,3,32,59846.04,Apparel,45.71,5,4,4,13,Standard
+CUST00610,45,22,59818.95,Electronics,88.23,2,4,4,10,Category-Concentrated
+CUST02131,19,25,59754.66,Home & Kitchen,59.27,3,4,4,11,Standard
+CUST01437,4,35,59673.81,Electronics,50.81,5,5,4,14,Frequent Buyer
+CUST01861,14,20,59659.77,Electronics,83.76,3,3,4,10,Category-Concentrated
+CUST00694,7,27,59656.79,Home & Kitchen,49.25,4,4,4,12,Standard
+CUST00089,24,37,59619.12,Electronics,44.45,2,5,4,11,Frequent Buyer
+CUST01248,1,34,59607.83,Electronics,33.47,5,5,4,14,Frequent Buyer
+CUST02030,27,17,59602.7,Electronics,92.41,2,3,4,9,Category-Concentrated
+CUST02319,28,18,59506.74,Electronics,80.45,2,3,4,9,Category-Concentrated
+CUST00033,4,31,59492.43,Home & Kitchen,56.24,5,4,4,13,Standard
+CUST01842,13,18,59267.16,Electronics,93.8,3,3,4,10,Category-Concentrated
+CUST00261,13,38,59220.19,Beauty & Personal Care,26.18,3,5,4,12,Frequent Buyer
+CUST01631,23,19,59219.01,Electronics,91.43,2,3,4,9,Category-Concentrated
+CUST00852,28,36,59199.93,Electronics,32.56,2,5,4,11,Frequent Buyer
+CUST01647,12,30,59073.12,Home & Kitchen,60.61,3,4,4,11,Category-Concentrated
+CUST01975,9,43,59001.5,Grocery,29.91,4,5,4,13,Frequent Buyer
+CUST02283,10,32,58824.13,Electronics,41.89,3,5,4,12,Frequent Buyer
+CUST00213,35,24,58814.65,Electronics,54.41,2,4,4,10,Standard
+CUST00128,6,39,58780.75,Beauty & Personal Care,32.22,4,5,4,13,Frequent Buyer
+CUST02303,6,30,58776.3,Apparel,52.3,4,4,4,12,Standard
+CUST00516,6,37,58669.25,Home & Kitchen,53.08,4,5,4,13,Frequent Buyer
+CUST00400,2,16,58608.67,Electronics,97.84,5,3,4,12,Category-Concentrated
+CUST02084,1,41,58595.92,Apparel,40.78,5,5,4,14,Frequent Buyer
+CUST02339,70,23,58591.41,Home & Kitchen,87.36,1,4,4,9,Category-Concentrated
+CUST00989,6,33,58454.39,Electronics,38.41,4,5,4,13,Frequent Buyer
+CUST01329,9,32,58439.72,Apparel,47.4,4,4,4,12,Standard
+CUST01016,4,30,58434.78,Electronics,47.38,5,4,4,13,Standard
+CUST02400,1,17,58296.71,Electronics,92.32,5,3,4,12,Category-Concentrated
+CUST02372,3,23,58004.83,Electronics,70.65,5,4,4,13,Category-Concentrated
+CUST00954,14,30,57939.28,Home & Kitchen,30.72,3,4,4,11,Standard
+CUST00923,19,19,57876.99,Electronics,91.96,3,3,4,10,Category-Concentrated
+CUST02490,33,18,57849.63,Electronics,90.06,2,3,4,9,Category-Concentrated
+CUST01037,3,41,57835.58,Electronics,40.87,5,5,4,14,Frequent Buyer
+CUST01792,5,24,57796.78,Electronics,71.16,4,4,4,12,Category-Concentrated
+CUST01521,14,24,57707.58,Electronics,75.84,3,4,4,11,Category-Concentrated
+CUST01925,2,24,57703.64,Home & Kitchen,34.61,5,4,4,13,Standard
+CUST01995,7,20,57505.79,Electronics,93.19,4,3,4,11,Category-Concentrated
+CUST01980,18,26,57455.65,Sports & Outdoors,37.54,3,4,4,11,Standard
+CUST00910,13,24,57422.97,Electronics,40.76,3,4,4,11,Standard
+CUST00268,8,24,57422.14,Electronics,54.9,4,4,4,12,Standard
+CUST02220,3,30,57355.63,Apparel,41.97,5,4,4,13,Standard
+CUST00701,19,31,57280.93,Electronics,34.49,3,4,4,11,Standard
+CUST01136,19,36,57200.77,Beauty & Personal Care,23.42,3,5,4,12,Frequent Buyer
+CUST00255,16,35,57173.29,Electronics,43.76,3,5,4,12,Frequent Buyer
+CUST00771,3,26,57139.42,Electronics,49.99,5,4,4,13,Standard
+CUST00534,9,24,57037.81,Home & Kitchen,89.36,4,4,4,12,Category-Concentrated
+CUST01053,1,28,57013.15,Electronics,42.83,5,4,4,13,Standard
+CUST01468,7,28,56958.82,Sports & Outdoors,28.92,4,4,4,12,Standard
+CUST02024,2,34,56888.19,Electronics,65.12,5,5,4,14,Frequent Buyer
+CUST00200,3,31,56851.29,Electronics,42.47,5,4,4,13,Standard
+CUST00374,2,31,56837.5,Electronics,47.87,5,4,4,13,Standard
+CUST01652,32,36,56747.68,Electronics,33.75,2,5,4,11,Frequent Buyer
+CUST00889,7,23,56641.86,Electronics,60.34,4,4,4,12,Category-Concentrated
+CUST01785,15,32,56609.52,Electronics,50.68,3,4,4,11,Standard
+CUST00108,2,34,56602.15,Electronics,43.23,5,5,4,14,Frequent Buyer
+CUST02278,5,39,56471.69,Beauty & Personal Care,41.13,4,5,4,13,Frequent Buyer
+CUST01531,3,27,56439.25,Electronics,62.19,5,4,4,13,Category-Concentrated
+CUST02114,65,20,56428.42,Home & Kitchen,68.96,1,3,4,8,Category-Concentrated
+CUST00553,4,27,56425.77,Electronics,39.77,5,4,4,13,Standard
+CUST00918,7,34,56254.1,Electronics,36.49,4,5,4,13,Frequent Buyer
+CUST02094,1,29,56212.69,Apparel,50.8,5,4,4,13,Standard
+CUST01050,5,35,56153.24,Electronics,48.97,4,5,4,13,Frequent Buyer
+CUST02127,43,29,56083.7,Apparel,35.85,2,4,4,10,Standard
+CUST00581,17,19,56010.05,Electronics,92.16,3,3,4,10,Category-Concentrated
+CUST02477,1,43,55991.53,Electronics,32.01,5,5,4,14,Frequent Buyer
+CUST01769,20,34,55628.5,Electronics,37.73,3,5,4,12,Frequent Buyer
+CUST00580,6,25,55585.26,Home & Kitchen,59.78,4,4,4,12,Standard
+CUST00893,4,33,55286.83,Electronics,43.55,4,5,4,13,Frequent Buyer
+CUST00416,20,33,54960.2,Sports & Outdoors,30.43,3,5,4,12,Frequent Buyer
+CUST02442,3,40,54940.35,Electronics,35.4,5,5,4,14,Frequent Buyer
+CUST01360,1,26,54886.84,Home & Kitchen,54.42,5,4,4,13,Standard
+CUST01054,6,29,54884.65,Electronics,41.29,4,4,4,12,Standard
+CUST00376,59,19,54664.61,Electronics,57.08,1,3,4,8,Standard
+CUST00953,17,28,54640.72,Home & Kitchen,50.64,3,4,4,11,Standard
+CUST02073,7,30,54569.44,Home & Kitchen,39.75,4,4,4,12,Standard
+CUST01616,1,23,54559.34,Electronics,64.13,5,4,4,13,Category-Concentrated
+CUST02498,1,34,54520.4,Home & Kitchen,52.8,5,5,4,14,Frequent Buyer
+CUST00784,4,18,54518.13,Electronics,89.64,5,3,4,12,Category-Concentrated
+CUST01922,3,37,54517.62,Electronics,30.61,5,5,4,14,Frequent Buyer
+CUST02294,8,25,54499.18,Home & Kitchen,48.18,4,4,4,12,Standard
+CUST00970,4,32,54412.66,Sports & Outdoors,54.93,5,4,4,13,Standard
+CUST01215,14,31,54412.22,Home & Kitchen,39.08,3,4,4,11,Standard
+CUST00450,8,17,54206.0,Electronics,88.36,4,3,4,11,Category-Concentrated
+CUST00571,8,35,54125.6,Apparel,37.4,4,5,4,13,Frequent Buyer
+CUST01993,3,25,54101.38,Electronics,32.26,5,4,4,13,Standard
+CUST00539,1,28,54069.87,Electronics,56.48,5,4,4,13,Standard
+CUST01974,26,31,53865.65,Sports & Outdoors,62.98,2,4,4,10,Category-Concentrated
+CUST01591,4,34,53799.55,Electronics,34.02,4,5,4,13,Frequent Buyer
+CUST01880,62,21,53754.37,Electronics,78.4,1,3,4,8,Category-Concentrated
+CUST00687,18,14,53725.18,Electronics,96.9,3,2,4,9,Category-Concentrated
+CUST01947,7,29,53690.47,Home & Kitchen,56.22,4,4,4,12,Standard
+CUST02382,12,38,53644.92,Electronics,35.67,3,5,4,12,Frequent Buyer
+CUST01304,3,32,53639.6,Electronics,35.36,5,4,4,13,Standard
+CUST02174,1,27,53602.14,Home & Kitchen,55.81,5,4,4,13,Standard
+CUST00556,5,28,53565.27,Electronics,58.15,4,4,4,12,Standard
+CUST01845,11,30,53553.98,Home & Kitchen,47.0,3,4,4,11,Standard
+CUST00878,9,26,53497.15,Home & Kitchen,59.01,4,4,4,12,Standard
+CUST01370,5,30,53297.69,Electronics,32.69,4,4,4,12,Standard
+CUST02125,3,16,53291.67,Electronics,91.41,5,3,4,12,Category-Concentrated
+CUST02383,6,29,53232.33,Home & Kitchen,64.07,4,4,4,12,Category-Concentrated
+CUST01512,34,30,53171.88,Sports & Outdoors,48.05,2,4,4,10,Standard
+CUST01064,3,14,53138.22,Electronics,90.75,5,2,4,11,Category-Concentrated
+CUST01628,3,23,53078.06,Apparel,38.26,5,4,4,13,Standard
+CUST01944,6,32,53062.92,Home & Kitchen,32.1,4,4,4,12,Standard
+CUST00809,6,21,53031.53,Home & Kitchen,66.59,4,3,4,11,Category-Concentrated
+CUST01435,16,29,52987.41,Home & Kitchen,47.24,3,4,4,11,Standard
+CUST01246,2,34,52925.01,Apparel,37.14,5,5,4,14,Frequent Buyer
+CUST00686,40,30,52807.69,Electronics,45.51,2,4,4,10,Standard
+CUST00909,6,25,52759.8,Electronics,59.48,4,4,4,12,Standard
+CUST02184,50,20,52720.81,Electronics,71.39,2,3,4,9,Category-Concentrated
+CUST02081,2,25,52703.52,Home & Kitchen,77.15,5,4,4,13,Category-Concentrated
+CUST00538,1,29,52692.67,Electronics,65.62,5,4,4,13,Category-Concentrated
+CUST01330,12,26,52680.87,Home & Kitchen,47.52,3,4,4,11,Standard
+CUST00190,18,27,52679.19,Sports & Outdoors,37.32,3,4,4,11,Standard
+CUST01887,1,32,52621.55,Apparel,30.16,5,4,4,13,Standard
+CUST01722,10,29,52605.94,Electronics,47.37,3,4,4,11,Standard
+CUST02289,5,27,52535.4,Electronics,64.73,4,4,4,12,Category-Concentrated
+CUST01811,6,32,52477.19,Apparel,33.15,4,4,4,12,Standard
+CUST00355,1,16,52461.83,Electronics,85.58,5,3,4,12,Category-Concentrated
+CUST00462,26,21,52457.47,Electronics,76.21,2,3,4,9,Category-Concentrated
+CUST01915,2,39,52399.03,Electronics,45.45,5,5,4,14,Frequent Buyer
+CUST01511,3,32,52364.8,Home & Kitchen,57.56,5,4,4,13,Standard
+CUST02344,6,37,52325.35,Home & Kitchen,31.82,4,5,4,13,Frequent Buyer
+CUST01814,1,35,52306.64,Electronics,45.66,5,5,4,14,Frequent Buyer
+CUST02099,2,37,52260.2,Grocery,34.49,5,5,4,14,Frequent Buyer
+CUST01550,17,29,52237.16,Apparel,60.87,3,4,4,11,Category-Concentrated
+CUST01798,8,31,52214.4,Electronics,51.98,4,4,4,12,Standard
+CUST00084,3,33,52172.43,Electronics,30.59,5,5,4,14,Frequent Buyer
+CUST00067,4,16,51871.1,Electronics,88.71,5,3,4,12,Category-Concentrated
+CUST01520,9,35,51865.62,Electronics,41.08,4,5,4,13,Frequent Buyer
+CUST01346,8,17,51842.03,Electronics,92.18,4,3,4,11,Category-Concentrated
+CUST00199,3,26,51549.47,Electronics,65.26,5,4,4,13,Category-Concentrated
+CUST01024,6,18,51545.76,Electronics,93.09,4,3,4,11,Category-Concentrated
+CUST01117,6,20,51494.53,Electronics,76.9,4,3,4,11,Category-Concentrated
+CUST01276,8,30,51483.95,Sports & Outdoors,62.66,4,4,4,12,Category-Concentrated
+CUST01598,6,27,51430.18,Home & Kitchen,75.32,4,4,4,12,Category-Concentrated
+CUST01415,20,35,51420.67,Home & Kitchen,32.12,3,5,4,12,Frequent Buyer
+CUST00456,5,39,51410.17,Apparel,40.87,4,5,4,13,Frequent Buyer
+CUST01651,18,30,51386.55,Electronics,45.68,3,4,4,11,Standard
+CUST01597,5,40,51360.43,Sports & Outdoors,26.13,4,5,4,13,Frequent Buyer
+CUST01943,2,27,51205.53,Home & Kitchen,92.1,5,4,4,13,Category-Concentrated
+CUST01941,1,37,51142.92,Electronics,45.68,5,5,4,14,Frequent Buyer
+CUST01783,14,29,51111.07,Electronics,51.24,3,4,4,11,Standard
+CUST00589,15,21,51050.58,Home & Kitchen,41.72,3,3,4,10,Standard
+CUST00095,3,28,51007.05,Sports & Outdoors,33.86,5,4,4,13,Standard
+CUST01164,1,30,50851.42,Apparel,37.11,5,4,4,13,Standard
+CUST01542,3,28,50811.72,Electronics,41.62,5,4,4,13,Standard
+CUST02474,33,12,50669.04,Electronics,98.14,2,2,4,8,Potentially Inactive
+CUST02478,7,28,50578.35,Apparel,46.42,4,4,4,12,Standard
+CUST00307,9,21,50405.35,Electronics,84.91,4,3,4,11,Category-Concentrated
+CUST01509,3,29,50382.4,Apparel,34.6,5,4,4,13,Standard
+CUST01710,3,34,50312.73,Electronics,45.03,5,5,4,14,Frequent Buyer
+CUST01055,1,31,50310.36,Apparel,51.27,5,4,4,13,Standard
+CUST00172,5,13,50012.18,Electronics,95.68,4,2,4,10,Category-Concentrated
+CUST00330,15,31,49937.01,Electronics,36.69,3,4,4,11,Standard
+CUST00050,24,26,49916.32,Home & Kitchen,45.59,2,4,4,10,Standard
+CUST01063,6,23,49877.31,Electronics,57.91,4,4,4,12,Standard
+CUST00805,8,22,49808.91,Home & Kitchen,72.38,4,4,4,12,Category-Concentrated
+CUST02247,12,29,49800.23,Apparel,41.38,3,4,4,11,Standard
+CUST00204,5,27,49784.28,Electronics,52.56,4,4,4,12,Standard
+CUST02082,40,23,49610.53,Home & Kitchen,69.82,2,4,4,10,Category-Concentrated
+CUST00644,2,24,49591.32,Home & Kitchen,49.88,5,4,4,13,Standard
+CUST00147,21,26,49541.1,Apparel,58.41,3,4,4,11,Standard
+CUST02367,25,25,49525.36,Electronics,62.6,2,4,4,10,Category-Concentrated
+CUST01000,10,26,49499.18,Electronics,33.8,4,4,4,12,Standard
+CUST00103,4,26,49292.13,Electronics,40.01,5,4,4,13,Standard
+CUST02110,1,35,49207.27,Home & Kitchen,39.29,5,5,4,14,Frequent Buyer
+CUST01445,3,30,49122.41,Electronics,48.1,5,4,4,13,Standard
+CUST00197,5,16,49102.79,Electronics,93.02,4,3,4,11,Category-Concentrated
+CUST00682,3,32,49082.87,Electronics,43.4,5,4,4,13,Standard
+CUST00369,9,30,49082.35,Apparel,50.11,4,4,4,12,Standard
+CUST01664,13,35,48989.56,Electronics,27.72,3,5,4,12,Frequent Buyer
+CUST00975,17,30,48936.66,Electronics,24.06,3,4,4,11,Standard
+CUST01227,15,17,48890.11,Electronics,91.44,3,3,4,10,Category-Concentrated
+CUST00044,3,19,48868.69,Electronics,83.35,5,3,4,12,Category-Concentrated
+CUST01354,5,25,48762.15,Sports & Outdoors,50.1,4,4,4,12,Standard
+CUST02240,63,13,48636.16,Electronics,92.74,1,2,4,7,Potentially Inactive
+CUST01338,24,20,48622.0,Home & Kitchen,95.33,2,3,4,9,Category-Concentrated
+CUST00113,26,31,48618.85,Electronics,43.78,2,4,4,10,Standard
+CUST02189,3,31,48584.84,Electronics,49.5,5,4,4,13,Standard
+CUST00551,10,25,48546.38,Home & Kitchen,67.2,4,4,4,12,Category-Concentrated
+CUST02158,3,33,48496.97,Electronics,43.41,5,5,4,14,Frequent Buyer
+CUST00469,2,29,48323.79,Electronics,42.91,5,4,4,13,Standard
+CUST01835,15,27,48245.55,Sports & Outdoors,69.67,3,4,4,11,Category-Concentrated
+CUST00698,14,14,48241.29,Electronics,97.12,3,2,4,9,Category-Concentrated
+CUST02370,49,18,48152.53,Electronics,75.61,2,3,4,9,Category-Concentrated
+CUST01047,18,31,48107.88,Electronics,55.08,3,4,4,11,Standard
+CUST01240,14,32,47849.02,Home & Kitchen,30.5,3,4,4,11,Standard
+CUST02226,38,27,47732.91,Electronics,34.58,2,4,4,10,Standard
+CUST00756,17,26,47717.94,Electronics,57.88,3,4,4,11,Standard
+CUST01734,1,28,47707.69,Sports & Outdoors,58.03,5,4,4,13,Standard
+CUST01443,8,34,47701.81,Electronics,38.56,4,5,4,13,Frequent Buyer
+CUST02124,3,30,47698.24,Home & Kitchen,67.42,5,4,4,13,Category-Concentrated
+CUST01067,125,14,47649.48,Electronics,95.57,1,2,4,7,Potentially Inactive
+CUST00496,15,25,47601.33,Home & Kitchen,78.16,3,4,4,11,Category-Concentrated
+CUST01124,6,27,47451.24,Electronics,61.47,4,4,4,12,Category-Concentrated
+CUST01803,4,29,47270.17,Electronics,41.83,5,4,4,13,Standard
+CUST02285,21,31,47202.86,Apparel,41.34,3,4,4,11,Standard
+CUST01259,22,19,47199.6,Electronics,80.35,2,3,4,9,Category-Concentrated
+CUST02237,48,25,47192.02,Electronics,51.22,2,4,4,10,Standard
+CUST01885,9,27,47027.32,Electronics,34.63,4,4,4,12,Standard
+CUST01232,44,11,46959.72,Electronics,97.27,2,2,4,8,Potentially Inactive
+CUST00952,14,43,46912.93,Home & Kitchen,34.14,3,5,4,12,Frequent Buyer
+CUST01765,10,26,46861.84,Home & Kitchen,57.45,3,4,4,11,Standard
+CUST00943,7,33,46764.55,Home & Kitchen,22.26,4,5,4,13,Frequent Buyer
+CUST01368,18,30,46751.39,Electronics,46.06,3,4,4,11,Standard
+CUST01013,6,24,46691.59,Home & Kitchen,90.95,4,4,4,12,Category-Concentrated
+CUST01891,12,31,46553.63,Electronics,30.34,3,4,4,11,Standard
+CUST01904,7,30,46370.11,Electronics,36.59,4,4,4,12,Standard
+CUST00963,5,28,46369.66,Electronics,42.81,4,4,4,12,Standard
+CUST01237,18,26,46359.22,Home & Kitchen,44.08,3,4,4,11,Standard
+CUST01697,35,22,46349.46,Electronics,59.29,2,4,4,10,Standard
+CUST02408,1,26,46337.93,Home & Kitchen,47.69,5,4,4,13,Standard
+CUST00016,13,30,46045.16,Sports & Outdoors,31.58,3,4,4,11,Standard
+CUST01762,57,33,45984.13,Grocery,30.04,1,5,4,10,Frequent Buyer
+CUST01853,10,18,45928.67,Electronics,84.9,3,3,4,10,Category-Concentrated
+CUST01544,11,21,45894.12,Electronics,41.47,3,3,4,10,Standard
+CUST02417,18,29,45870.99,Electronics,39.68,3,4,4,11,Standard
+CUST01526,25,28,45865.62,Electronics,39.77,2,4,4,10,Standard
+CUST00494,22,18,45735.97,Home & Kitchen,50.05,2,3,4,9,Standard
+CUST00828,18,28,45735.17,Home & Kitchen,68.55,3,4,4,11,Category-Concentrated
+CUST01857,9,34,45685.29,Electronics,25.45,4,5,4,13,Frequent Buyer
+CUST00146,13,33,45609.46,Electronics,27.16,3,5,4,12,Frequent Buyer
+CUST01784,16,29,45436.93,Electronics,27.78,3,4,4,11,Standard
+CUST00924,27,27,45418.0,Apparel,72.84,2,4,4,10,Category-Concentrated
+CUST01151,4,29,45411.89,Electronics,28.11,5,4,4,13,Standard
+CUST01094,10,24,45373.76,Apparel,36.76,4,4,4,12,Standard
+CUST01269,26,18,45202.95,Electronics,88.55,2,3,4,9,Category-Concentrated
+CUST02281,1,27,45198.92,Sports & Outdoors,62.82,5,4,4,13,Category-Concentrated
+CUST02376,48,30,45188.07,Electronics,35.12,2,4,4,10,Standard
+CUST02399,8,22,45165.49,Electronics,29.18,4,4,4,12,Standard
+CUST02438,128,10,45114.91,Electronics,72.2,1,2,4,7,Potentially Inactive
+CUST02341,13,24,45036.91,Electronics,54.23,3,4,4,11,Standard
+CUST01191,103,18,44956.07,Home & Kitchen,78.55,1,3,4,8,Category-Concentrated
+CUST00440,15,28,44937.51,Home & Kitchen,78.26,3,4,4,11,Category-Concentrated
+CUST01463,13,30,44890.92,Sports & Outdoors,49.41,3,4,4,11,Standard
+CUST00037,1,30,44884.75,Apparel,46.63,5,4,4,13,Standard
+CUST02379,45,31,44860.62,Electronics,41.2,2,4,4,10,Standard
+CUST02327,2,25,44816.41,Electronics,45.57,5,4,4,13,Standard
+CUST00584,3,16,44813.0,Electronics,84.47,5,3,4,12,Category-Concentrated
+CUST01102,12,31,44805.34,Home & Kitchen,29.61,3,4,4,11,Standard
+CUST00396,19,21,44770.03,Electronics,49.89,3,3,4,10,Standard
+CUST01298,26,31,44755.34,Apparel,40.94,2,4,4,10,Standard
+CUST01052,7,26,44694.82,Apparel,37.83,4,4,4,12,Standard
+CUST01820,4,23,44644.81,Sports & Outdoors,67.75,5,4,4,13,Category-Concentrated
+CUST01749,23,15,44630.93,Electronics,94.55,2,3,4,9,Category-Concentrated
+CUST01499,22,29,44443.58,Beauty & Personal Care,34.28,2,4,4,10,Standard
+CUST00009,16,30,44365.57,Electronics,40.14,3,4,4,11,Standard
+CUST00545,5,27,44365.39,Home & Kitchen,51.32,4,4,4,12,Standard
+CUST01730,17,18,44313.03,Electronics,89.71,3,3,4,10,Category-Concentrated
+CUST00022,22,14,44308.88,Electronics,88.01,2,3,4,9,Category-Concentrated
+CUST00823,4,36,44263.64,Beauty & Personal Care,32.37,4,5,4,13,Frequent Buyer
+CUST02305,3,22,44255.14,Sports & Outdoors,57.65,5,4,4,13,Standard
+CUST02332,70,13,44210.91,Electronics,88.98,1,2,4,7,Potentially Inactive
+CUST01639,14,30,44162.05,Electronics,39.56,3,4,4,11,Standard
+CUST01755,5,29,43906.43,Electronics,36.88,4,4,4,12,Standard
+CUST01858,4,27,43848.65,Electronics,41.1,4,4,4,12,Standard
+CUST01282,16,21,43835.17,Home & Kitchen,80.49,3,3,4,10,Category-Concentrated
+CUST01901,10,17,43758.48,Electronics,91.25,4,3,4,11,Category-Concentrated
+CUST01369,15,29,43747.64,Home & Kitchen,32.77,3,4,4,11,Standard
+CUST01405,13,31,43727.89,Grocery,30.32,3,4,4,11,Standard
+CUST01584,11,19,43725.77,Home & Kitchen,50.6,3,3,4,10,Standard
+CUST00283,3,31,43544.87,Home & Kitchen,41.54,5,4,4,13,Standard
+CUST00546,33,15,43376.01,Electronics,86.49,2,3,4,9,Category-Concentrated
+CUST01450,2,26,43282.31,Electronics,37.23,5,4,4,13,Standard
+CUST00348,28,23,43281.86,Electronics,35.82,2,4,4,10,Standard
+CUST01348,4,15,43226.4,Home & Kitchen,82.12,4,3,4,11,Category-Concentrated
+CUST02224,12,24,43206.78,Apparel,44.15,3,4,4,11,Standard
+CUST02069,4,30,43124.92,Electronics,29.12,4,4,4,12,Standard
+CUST00218,6,33,43114.26,Electronics,36.27,4,5,4,13,Frequent Buyer
+CUST00927,13,28,43106.73,Sports & Outdoors,51.33,3,4,4,11,Standard
+CUST00272,17,24,43101.97,Electronics,34.4,3,4,4,11,Standard
+CUST00885,22,33,43082.17,Electronics,30.8,2,5,4,11,Frequent Buyer
+CUST02500,3,19,43037.42,Home & Kitchen,94.3,5,3,4,12,Category-Concentrated
+CUST02353,8,24,42874.98,Sports & Outdoors,30.12,4,4,4,12,Standard
+CUST00175,23,16,42854.34,Electronics,57.42,2,3,4,9,Standard
+CUST01923,11,30,42844.27,Apparel,51.13,3,4,4,11,Standard
+CUST01179,3,25,42841.8,Electronics,54.97,5,4,4,13,Standard
+CUST00979,5,12,42773.09,Electronics,77.23,4,2,4,10,Category-Concentrated
+CUST00385,2,15,42772.79,Home & Kitchen,95.79,5,3,4,12,Category-Concentrated
+CUST01301,69,13,42764.42,Electronics,63.02,1,2,4,7,Potentially Inactive
+CUST01833,26,20,42753.31,Home & Kitchen,80.75,2,3,4,9,Category-Concentrated
+CUST00398,23,26,42726.7,Apparel,34.64,2,4,4,10,Standard
+CUST01587,8,24,42712.13,Home & Kitchen,40.03,4,4,4,12,Standard
+CUST02260,23,15,42644.94,Electronics,92.11,2,3,4,9,Category-Concentrated
+CUST02169,2,27,42612.17,Electronics,30.25,5,4,4,13,Standard
+CUST00223,9,13,42563.76,Electronics,94.72,4,2,4,10,Category-Concentrated
+CUST00464,3,20,42359.39,Electronics,56.92,5,3,4,12,Standard
+CUST00391,36,15,42327.56,Electronics,78.31,2,3,4,9,Category-Concentrated
+CUST01089,12,20,42305.51,Electronics,81.72,3,3,4,10,Category-Concentrated
+CUST01344,10,16,42286.59,Electronics,87.39,4,3,4,11,Category-Concentrated
+CUST01611,10,33,42261.05,Beauty & Personal Care,43.43,4,5,4,13,Frequent Buyer
+CUST00593,17,30,42231.69,Apparel,30.09,3,4,4,11,Standard
+CUST02047,5,14,42189.26,Electronics,93.88,4,3,4,11,Category-Concentrated
+CUST00569,1,21,42152.11,Home & Kitchen,89.75,5,3,4,12,Category-Concentrated
+CUST00552,2,21,42135.0,Home & Kitchen,45.36,5,3,4,12,Standard
+CUST00792,8,18,42127.18,Home & Kitchen,96.09,4,3,4,11,Category-Concentrated
+CUST01696,18,21,42110.23,Home & Kitchen,80.22,3,3,4,10,Category-Concentrated
+CUST01073,12,16,42093.75,Electronics,92.17,3,3,4,10,Category-Concentrated
+CUST02199,8,35,42031.64,Electronics,36.59,4,5,4,13,Frequent Buyer
+CUST01091,15,32,42010.92,Electronics,47.4,3,4,4,11,Standard
+CUST01738,4,33,41966.86,Beauty & Personal Care,27.33,5,5,4,14,Frequent Buyer
+CUST00946,11,19,41919.29,Electronics,60.87,3,3,4,10,Category-Concentrated
+CUST00392,12,23,41879.57,Apparel,45.63,3,4,4,11,Standard
+CUST00074,33,24,41829.93,Home & Kitchen,44.12,2,4,4,10,Standard
+CUST00153,11,27,41731.36,Electronics,31.44,3,4,4,11,Standard
+CUST02059,6,36,41660.85,Electronics,33.22,4,5,4,13,Frequent Buyer
+CUST00169,13,18,41562.54,Electronics,44.53,3,3,4,10,Standard
+CUST00417,2,29,41507.26,Electronics,33.83,5,4,4,13,Standard
+CUST01540,32,21,41470.38,Sports & Outdoors,70.98,2,3,4,9,Category-Concentrated
+CUST02013,14,21,41469.44,Apparel,41.79,3,3,4,10,Standard
+CUST00675,3,20,41467.37,Home & Kitchen,74.97,5,3,4,12,Category-Concentrated
+CUST00407,11,33,41408.17,Home & Kitchen,25.35,3,5,4,12,Frequent Buyer
+CUST02470,12,25,41381.78,Sports & Outdoors,51.78,3,4,4,11,Standard
+CUST02000,4,24,41351.41,Sports & Outdoors,79.35,5,4,4,13,Category-Concentrated
+CUST00323,42,34,41310.34,Beauty & Personal Care,23.54,2,5,4,11,Frequent Buyer
+CUST00302,7,22,41303.47,Electronics,49.14,4,4,4,12,Standard
+CUST01877,3,31,41302.92,Electronics,43.0,5,4,4,13,Standard
+CUST02397,2,20,41217.48,Home & Kitchen,28.11,5,3,4,12,Standard
+CUST01343,23,14,41122.0,Electronics,90.5,2,2,4,8,Potentially Inactive
+CUST01317,20,23,41104.81,Home & Kitchen,64.3,3,4,4,11,Category-Concentrated
+CUST00991,1,13,41094.71,Electronics,89.48,5,2,4,11,Category-Concentrated
+CUST01997,18,29,41035.59,Home & Kitchen,41.83,3,4,4,11,Standard
+CUST02446,7,21,41000.09,Home & Kitchen,93.13,4,3,4,11,Category-Concentrated
+CUST01878,1,26,40892.71,Home & Kitchen,56.99,5,4,4,13,Standard
+CUST02128,19,26,40828.63,Electronics,36.24,3,4,4,11,Standard
+CUST00378,68,12,40797.87,Electronics,84.37,1,2,4,7,Potentially Inactive
+CUST01404,7,25,40678.24,Home & Kitchen,52.25,4,4,4,12,Standard
+CUST00036,6,19,40666.06,Home & Kitchen,55.92,4,3,4,11,Standard
+CUST02316,4,23,40507.81,Electronics,49.12,4,4,4,12,Standard
+CUST01434,2,24,40505.62,Electronics,31.68,5,4,4,13,Standard
+CUST01255,7,29,40487.58,Grocery,26.22,4,4,4,12,Standard
+CUST00375,4,24,40481.79,Grocery,29.83,4,4,4,12,Standard
+CUST00498,1,25,40472.07,Sports & Outdoors,74.19,5,4,4,13,Category-Concentrated
+CUST01998,11,26,40422.81,Apparel,33.17,3,4,4,11,Standard
+CUST02055,18,28,40413.39,Electronics,28.59,3,4,4,11,Standard
+CUST01532,4,31,40403.63,Electronics,30.81,4,4,4,12,Standard
+CUST01065,14,25,40327.23,Electronics,38.04,3,4,4,11,Standard
+CUST02469,25,15,40318.08,Home & Kitchen,84.89,2,3,4,9,Category-Concentrated
+CUST00352,6,30,40300.95,Home & Kitchen,43.07,4,4,4,12,Standard
+CUST02032,24,23,40279.02,Home & Kitchen,71.55,2,4,4,10,Category-Concentrated
+CUST00328,25,27,40270.59,Apparel,88.05,2,4,4,10,Category-Concentrated
+CUST02137,6,28,40215.4,Home & Kitchen,29.23,4,4,4,12,Standard
+CUST00173,5,26,40154.56,Sports & Outdoors,28.24,4,4,4,12,Standard
+CUST00311,6,20,40109.93,Home & Kitchen,90.03,4,3,4,11,Category-Concentrated
+CUST01239,16,28,40074.83,Home & Kitchen,32.57,3,4,4,11,Standard
+CUST00994,8,21,40046.26,Electronics,36.21,4,3,4,11,Standard
+CUST01149,32,16,39994.84,Home & Kitchen,66.43,2,3,4,9,Category-Concentrated
+CUST00706,8,12,39962.45,Electronics,95.16,4,2,4,10,Category-Concentrated
+CUST01879,35,21,39909.28,Sports & Outdoors,56.31,2,3,4,9,Standard
+CUST01079,42,24,39897.51,Apparel,88.71,2,4,4,10,Category-Concentrated
+CUST02307,38,17,39885.8,Electronics,86.86,2,3,4,9,Category-Concentrated
+CUST01600,26,30,39853.09,Apparel,39.94,2,4,4,10,Standard
+CUST01455,6,26,39830.14,Electronics,24.47,4,4,4,12,Standard
+CUST01313,84,12,39793.04,Electronics,98.43,1,2,4,7,Potentially Inactive
+CUST00985,2,27,39740.03,Beauty & Personal Care,29.19,5,4,4,13,Standard
+CUST02121,6,20,39651.87,Home & Kitchen,58.94,4,3,4,11,Standard
+CUST01727,33,19,39616.95,Home & Kitchen,43.04,2,3,4,9,Standard
+CUST00661,9,22,39616.79,Electronics,47.26,4,4,4,12,Standard
+CUST00899,43,26,39609.19,Apparel,46.49,2,4,4,10,Standard
+CUST02306,7,24,39572.85,Electronics,36.11,4,4,4,12,Standard
+CUST02173,2,17,39506.99,Home & Kitchen,75.88,5,3,4,12,Category-Concentrated
+CUST01184,38,30,39431.92,Apparel,31.87,2,4,4,10,Standard
+CUST00781,6,31,39407.08,Grocery,28.11,4,4,4,12,Standard
+CUST01602,26,27,39399.05,Electronics,43.96,2,4,4,10,Standard
+CUST01582,5,28,39375.62,Electronics,40.21,4,4,4,12,Standard
+CUST02374,21,21,39348.92,Apparel,40.63,3,3,4,10,Standard
+CUST02017,9,22,39267.68,Electronics,42.8,4,4,4,12,Standard
+CUST00550,11,20,39260.56,Home & Kitchen,83.4,3,3,4,10,Category-Concentrated
+CUST02009,18,23,39259.71,Sports & Outdoors,45.3,3,4,4,11,Standard
+CUST02451,21,11,39222.47,Electronics,86.94,2,2,4,8,Potentially Inactive
+CUST02079,9,31,39188.23,Apparel,32.54,4,4,4,12,Standard
+CUST00196,8,26,39121.33,Apparel,35.9,4,4,4,12,Standard
+CUST02117,11,24,38943.18,Electronics,41.12,3,4,4,11,Standard
+CUST02415,20,20,38919.12,Home & Kitchen,65.1,3,3,4,10,Category-Concentrated
+CUST00207,1,34,38908.35,Apparel,42.9,5,5,4,14,Frequent Buyer
+CUST00629,11,24,38884.08,Apparel,59.99,3,4,4,11,Standard
+CUST02444,57,21,38738.21,Home & Kitchen,87.45,1,3,4,8,Category-Concentrated
+CUST00560,10,20,38674.01,Home & Kitchen,95.38,4,3,4,11,Category-Concentrated
+CUST01645,4,29,38592.67,Electronics,25.58,4,4,4,12,Standard
+CUST01657,4,25,38546.99,Electronics,41.19,4,4,4,12,Standard
+CUST02421,2,29,38494.9,Beauty & Personal Care,31.83,5,4,4,13,Standard
+CUST02295,33,30,38432.75,Grocery,32.88,2,4,4,10,Standard
+CUST01846,39,14,38372.05,Electronics,50.35,2,3,4,9,Standard
+CUST01653,8,31,38349.15,Grocery,35.21,4,4,4,12,Standard
+CUST00379,4,23,38295.76,Home & Kitchen,83.67,5,4,4,13,Category-Concentrated
+CUST00163,4,29,38248.75,Beauty & Personal Care,42.53,5,4,4,13,Standard
+CUST01919,10,21,38213.89,Home & Kitchen,96.09,4,3,4,11,Category-Concentrated
+CUST02043,3,13,38170.87,Electronics,97.47,5,2,4,11,Category-Concentrated
+CUST00806,2,24,38020.72,Electronics,42.89,5,4,4,13,Standard
+CUST02398,1,28,38018.88,Electronics,37.62,5,4,4,13,Standard
+CUST01222,15,30,38007.33,Beauty & Personal Care,31.99,3,4,4,11,Standard
+CUST00562,2,23,38001.74,Electronics,31.53,5,4,4,13,Standard
+CUST01472,5,28,37981.51,Home & Kitchen,25.59,4,4,4,12,Standard
+CUST01046,19,21,37972.34,Apparel,45.99,3,3,4,10,Standard
+CUST01571,4,16,37920.67,Home & Kitchen,81.46,4,3,4,11,Category-Concentrated
+CUST00112,5,31,37909.2,Electronics,45.85,4,4,4,12,Standard
+CUST01573,48,12,37884.85,Electronics,77.41,2,2,4,8,Potentially Inactive
+CUST00968,18,22,37857.83,Apparel,40.29,3,4,4,11,Standard
+CUST00757,10,29,37837.44,Grocery,30.54,3,4,4,11,Standard
+CUST00901,43,24,37809.26,Apparel,51.05,2,4,4,10,Standard
+CUST00669,10,27,37726.58,Apparel,51.49,4,4,4,12,Standard
+CUST01488,49,13,37652.64,Electronics,91.92,2,2,4,8,Potentially Inactive
+CUST01622,5,22,37648.01,Apparel,43.03,4,4,4,12,Standard
+CUST00467,3,26,37628.64,Apparel,61.34,5,4,4,13,Category-Concentrated
+CUST00097,8,13,37604.84,Electronics,83.08,4,2,4,10,Category-Concentrated
+CUST01971,6,21,37588.35,Apparel,54.36,4,3,4,11,Standard
+CUST01496,1,13,37459.27,Electronics,94.04,5,2,4,11,Category-Concentrated
+CUST01396,8,22,37431.87,Electronics,45.79,4,4,4,12,Standard
+CUST02172,42,22,37426.69,Apparel,46.16,2,4,4,10,Standard
+CUST00654,3,29,37419.47,Electronics,28.37,5,4,4,13,Standard
+CUST01621,28,20,37369.9,Apparel,61.11,2,3,4,9,Category-Concentrated
+CUST01367,36,22,37227.96,Beauty & Personal Care,24.94,2,4,4,10,Standard
+CUST00898,19,19,37179.55,Electronics,58.26,3,3,4,10,Standard
+CUST01976,84,25,37091.4,Electronics,54.21,1,4,4,9,Standard
+CUST02075,1,24,36929.07,Home & Kitchen,93.18,5,4,4,13,Category-Concentrated
+CUST01077,14,24,36925.92,Apparel,81.64,3,4,4,11,Category-Concentrated
+CUST01284,14,18,36925.21,Home & Kitchen,92.52,3,3,4,10,Category-Concentrated
+CUST01004,13,30,36910.18,Grocery,39.62,3,4,4,11,Standard
+CUST01036,25,26,36901.61,Apparel,69.16,2,4,4,10,Category-Concentrated
+CUST01530,20,26,36899.21,Electronics,35.63,3,4,4,11,Standard
+CUST02418,18,24,36867.31,Apparel,55.09,3,4,4,11,Standard
+CUST01818,35,19,36861.83,Home & Kitchen,90.32,2,3,4,9,Category-Concentrated
+CUST02280,36,27,36856.38,Apparel,90.11,2,4,4,10,Category-Concentrated
+CUST01504,3,20,36793.36,Apparel,70.31,5,3,4,12,Category-Concentrated
+CUST00445,2,28,36769.18,Beauty & Personal Care,36.27,5,4,3,12,Standard
+CUST01366,8,21,36741.74,Home & Kitchen,85.59,4,3,3,10,Category-Concentrated
+CUST00751,18,25,36616.8,Electronics,29.41,3,4,3,10,Standard
+CUST01629,3,31,36603.05,Home & Kitchen,26.13,5,4,3,12,Standard
+CUST00076,15,23,36591.87,Apparel,43.26,3,4,3,10,Standard
+CUST00154,32,19,36533.53,Home & Kitchen,78.74,2,3,3,8,Category-Concentrated
+CUST00752,24,22,36445.32,Apparel,39.8,2,4,3,9,Standard
+CUST01636,12,20,36438.7,Apparel,84.18,3,3,3,9,Category-Concentrated
+CUST00183,1,16,36413.47,Electronics,54.64,5,3,3,11,Standard
+CUST01668,4,22,36402.5,Sports & Outdoors,46.47,4,4,3,11,Standard
+CUST00738,13,14,36376.61,Electronics,44.81,3,2,3,8,Standard
+CUST00536,20,24,36360.05,Home & Kitchen,33.55,3,4,3,10,Standard
+CUST02481,34,19,36326.52,Home & Kitchen,98.87,2,3,3,8,Category-Concentrated
+CUST02293,19,19,36294.98,Home & Kitchen,61.11,3,3,3,9,Category-Concentrated
+CUST02433,20,19,36291.15,Home & Kitchen,97.29,3,3,3,9,Category-Concentrated
+CUST00938,8,24,36273.04,Electronics,37.98,4,4,3,11,Standard
+CUST02355,23,12,36203.83,Electronics,96.2,2,2,3,7,Potentially Inactive
+CUST01605,21,19,36110.84,Electronics,65.72,3,3,3,9,Category-Concentrated
+CUST00856,9,17,36102.52,Sports & Outdoors,70.7,4,3,3,10,Category-Concentrated
+CUST01425,6,16,36044.63,Apparel,70.9,4,3,3,10,Category-Concentrated
+CUST02186,11,18,35986.7,Electronics,37.81,3,3,3,9,Standard
+CUST00507,10,28,35941.6,Apparel,27.77,3,4,3,10,Standard
+CUST00499,20,14,35938.06,Home & Kitchen,90.48,3,2,3,8,Category-Concentrated
+CUST01430,9,26,35836.22,Grocery,41.15,4,4,3,11,Standard
+CUST02253,4,19,35686.6,Home & Kitchen,67.52,5,3,3,11,Category-Concentrated
+CUST01272,9,18,35662.06,Home & Kitchen,91.55,4,3,3,10,Category-Concentrated
+CUST01127,11,23,35649.67,Apparel,68.52,3,4,3,10,Category-Concentrated
+CUST00277,6,20,35630.34,Electronics,34.8,4,3,3,10,Standard
+CUST00231,10,37,35611.91,Electronics,27.77,4,5,3,12,Frequent Buyer
+CUST02062,23,35,35611.59,Grocery,55.96,2,5,3,10,Frequent Buyer
+CUST01662,1,23,35581.17,Sports & Outdoors,77.35,5,4,3,12,Category-Concentrated
+CUST01113,1,13,35564.51,Electronics,91.86,5,2,3,10,Category-Concentrated
+CUST02246,23,21,35494.86,Electronics,41.04,2,3,3,8,Standard
+CUST02159,24,15,35443.92,Sports & Outdoors,50.06,2,3,3,8,Standard
+CUST01197,1,24,35334.8,Electronics,37.08,5,4,3,12,Standard
+CUST01247,25,16,35324.8,Home & Kitchen,98.66,2,3,3,8,Category-Concentrated
+CUST01773,10,23,35286.66,Sports & Outdoors,78.89,3,4,3,10,Category-Concentrated
+CUST00746,10,25,35254.76,Apparel,69.81,4,4,3,11,Category-Concentrated
+CUST00931,26,20,35193.83,Home & Kitchen,47.69,2,3,3,8,Standard
+CUST00264,20,30,35149.26,Grocery,28.98,3,4,3,10,Standard
+CUST00035,2,11,35143.11,Electronics,96.62,5,2,3,10,Category-Concentrated
+CUST00077,16,24,35132.89,Electronics,29.97,3,4,3,10,Standard
+CUST00195,21,29,35119.39,Grocery,29.63,2,4,3,9,Standard
+CUST00210,8,19,35089.03,Home & Kitchen,92.59,4,3,3,10,Category-Concentrated
+CUST00300,6,18,34998.77,Sports & Outdoors,89.06,4,3,3,10,Category-Concentrated
+CUST01937,21,20,34927.23,Home & Kitchen,86.84,3,3,3,9,Category-Concentrated
+CUST00703,5,23,34908.51,Electronics,30.99,4,4,3,11,Standard
+CUST00690,11,22,34832.81,Apparel,66.35,3,4,3,10,Category-Concentrated
+CUST01154,2,25,34756.06,Electronics,27.93,5,4,3,12,Standard
+CUST00119,3,18,34691.04,Sports & Outdoors,68.33,5,3,3,11,Category-Concentrated
+CUST00373,33,23,34549.58,Sports & Outdoors,74.54,2,4,3,9,Category-Concentrated
+CUST02109,15,32,34520.39,Grocery,24.25,3,4,3,10,Standard
+CUST01464,4,26,34479.35,Home & Kitchen,44.68,5,4,3,12,Standard
+CUST02028,4,13,34474.81,Electronics,86.12,5,2,3,10,Category-Concentrated
+CUST01741,10,30,34409.95,Grocery,30.31,4,4,3,11,Standard
+CUST00515,9,24,34353.2,Grocery,28.23,4,4,3,11,Standard
+CUST01225,5,27,34347.31,Apparel,36.61,4,4,3,11,Standard
+CUST02113,2,15,34320.39,Electronics,51.64,5,3,3,11,Standard
+CUST00308,20,18,34241.86,Home & Kitchen,83.68,3,3,3,9,Category-Concentrated
+CUST02263,33,17,34231.62,Home & Kitchen,77.96,2,3,3,8,Category-Concentrated
+CUST00836,20,12,34193.87,Electronics,87.9,3,2,3,8,Category-Concentrated
+CUST01644,8,20,34132.88,Electronics,65.44,4,3,3,10,Category-Concentrated
+CUST02413,25,18,34132.4,Apparel,48.75,2,3,3,8,Standard
+CUST00976,37,19,34126.89,Apparel,51.86,2,3,3,8,Standard
+CUST00565,15,13,34059.86,Electronics,93.97,3,2,3,8,Category-Concentrated
+CUST00802,5,28,34018.59,Beauty & Personal Care,35.58,4,4,3,11,Standard
+CUST01399,15,19,33979.91,Home & Kitchen,72.92,3,3,3,9,Category-Concentrated
+CUST02209,9,25,33904.79,Grocery,29.11,4,4,3,11,Standard
+CUST02168,7,18,33897.39,Home & Kitchen,87.01,4,3,3,10,Category-Concentrated
+CUST01093,8,24,33822.32,Apparel,54.82,4,4,3,11,Standard
+CUST01180,23,22,33790.14,Electronics,44.18,2,4,3,9,Standard
+CUST01283,11,22,33785.89,Electronics,44.98,3,4,3,10,Standard
+CUST02271,6,21,33724.59,Home & Kitchen,87.83,4,3,3,10,Category-Concentrated
+CUST01961,15,16,33618.84,Home & Kitchen,98.36,3,3,3,9,Category-Concentrated
+CUST00870,9,23,33613.12,Apparel,39.2,4,4,3,11,Standard
+CUST00353,2,28,33499.03,Beauty & Personal Care,41.35,5,4,3,12,Standard
+CUST00663,75,26,33483.17,Grocery,38.21,1,4,3,8,Standard
+CUST00925,65,27,33473.09,Home & Kitchen,30.62,1,4,3,8,Standard
+CUST01709,46,10,33450.63,Electronics,82.03,2,2,3,7,Potentially Inactive
+CUST01725,34,19,33438.64,Apparel,75.65,2,3,3,8,Category-Concentrated
+CUST01703,13,23,33323.39,Electronics,49.89,3,4,3,10,Standard
+CUST00488,3,25,33305.8,Electronics,36.51,5,4,3,12,Standard
+CUST01543,4,18,33265.04,Home & Kitchen,89.1,5,3,3,11,Category-Concentrated
+CUST02058,1,17,33154.85,Apparel,74.31,5,3,3,11,Category-Concentrated
+CUST00010,7,27,33152.46,Apparel,67.72,4,4,3,11,Category-Concentrated
+CUST00847,17,25,33141.04,Apparel,74.45,3,4,3,10,Category-Concentrated
+CUST01100,21,31,33009.77,Books & Media,25.86,3,4,3,10,Standard
+CUST00082,38,17,32933.3,Home & Kitchen,81.12,2,3,3,8,Category-Concentrated
+CUST00517,16,18,32854.59,Apparel,54.06,3,3,3,9,Standard
+CUST01214,1,24,32854.12,Apparel,80.85,5,4,3,12,Category-Concentrated
+CUST00987,3,22,32839.62,Apparel,43.85,5,4,3,12,Standard
+CUST00335,21,28,32716.23,Electronics,27.6,3,4,3,10,Standard
+CUST00263,33,20,32700.13,Electronics,56.69,2,3,3,8,Standard
+CUST02414,5,16,32241.41,Sports & Outdoors,69.85,4,3,3,10,Category-Concentrated
+CUST01566,48,18,32168.48,Home & Kitchen,94.68,2,3,3,8,Category-Concentrated
+CUST00349,34,11,32098.36,Electronics,84.46,2,2,3,7,Potentially Inactive
+CUST00245,8,20,32030.52,Apparel,73.34,4,3,3,10,Category-Concentrated
+CUST01462,10,20,32030.05,Home & Kitchen,77.87,3,3,3,9,Category-Concentrated
+CUST00145,6,21,32028.41,Apparel,87.93,4,3,3,10,Category-Concentrated
+CUST01534,16,12,31988.53,Electronics,69.41,3,2,3,8,Category-Concentrated
+CUST00764,10,25,31940.77,Apparel,25.37,3,4,3,10,Standard
+CUST00144,26,17,31907.85,Home & Kitchen,94.51,2,3,3,8,Category-Concentrated
+CUST02243,6,14,31889.96,Home & Kitchen,64.96,4,2,3,9,Category-Concentrated
+CUST00324,10,20,31746.75,Sports & Outdoors,71.67,4,3,3,10,Category-Concentrated
+CUST00586,1,22,31651.5,Electronics,52.43,5,4,3,12,Standard
+CUST02033,18,24,31565.37,Grocery,39.99,3,4,3,10,Standard
+CUST01585,3,26,31528.38,Grocery,43.37,5,4,3,12,Standard
+CUST02465,22,16,31527.73,Electronics,43.75,2,3,3,8,Standard
+CUST02338,8,20,31521.72,Home & Kitchen,69.61,4,3,3,10,Category-Concentrated
+CUST01177,22,21,31521.21,Home & Kitchen,89.35,2,3,3,8,Category-Concentrated
+CUST01609,4,18,31498.37,Sports & Outdoors,75.39,5,3,3,11,Category-Concentrated
+CUST00611,42,19,31464.09,Home & Kitchen,76.13,2,3,3,8,Category-Concentrated
+CUST01108,7,26,31437.73,Apparel,78.49,4,4,3,11,Category-Concentrated
+CUST01985,2,17,31358.57,Home & Kitchen,70.73,5,3,3,11,Category-Concentrated
+CUST00702,7,21,31301.46,Home & Kitchen,39.43,4,3,3,10,Standard
+CUST00980,32,22,31258.38,Home & Kitchen,28.08,2,4,3,9,Standard
+CUST01030,2,28,31043.17,Beauty & Personal Care,47.08,5,4,3,12,Standard
+CUST01231,21,22,31034.37,Electronics,43.2,3,4,3,10,Standard
+CUST02053,20,12,31004.22,Home & Kitchen,83.7,3,2,3,8,Category-Concentrated
+CUST02208,1,16,30987.8,Home & Kitchen,87.8,5,3,3,11,Category-Concentrated
+CUST00791,15,24,30981.38,Beauty & Personal Care,36.1,3,4,3,10,Standard
+CUST01796,12,24,30963.44,Electronics,43.78,3,4,3,10,Standard
+CUST02290,11,24,30934.73,Electronics,37.37,3,4,3,10,Standard
+CUST00678,15,19,30933.07,Home & Kitchen,80.4,3,3,3,9,Category-Concentrated
+CUST00722,47,16,30922.46,Home & Kitchen,66.2,2,3,3,8,Category-Concentrated
+CUST00384,6,17,30703.23,Home & Kitchen,79.1,4,3,3,10,Category-Concentrated
+CUST02482,22,19,30628.92,Apparel,38.09,2,3,3,8,Standard
+CUST00065,33,18,30621.94,Home & Kitchen,84.17,2,3,3,8,Category-Concentrated
+CUST01590,11,16,30621.54,Electronics,55.52,3,3,3,9,Standard
+CUST02432,14,11,30582.4,Electronics,90.72,3,2,3,8,Category-Concentrated
+CUST02330,45,18,30489.89,Sports & Outdoors,68.6,2,3,3,8,Category-Concentrated
+CUST00229,38,15,30488.48,Home & Kitchen,64.87,2,3,3,8,Category-Concentrated
+CUST02123,16,23,30476.87,Electronics,46.06,3,4,3,10,Standard
+CUST01787,39,22,30304.5,Grocery,33.96,2,4,3,9,Standard
+CUST00425,2,26,30193.9,Electronics,35.51,5,4,3,12,Standard
+CUST01155,63,8,30129.55,Electronics,92.96,1,2,3,6,Potentially Inactive
+CUST01273,35,17,29978.35,Sports & Outdoors,71.74,2,3,3,8,Category-Concentrated
+CUST01799,11,17,29970.38,Apparel,54.28,3,3,3,9,Standard
+CUST01326,45,8,29931.75,Electronics,91.58,2,2,3,7,Potentially Inactive
+CUST00490,4,15,29895.9,Sports & Outdoors,96.86,5,3,3,11,Category-Concentrated
+CUST01680,9,31,29882.9,Beauty & Personal Care,61.33,4,4,3,11,Category-Concentrated
+CUST02325,7,16,29875.86,Home & Kitchen,30.26,4,3,3,10,Standard
+CUST01990,2,30,29813.17,Books & Media,24.42,5,4,3,12,Standard
+CUST01576,14,18,29812.24,Electronics,48.16,3,3,3,9,Standard
+CUST00684,37,24,29732.9,Apparel,66.38,2,4,3,9,Category-Concentrated
+CUST00770,27,22,29629.15,Apparel,81.94,2,4,3,9,Category-Concentrated
+CUST00062,7,29,29582.3,Beauty & Personal Care,67.47,4,4,3,11,Category-Concentrated
+CUST01426,41,18,29545.4,Sports & Outdoors,97.95,2,3,3,8,Category-Concentrated
+CUST00904,9,19,29486.03,Apparel,75.84,4,3,3,10,Category-Concentrated
+CUST02063,4,25,29481.2,Apparel,66.45,5,4,3,12,Category-Concentrated
+CUST00891,25,23,29427.93,Electronics,32.07,2,4,3,9,Standard
+CUST01748,2,24,29425.03,Apparel,59.03,5,4,3,12,Standard
+CUST01105,19,27,29383.61,Grocery,36.98,3,4,3,10,Standard
+CUST00818,6,24,29286.78,Apparel,84.67,4,4,3,11,Category-Concentrated
+CUST02450,78,21,29244.85,Apparel,65.62,1,3,3,7,Category-Concentrated
+CUST00317,9,16,29188.53,Home & Kitchen,65.84,4,3,3,10,Category-Concentrated
+CUST01411,83,9,29187.41,Electronics,87.89,1,2,3,6,Potentially Inactive
+CUST00314,15,22,29118.86,Apparel,63.8,3,4,3,10,Category-Concentrated
+CUST00465,25,19,29044.28,Home & Kitchen,83.47,2,3,3,8,Category-Concentrated
+CUST01062,3,21,29025.97,Apparel,70.82,5,3,3,11,Category-Concentrated
+CUST01481,13,16,28966.69,Home & Kitchen,81.03,3,3,3,9,Category-Concentrated
+CUST01987,12,23,28943.89,Apparel,55.05,3,4,3,10,Standard
+CUST02360,9,27,28941.28,Grocery,32.23,4,4,3,11,Standard
+CUST01097,4,27,28910.8,Grocery,45.08,4,4,3,11,Standard
+CUST01529,10,18,28886.15,Home & Kitchen,35.89,4,3,3,10,Standard
+CUST00134,22,20,28838.65,Electronics,27.41,2,3,3,8,Standard
+CUST00830,17,24,28803.22,Home & Kitchen,60.28,3,4,3,10,Category-Concentrated
+CUST02471,19,23,28772.73,Apparel,63.02,3,4,3,10,Category-Concentrated
+CUST00849,12,25,28714.51,Grocery,36.63,3,4,3,10,Standard
+CUST00660,17,24,28632.3,Apparel,75.6,3,4,3,10,Category-Concentrated
+CUST02437,5,22,28612.6,Apparel,82.49,4,4,3,11,Category-Concentrated
+CUST02445,3,22,28597.62,Sports & Outdoors,72.5,5,4,3,12,Category-Concentrated
+CUST01363,5,18,28582.85,Apparel,59.75,4,3,3,10,Standard
+CUST00286,3,23,28554.91,Apparel,74.08,5,4,3,12,Category-Concentrated
+CUST00619,1,17,28521.09,Home & Kitchen,35.67,5,3,3,11,Standard
+CUST01546,4,21,28512.98,Electronics,39.16,5,3,3,11,Standard
+CUST01704,36,18,28462.06,Apparel,64.51,2,3,3,8,Category-Concentrated
+CUST01689,5,20,28420.57,Apparel,74.48,4,3,3,10,Category-Concentrated
+CUST00570,4,25,28383.08,Beauty & Personal Care,64.61,5,4,3,12,Category-Concentrated
+CUST00961,56,14,28357.76,Sports & Outdoors,80.89,1,3,3,7,Category-Concentrated
+CUST01823,7,16,28343.46,Electronics,65.51,4,3,3,10,Category-Concentrated
+CUST01533,15,20,28336.74,Apparel,85.11,3,3,3,9,Category-Concentrated
+CUST01528,32,18,28301.53,Apparel,64.78,2,3,3,8,Category-Concentrated
+CUST01400,19,24,28268.85,Apparel,92.41,3,4,3,10,Category-Concentrated
+CUST01897,69,14,28242.02,Electronics,66.28,1,3,3,7,Category-Concentrated
+CUST00497,2,10,28230.41,Electronics,77.24,5,2,3,10,Category-Concentrated
+CUST01827,1,19,28191.15,Apparel,70.35,5,3,3,11,Category-Concentrated
+CUST00804,15,21,28100.45,Home & Kitchen,34.83,3,3,3,9,Standard
+CUST00360,46,15,28043.09,Apparel,63.45,2,3,3,8,Category-Concentrated
+CUST01583,3,19,28027.94,Sports & Outdoors,90.5,5,3,3,11,Category-Concentrated
+CUST00760,13,20,28011.49,Apparel,78.01,3,3,3,9,Category-Concentrated
+CUST01739,53,19,27964.21,Sports & Outdoors,76.11,2,3,3,8,Category-Concentrated
+CUST02155,21,13,27842.6,Home & Kitchen,55.81,3,2,3,8,Standard
+CUST00767,2,18,27839.62,Electronics,36.73,5,3,3,11,Standard
+CUST01797,10,24,27836.05,Apparel,74.33,3,4,3,10,Category-Concentrated
+CUST01263,5,20,27799.76,Apparel,60.11,4,3,3,10,Category-Concentrated
+CUST01896,10,24,27794.8,Grocery,32.79,3,4,3,10,Standard
+CUST00815,9,24,27749.82,Grocery,37.55,4,4,3,11,Standard
+CUST01599,7,10,27716.74,Electronics,90.52,4,2,3,9,Category-Concentrated
+CUST00470,57,15,27684.86,Home & Kitchen,67.04,1,3,3,7,Category-Concentrated
+CUST00900,19,23,27680.67,Grocery,30.66,3,4,3,10,Standard
+CUST00365,14,11,27651.17,Electronics,42.24,3,2,3,8,Standard
+CUST00564,27,16,27566.38,Home & Kitchen,96.27,2,3,3,8,Category-Concentrated
+CUST01202,12,16,27530.03,Sports & Outdoors,71.8,3,3,3,9,Category-Concentrated
+CUST00888,2,27,27517.23,Beauty & Personal Care,36.57,5,4,3,12,Standard
+CUST02256,19,23,27494.3,Apparel,73.43,3,4,3,10,Category-Concentrated
+CUST01277,54,17,27391.4,Electronics,37.82,2,3,3,8,Standard
+CUST00322,39,9,27367.2,Electronics,61.94,2,2,3,7,Potentially Inactive
+CUST00914,2,6,27313.92,Electronics,100.0,5,1,3,9,Category-Concentrated
+CUST01558,5,16,27285.28,Electronics,44.17,4,3,3,10,Standard
+CUST00739,12,22,27280.98,Electronics,49.61,3,4,3,10,Standard
+CUST01038,15,20,27252.69,Apparel,69.84,3,3,3,9,Category-Concentrated
+CUST01307,14,17,27054.11,Apparel,42.31,3,3,3,9,Standard
+CUST00093,73,20,27021.4,Apparel,60.42,1,3,3,7,Category-Concentrated
+CUST00526,50,22,27011.24,Grocery,41.94,2,4,3,9,Standard
+CUST01522,18,15,26992.25,Home & Kitchen,92.12,3,3,3,9,Category-Concentrated
+CUST00740,14,22,26976.53,Apparel,73.94,3,4,3,10,Category-Concentrated
+CUST00399,24,17,26963.07,Apparel,88.04,2,3,3,8,Category-Concentrated
+CUST00458,8,19,26932.65,Apparel,59.87,4,3,3,10,Standard
+CUST00359,39,21,26901.23,Apparel,72.32,2,3,3,8,Category-Concentrated
+CUST02318,54,11,26886.55,Electronics,77.4,2,2,3,7,Potentially Inactive
+CUST01274,5,16,26699.99,Sports & Outdoors,88.68,4,3,3,10,Category-Concentrated
+CUST01771,10,19,26687.55,Home & Kitchen,85.39,4,3,3,10,Category-Concentrated
+CUST01932,2,22,26656.38,Electronics,41.25,5,3,3,11,Standard
+CUST01715,18,18,26612.32,Home & Kitchen,53.66,3,3,3,9,Standard
+CUST01633,18,20,26587.75,Apparel,65.98,3,3,3,9,Category-Concentrated
+CUST02112,14,26,26556.57,Beauty & Personal Care,60.07,3,4,3,10,Category-Concentrated
+CUST02185,9,16,26545.06,Apparel,66.6,4,3,3,10,Category-Concentrated
+CUST00138,9,21,26540.2,Apparel,97.81,4,3,3,10,Category-Concentrated
+CUST01287,8,21,26507.18,Beauty & Personal Care,52.33,4,3,3,10,Standard
+CUST01484,3,28,26476.3,Grocery,48.42,5,4,3,12,Standard
+CUST00066,1,20,26402.14,Apparel,87.95,5,3,3,11,Category-Concentrated
+CUST00929,9,22,26401.93,Electronics,62.8,4,4,3,11,Category-Concentrated
+CUST01724,1,27,26375.53,Beauty & Personal Care,59.34,5,4,3,12,Standard
+CUST00073,105,8,26358.11,Electronics,78.45,1,2,3,6,Potentially Inactive
+CUST02039,21,16,26349.16,Apparel,53.36,3,3,3,9,Standard
+CUST00289,26,22,26294.3,Electronics,50.5,2,4,3,9,Standard
+CUST01931,8,20,26265.09,Electronics,42.52,4,3,3,10,Standard
+CUST01674,6,23,26210.91,Sports & Outdoors,23.94,4,4,3,11,Standard
+CUST00427,24,23,26192.91,Electronics,29.87,2,4,3,9,Standard
+CUST01659,1,18,26130.79,Sports & Outdoors,93.34,5,3,3,11,Category-Concentrated
+CUST01816,17,19,26026.01,Apparel,89.27,3,3,3,9,Category-Concentrated
+CUST01485,9,18,26011.17,Apparel,90.34,4,3,3,10,Category-Concentrated
+CUST02091,38,15,25800.43,Electronics,48.86,2,3,3,8,Standard
+CUST01028,35,13,25761.13,Sports & Outdoors,67.88,2,2,3,7,Potentially Inactive
+CUST01357,26,20,25668.52,Apparel,87.63,2,3,3,8,Category-Concentrated
+CUST02354,5,20,25652.91,Apparel,74.97,4,3,3,10,Category-Concentrated
+CUST02486,13,31,25649.84,Grocery,56.76,3,4,3,10,Standard
+CUST01035,25,13,25599.17,Apparel,56.28,2,2,3,7,Potentially Inactive
+CUST00676,3,20,25480.66,Sports & Outdoors,89.87,5,3,3,11,Category-Concentrated
+CUST00524,18,26,25396.09,Apparel,86.39,3,4,3,10,Category-Concentrated
+CUST01327,7,18,25232.87,Apparel,74.75,4,3,3,10,Category-Concentrated
+CUST01349,85,16,25217.46,Home & Kitchen,84.34,1,3,3,7,Category-Concentrated
+CUST00111,101,15,25191.87,Electronics,61.3,1,3,3,7,Category-Concentrated
+CUST00839,4,17,25184.64,Sports & Outdoors,82.94,5,3,3,11,Category-Concentrated
+CUST02014,9,14,25164.01,Home & Kitchen,58.42,4,2,3,9,Standard
+CUST01417,14,14,25143.85,Home & Kitchen,93.98,3,3,3,9,Category-Concentrated
+CUST01328,4,26,25134.99,Beauty & Personal Care,55.99,4,4,3,11,Standard
+CUST02048,9,18,25045.06,Electronics,55.16,4,3,3,10,Standard
+CUST00252,4,10,25023.94,Electronics,92.45,5,2,3,10,Category-Concentrated
+CUST00959,7,24,24981.03,Grocery,45.28,4,4,3,11,Standard
+CUST00115,9,18,24979.81,Electronics,35.55,4,3,3,10,Standard
+CUST01554,4,18,24976.66,Apparel,92.45,5,3,3,11,Category-Concentrated
+CUST02496,49,12,24970.27,Home & Kitchen,94.81,2,2,3,7,Potentially Inactive
+CUST01388,6,18,24925.44,Apparel,68.98,4,3,3,10,Category-Concentrated
+CUST02391,6,30,24919.95,Grocery,49.66,4,4,3,11,Standard
+CUST00960,25,15,24859.14,Sports & Outdoors,73.48,2,3,3,8,Category-Concentrated
+CUST00962,6,25,24833.59,Grocery,46.23,4,4,3,11,Standard
+CUST01295,1,20,24756.51,Home & Kitchen,43.52,5,3,3,11,Standard
+CUST01812,5,13,24698.5,Home & Kitchen,69.42,4,2,3,9,Category-Concentrated
+CUST01140,16,8,24678.64,Electronics,67.55,3,2,3,8,Category-Concentrated
+CUST00634,10,20,24658.48,Apparel,60.18,4,3,3,10,Category-Concentrated
+CUST01927,13,16,24623.56,Home & Kitchen,90.79,3,3,3,9,Category-Concentrated
+CUST00944,20,16,24614.75,Sports & Outdoors,88.07,3,3,3,9,Category-Concentrated
+CUST01547,11,17,24610.25,Apparel,50.26,3,3,3,9,Standard
+CUST02336,17,11,24592.34,Electronics,66.2,3,2,3,8,Category-Concentrated
+CUST00187,8,20,24586.87,Apparel,68.17,4,3,3,10,Category-Concentrated
+CUST00354,24,22,24554.06,Beauty & Personal Care,51.32,2,4,3,9,Standard
+CUST02455,41,27,24546.25,Beauty & Personal Care,87.17,2,4,3,9,Category-Concentrated
+CUST00301,34,11,24478.23,Electronics,80.42,2,2,3,7,Potentially Inactive
+CUST00874,8,23,24441.4,Grocery,49.92,4,4,3,11,Standard
+CUST01379,9,27,24439.49,Grocery,61.83,4,4,3,11,Category-Concentrated
+CUST01848,14,18,24359.65,Apparel,54.05,3,3,3,9,Standard
+CUST01634,42,8,24348.57,Electronics,74.93,2,2,3,7,Potentially Inactive
+CUST02163,24,15,24324.87,Home & Kitchen,77.55,2,3,3,8,Category-Concentrated
+CUST01808,2,17,24254.89,Sports & Outdoors,58.81,5,3,3,11,Standard
+CUST02086,18,27,24222.03,Grocery,68.31,3,4,3,10,Category-Concentrated
+CUST02192,58,20,24207.02,Apparel,97.05,1,3,3,7,Category-Concentrated
+CUST00142,10,25,24116.85,Beauty & Personal Care,57.51,3,4,3,10,Standard
+CUST00882,26,21,24095.09,Electronics,47.5,2,3,3,8,Standard
+CUST00366,7,21,24074.42,Apparel,93.26,4,3,3,10,Category-Concentrated
+CUST02363,19,18,24025.52,Grocery,45.34,3,3,3,9,Standard
+CUST01365,25,18,24007.07,Sports & Outdoors,83.48,2,3,3,8,Category-Concentrated
+CUST02171,3,19,23992.06,Apparel,61.35,5,3,3,11,Category-Concentrated
+CUST02395,5,17,23991.96,Apparel,69.91,4,3,3,10,Category-Concentrated
+CUST01002,69,14,23979.32,Home & Kitchen,80.08,1,3,3,7,Category-Concentrated
+CUST01490,13,13,23950.52,Apparel,65.44,3,2,3,8,Category-Concentrated
+CUST01963,19,22,23916.88,Apparel,86.06,3,4,3,10,Category-Concentrated
+CUST00657,27,12,23894.78,Electronics,65.13,2,2,3,7,Potentially Inactive
+CUST00607,48,7,23880.03,Electronics,95.93,2,2,3,7,Potentially Inactive
+CUST01300,17,13,23872.38,Apparel,81.68,3,2,3,8,Category-Concentrated
+CUST00504,8,23,23862.02,Grocery,46.87,4,4,3,11,Standard
+CUST01336,20,8,23857.24,Electronics,61.4,3,2,3,8,Category-Concentrated
+CUST00945,11,25,23846.38,Books & Media,43.17,3,4,3,10,Standard
+CUST00020,13,24,23832.44,Grocery,54.76,3,4,3,10,Standard
+CUST00814,11,19,23819.3,Apparel,83.57,3,3,3,9,Category-Concentrated
+CUST00578,41,29,23763.7,Grocery,65.63,2,4,3,9,Category-Concentrated
+CUST01822,32,11,23751.02,Home & Kitchen,68.78,2,2,3,7,Potentially Inactive
+CUST00280,34,10,23679.13,Home & Kitchen,94.48,2,2,3,7,Potentially Inactive
+CUST01281,17,25,23647.16,Books & Media,30.28,3,4,3,10,Standard
+CUST00063,17,15,23624.5,Home & Kitchen,71.89,3,3,3,9,Category-Concentrated
+CUST02212,21,18,23584.05,Apparel,91.83,2,3,3,8,Category-Concentrated
+CUST00816,19,9,23568.97,Electronics,83.65,3,2,3,8,Category-Concentrated
+CUST00260,3,15,23480.96,Apparel,82.95,5,3,3,11,Category-Concentrated
+CUST00708,40,13,23472.07,Electronics,52.44,2,2,3,7,Potentially Inactive
+CUST00247,23,20,23426.92,Beauty & Personal Care,40.93,2,3,3,8,Standard
+CUST00500,1,14,23365.74,Electronics,49.29,5,2,3,10,Standard
+CUST00203,5,17,23312.92,Apparel,82.66,4,3,3,10,Category-Concentrated
+CUST00141,15,17,23278.31,Grocery,50.18,3,3,3,9,Standard
+CUST02331,36,19,23275.99,Electronics,38.66,2,3,3,8,Standard
+CUST00381,18,12,23227.94,Electronics,44.74,3,2,3,8,Standard
+CUST01040,1,17,23211.3,Beauty & Personal Care,37.94,5,3,3,11,Standard
+CUST00220,28,16,23143.67,Electronics,67.26,2,3,3,8,Category-Concentrated
+CUST00533,5,13,23121.55,Home & Kitchen,83.65,4,2,3,9,Category-Concentrated
+CUST02407,12,16,23105.9,Apparel,56.23,3,3,3,9,Standard
+CUST02272,21,22,23089.09,Electronics,39.69,2,4,3,9,Standard
+CUST00166,67,15,23003.96,Home & Kitchen,80.45,1,3,3,7,Category-Concentrated
+CUST02464,5,13,22932.6,Sports & Outdoors,43.3,4,2,3,9,Standard
+CUST01892,87,11,22928.93,Apparel,70.43,1,2,3,6,Potentially Inactive
+CUST00106,75,5,22924.42,Electronics,96.41,1,1,3,5,Potentially Inactive
+CUST01770,69,10,22917.41,Electronics,83.45,1,2,3,6,Potentially Inactive
+CUST02088,25,21,22877.7,Apparel,38.17,2,3,3,8,Standard
+CUST00822,36,23,22757.17,Beauty & Personal Care,52.09,2,4,3,9,Standard
+CUST02248,33,19,22750.17,Sports & Outdoors,41.71,2,3,3,8,Standard
+CUST00859,18,10,22749.43,Apparel,43.79,3,2,3,8,Standard
+CUST02227,37,10,22661.13,Home & Kitchen,57.54,2,2,3,7,Potentially Inactive
+CUST02443,22,20,22630.94,Apparel,29.93,2,3,3,8,Standard
+CUST00107,37,7,22603.84,Electronics,93.06,2,2,3,7,Potentially Inactive
+CUST01508,10,13,22578.11,Home & Kitchen,87.0,3,2,3,8,Category-Concentrated
+CUST00685,15,20,22575.49,Electronics,46.39,3,3,3,9,Standard
+CUST00305,37,12,22535.18,Apparel,68.1,2,2,3,7,Potentially Inactive
+CUST01010,3,20,22494.19,Electronics,41.83,5,3,3,11,Standard
+CUST01448,22,15,22483.53,Electronics,32.66,2,3,3,8,Standard
+CUST01982,14,18,22463.75,Apparel,85.24,3,3,3,9,Category-Concentrated
+CUST02007,41,11,22401.67,Home & Kitchen,92.47,2,2,3,7,Potentially Inactive
+CUST02050,7,18,22354.93,Electronics,31.36,4,3,3,10,Standard
+CUST02177,45,15,22334.04,Apparel,64.25,2,3,3,8,Category-Concentrated
+CUST01118,65,7,22239.08,Electronics,97.79,1,2,3,6,Potentially Inactive
+CUST00303,53,24,22232.17,Grocery,47.93,2,4,3,9,Standard
+CUST02410,194,3,22196.76,Electronics,100.0,1,1,3,5,Potentially Inactive
+CUST00573,18,18,22176.91,Apparel,69.51,3,3,3,9,Category-Concentrated
+CUST01610,56,14,22141.86,Home & Kitchen,61.9,1,2,3,6,Potentially Inactive
+CUST01020,1,20,22128.28,Apparel,75.04,5,3,3,11,Category-Concentrated
+CUST01809,14,15,22098.28,Apparel,87.99,3,3,3,9,Category-Concentrated
+CUST00208,12,14,22078.4,Electronics,60.6,3,2,3,8,Category-Concentrated
+CUST02016,2,17,21996.09,Electronics,32.41,5,3,3,11,Standard
+CUST01750,62,16,21970.53,Apparel,80.07,1,3,3,7,Category-Concentrated
+CUST00951,6,20,21911.65,Grocery,50.51,4,3,3,10,Standard
+CUST01559,8,15,21903.66,Apparel,77.35,4,3,3,10,Category-Concentrated
+CUST00222,28,13,21890.94,Home & Kitchen,96.76,2,2,3,7,Potentially Inactive
+CUST01882,7,18,21872.08,Grocery,45.87,4,3,3,10,Standard
+CUST01422,1,12,21817.02,Home & Kitchen,94.87,5,2,3,10,Category-Concentrated
+CUST02067,3,28,21793.62,Grocery,54.51,5,4,3,12,Standard
+CUST02357,23,22,21715.67,Home & Kitchen,41.73,2,4,3,9,Standard
+CUST01503,36,14,21653.48,Electronics,49.0,2,3,3,8,Standard
+CUST00730,11,20,21648.06,Grocery,41.92,3,3,3,9,Standard
+CUST01128,7,9,21613.19,Electronics,35.06,4,2,3,9,Standard
+CUST00015,27,17,21483.53,Apparel,68.79,2,3,3,8,Category-Concentrated
+CUST01009,130,7,21426.64,Electronics,95.96,1,2,3,6,Potentially Inactive
+CUST01466,163,10,21415.95,Electronics,77.58,1,2,3,6,Potentially Inactive
+CUST00276,2,28,21409.95,Grocery,80.57,5,4,3,12,Category-Concentrated
+CUST01881,7,20,21406.4,Grocery,40.33,4,3,3,10,Standard
+CUST01092,22,24,21396.14,Beauty & Personal Care,72.8,2,4,3,9,Category-Concentrated
+CUST00038,27,20,21386.88,Electronics,52.8,2,3,3,8,Standard
+CUST01138,21,15,21341.45,Home & Kitchen,79.34,2,3,3,8,Category-Concentrated
+CUST00594,20,10,21258.31,Apparel,54.59,3,2,3,8,Standard
+CUST01044,144,7,21177.75,Electronics,87.02,1,2,3,6,Potentially Inactive
+CUST01245,7,23,21137.68,Beauty & Personal Care,66.97,4,4,3,11,Category-Concentrated
+CUST01238,23,13,21128.86,Apparel,97.52,2,2,3,7,Potentially Inactive
+CUST00486,16,19,21088.08,Electronics,42.55,3,3,3,9,Standard
+CUST00969,41,20,21049.41,Apparel,76.43,2,3,3,8,Category-Concentrated
+CUST02254,7,22,21016.03,Grocery,58.44,4,4,3,11,Standard
+CUST02198,10,20,20956.19,Grocery,42.91,3,3,3,9,Standard
+CUST00574,134,6,20909.0,Electronics,91.32,1,1,3,5,Potentially Inactive
+CUST02309,3,28,20907.17,Books & Media,49.92,5,4,3,12,Standard
+CUST01884,20,7,20872.04,Electronics,73.1,3,2,3,8,Category-Concentrated
+CUST01614,36,14,20869.91,Apparel,74.68,2,2,3,7,Potentially Inactive
+CUST01666,2,9,20864.06,Electronics,69.31,5,2,3,10,Category-Concentrated
+CUST01228,14,18,20786.73,Electronics,37.28,3,3,3,9,Standard
+CUST02136,15,23,20782.79,Beauty & Personal Care,89.38,3,4,3,10,Category-Concentrated
+CUST00933,1,34,20781.47,Books & Media,61.14,5,5,3,13,Frequent Buyer
+CUST00624,55,14,20748.21,Sports & Outdoors,83.68,1,3,3,7,Category-Concentrated
+CUST02206,16,21,20742.55,Apparel,84.75,3,3,3,9,Category-Concentrated
+CUST00278,11,22,20664.93,Beauty & Personal Care,65.27,3,4,3,10,Category-Concentrated
+CUST01012,23,24,20653.71,Beauty & Personal Care,59.48,2,4,3,9,Standard
+CUST01198,10,6,20644.04,Electronics,78.41,3,1,3,7,Category-Concentrated
+CUST00121,2,16,20636.76,Grocery,36.92,5,3,3,11,Standard
+CUST01279,131,7,20629.49,Electronics,67.53,1,2,3,6,Potentially Inactive
+CUST00234,33,11,20625.27,Sports & Outdoors,96.34,2,2,3,7,Potentially Inactive
+CUST01819,49,13,20625.21,Apparel,75.72,2,2,3,7,Potentially Inactive
+CUST00094,5,14,20610.85,Home & Kitchen,75.12,4,2,3,9,Category-Concentrated
+CUST00721,7,20,20589.56,Grocery,29.5,4,3,3,10,Standard
+CUST01688,45,16,20586.95,Beauty & Personal Care,54.45,2,3,3,8,Standard
+CUST00057,4,17,20582.51,Apparel,68.22,4,3,3,10,Category-Concentrated
+CUST02335,28,15,20508.87,Sports & Outdoors,90.55,2,3,3,8,Category-Concentrated
+CUST01740,48,14,20375.63,Apparel,52.71,2,2,3,7,Potentially Inactive
+CUST02142,8,13,20323.04,Electronics,54.35,4,2,3,9,Standard
+CUST02329,13,13,20315.43,Home & Kitchen,70.0,3,2,3,8,Category-Concentrated
+CUST00096,15,19,20304.28,Apparel,95.81,3,3,3,9,Category-Concentrated
+CUST01218,7,21,20284.17,Beauty & Personal Care,56.17,4,3,3,10,Standard
+CUST02287,71,8,20279.43,Electronics,81.11,1,2,3,6,Potentially Inactive
+CUST02188,5,19,20276.36,Beauty & Personal Care,65.84,4,3,3,10,Category-Concentrated
+CUST01893,44,24,20168.91,Grocery,48.35,2,4,3,9,Standard
+CUST02056,48,20,20144.08,Beauty & Personal Care,43.89,2,3,3,8,Standard
+CUST01969,12,16,20134.37,Apparel,87.65,3,3,3,9,Category-Concentrated
+CUST00487,2,21,19996.04,Beauty & Personal Care,43.25,5,3,3,11,Standard
+CUST01058,37,15,19992.87,Grocery,48.3,2,3,3,8,Standard
+CUST01452,7,24,19989.48,Beauty & Personal Care,61.51,4,4,3,11,Category-Concentrated
+CUST01477,2,21,19982.06,Grocery,59.9,5,3,3,11,Standard
+CUST00886,24,14,19980.89,Home & Kitchen,86.33,2,2,3,7,Potentially Inactive
+CUST01438,7,17,19928.57,Beauty & Personal Care,54.9,4,3,3,10,Standard
+CUST01756,21,24,19859.88,Books & Media,47.45,2,4,3,9,Standard
+CUST02364,36,8,19798.82,Electronics,52.59,2,2,3,7,Potentially Inactive
+CUST01224,5,14,19772.74,Sports & Outdoors,86.08,4,3,3,10,Category-Concentrated
+CUST00600,26,15,19759.14,Apparel,91.99,2,3,3,8,Category-Concentrated
+CUST01031,10,16,19713.25,Home & Kitchen,30.55,3,3,3,9,Standard
+CUST00520,15,7,19606.92,Electronics,70.57,3,2,3,8,Category-Concentrated
+CUST00696,34,13,19522.96,Home & Kitchen,81.26,2,2,3,7,Potentially Inactive
+CUST02138,6,10,19517.29,Electronics,82.32,4,2,3,9,Category-Concentrated
+CUST00542,27,16,19500.71,Grocery,35.83,2,3,3,8,Standard
+CUST00844,19,13,19465.89,Electronics,44.39,3,2,3,8,Standard
+CUST00819,21,16,19443.0,Sports & Outdoors,31.69,3,3,3,9,Standard
+CUST00126,12,13,19438.4,Beauty & Personal Care,52.82,3,2,3,8,Standard
+CUST01207,1,17,19434.53,Apparel,89.25,5,3,3,11,Category-Concentrated
+CUST01039,18,16,19432.95,Home & Kitchen,33.75,3,3,3,9,Standard
+CUST01078,18,17,19386.9,Apparel,84.1,3,3,3,9,Category-Concentrated
+CUST00478,26,26,19364.78,Grocery,65.52,2,4,3,9,Category-Concentrated
+CUST02230,89,8,19311.51,Electronics,77.6,1,2,3,6,Potentially Inactive
+CUST02245,7,23,19282.44,Grocery,59.79,4,4,3,11,Standard
+CUST01735,17,10,19258.25,Electronics,51.09,3,2,3,8,Standard
+CUST01418,3,20,19197.42,Grocery,48.93,5,3,3,11,Standard
+CUST01962,8,21,19106.52,Books & Media,32.19,4,3,3,10,Standard
+CUST02439,3,15,19052.61,Apparel,87.14,5,3,3,11,Category-Concentrated
+CUST02249,32,11,19029.46,Apparel,42.42,2,2,3,7,Potentially Inactive
+CUST02098,52,25,18955.68,Grocery,78.83,2,4,3,9,Category-Concentrated
+CUST01988,106,10,18897.95,Home & Kitchen,66.78,1,2,3,6,Potentially Inactive
+CUST02026,66,20,18851.03,Beauty & Personal Care,51.97,1,3,3,7,Standard
+CUST02497,12,17,18805.29,Sports & Outdoors,82.51,3,3,3,9,Category-Concentrated
+CUST00572,11,11,18762.26,Electronics,72.82,3,2,3,8,Category-Concentrated
+CUST01126,25,15,18735.29,Sports & Outdoors,95.5,2,3,3,8,Category-Concentrated
+CUST01672,7,14,18712.14,Apparel,71.31,4,3,3,10,Category-Concentrated
+CUST00248,10,20,18708.94,Beauty & Personal Care,68.79,3,3,3,9,Category-Concentrated
+CUST00827,9,19,18690.61,Grocery,64.56,4,3,3,10,Category-Concentrated
+CUST01358,20,13,18677.19,Sports & Outdoors,96.38,3,2,3,8,Category-Concentrated
+CUST00868,12,6,18665.71,Electronics,97.13,3,1,3,7,Category-Concentrated
+CUST02019,117,14,18651.9,Electronics,47.97,1,2,3,6,Potentially Inactive
+CUST01290,1,16,18646.17,Apparel,57.52,5,3,3,11,Standard
+CUST00621,169,10,18618.66,Apparel,48.34,1,2,3,6,Potentially Inactive
+CUST01270,9,25,18549.24,Grocery,64.04,4,4,3,11,Category-Concentrated
+CUST01758,12,4,18528.91,Electronics,100.0,3,1,3,7,Category-Concentrated
+CUST01801,2,18,18527.27,Grocery,52.31,5,3,3,11,Standard
+CUST01830,53,13,18466.25,Apparel,68.85,2,2,3,7,Potentially Inactive
+CUST00149,2,20,18398.5,Beauty & Personal Care,51.21,5,3,3,11,Standard
+CUST02139,72,9,18391.22,Electronics,51.52,1,2,3,6,Potentially Inactive
+CUST00786,23,20,18372.87,Grocery,50.01,2,3,3,8,Standard
+CUST01905,7,17,18339.03,Grocery,55.33,4,3,3,10,Standard
+CUST00978,10,23,18316.88,Grocery,72.45,4,4,3,11,Category-Concentrated
+CUST02111,36,14,18278.02,Apparel,73.32,2,2,3,7,Potentially Inactive
+CUST00790,10,15,18243.22,Apparel,59.48,3,3,3,9,Standard
+CUST00966,16,11,18232.54,Electronics,37.33,3,2,3,8,Standard
+CUST00083,22,8,18232.21,Electronics,38.03,2,2,3,7,Potentially Inactive
+CUST01513,6,22,18185.64,Beauty & Personal Care,75.66,4,4,3,11,Category-Concentrated
+CUST00652,8,7,18174.58,Electronics,52.84,4,2,3,9,Standard
+CUST00547,49,10,18103.76,Sports & Outdoors,82.12,2,2,3,7,Potentially Inactive
+CUST00024,8,8,18021.45,Electronics,72.47,4,2,3,9,Category-Concentrated
+CUST01849,10,19,17959.15,Grocery,44.26,4,3,3,10,Standard
+CUST01872,3,12,17936.71,Home & Kitchen,78.53,5,2,3,10,Category-Concentrated
+CUST02277,9,14,17876.53,Apparel,89.43,4,3,3,10,Category-Concentrated
+CUST00695,184,3,17862.99,Electronics,100.0,1,1,3,5,Potentially Inactive
+CUST01562,10,18,17848.95,Grocery,46.51,4,3,3,10,Standard
+CUST00483,24,13,17712.51,Electronics,55.94,2,2,3,7,Potentially Inactive
+CUST00748,9,22,17695.81,Grocery,49.78,4,4,3,11,Standard
+CUST02380,7,11,17694.8,Electronics,49.68,4,2,3,9,Standard
+CUST01800,43,21,17657.03,Beauty & Personal Care,66.97,2,3,3,8,Category-Concentrated
+CUST02310,5,12,17649.72,Electronics,64.28,4,2,2,8,Category-Concentrated
+CUST00745,18,16,17639.06,Grocery,50.5,3,3,2,8,Standard
+CUST02453,21,14,17626.05,Sports & Outdoors,88.62,3,2,2,7,Category-Concentrated
+CUST01965,26,11,17565.45,Home & Kitchen,69.77,2,2,2,6,Potentially Inactive
+CUST02369,17,16,17538.78,Apparel,95.93,3,3,2,8,Category-Concentrated
+CUST01708,76,17,17536.08,Beauty & Personal Care,57.08,1,3,2,6,Standard
+CUST01840,57,6,17490.62,Electronics,56.21,1,2,2,5,Potentially Inactive
+CUST01132,11,16,17483.54,Apparel,78.99,3,3,2,8,Category-Concentrated
+CUST01332,57,13,17474.21,Apparel,60.68,1,2,2,5,Potentially Inactive
+CUST02001,2,10,17464.46,Electronics,64.46,5,2,2,9,Category-Concentrated
+CUST02448,5,23,17431.74,Grocery,57.26,4,4,2,10,Standard
+CUST01072,1,19,17423.12,Grocery,68.06,5,3,2,10,Category-Concentrated
+CUST00124,1,15,17415.3,Beauty & Personal Care,33.32,5,3,2,10,Standard
+CUST00356,8,20,17406.52,Beauty & Personal Care,76.39,4,3,2,9,Category-Concentrated
+CUST00479,68,17,17358.13,Grocery,50.57,1,3,2,6,Standard
+CUST00880,21,14,17291.81,Grocery,32.77,3,2,2,7,Standard
+CUST01646,22,12,17274.2,Sports & Outdoors,82.85,2,2,2,6,Potentially Inactive
+CUST00858,1,9,17222.18,Electronics,46.61,5,2,2,9,Standard
+CUST00670,27,16,17216.46,Beauty & Personal Care,66.78,2,3,2,7,Category-Concentrated
+CUST02034,23,13,17191.97,Apparel,85.79,2,2,2,6,Potentially Inactive
+CUST01869,16,21,17190.13,Grocery,55.79,3,3,2,8,Standard
+CUST00521,39,7,17158.64,Electronics,68.08,2,2,2,6,Potentially Inactive
+CUST01476,1,14,17130.31,Apparel,54.01,5,2,2,9,Standard
+CUST01114,262,3,17125.98,Electronics,100.0,1,1,2,4,Potentially Inactive
+CUST00672,25,23,17114.99,Grocery,88.61,2,4,2,8,Category-Concentrated
+CUST00860,57,16,17075.6,Beauty & Personal Care,62.41,1,3,2,6,Category-Concentrated
+CUST01475,25,12,17056.61,Electronics,49.21,2,2,2,6,Potentially Inactive
+CUST00950,35,13,17018.44,Apparel,38.32,2,2,2,6,Potentially Inactive
+CUST01095,8,17,16993.41,Beauty & Personal Care,61.82,4,3,2,9,Category-Concentrated
+CUST01243,15,29,16969.2,Books & Media,53.14,3,4,2,9,Standard
+CUST01125,42,14,16916.73,Apparel,59.15,2,2,2,6,Potentially Inactive
+CUST01401,8,16,16885.21,Grocery,53.31,4,3,2,9,Standard
+CUST00559,35,11,16864.47,Home & Kitchen,74.0,2,2,2,6,Potentially Inactive
+CUST01321,7,16,16839.25,Beauty & Personal Care,52.17,4,3,2,9,Standard
+CUST00367,8,8,16813.37,Home & Kitchen,59.58,4,2,2,8,Standard
+CUST02164,35,20,16805.58,Grocery,75.44,2,3,2,7,Category-Concentrated
+CUST01487,48,3,16758.29,Electronics,100.0,2,1,2,5,Potentially Inactive
+CUST00492,7,18,16725.66,Grocery,59.97,4,3,2,9,Standard
+CUST01210,45,23,16635.86,Beauty & Personal Care,61.86,2,4,2,8,Category-Concentrated
+CUST02429,3,12,16595.66,Sports & Outdoors,60.2,5,2,2,9,Category-Concentrated
+CUST01866,28,8,16583.45,Electronics,87.97,2,2,2,6,Potentially Inactive
+CUST02222,13,15,16578.56,Beauty & Personal Care,40.1,3,3,2,8,Standard
+CUST01090,11,16,16573.72,Apparel,91.68,3,3,2,8,Category-Concentrated
+CUST01070,2,15,16572.86,Apparel,88.25,5,3,2,10,Category-Concentrated
+CUST01959,86,8,16512.24,Electronics,46.13,1,2,2,5,Potentially Inactive
+CUST02366,28,6,16434.26,Electronics,78.77,2,2,2,6,Potentially Inactive
+CUST00709,2,16,16409.29,Grocery,40.57,5,3,2,10,Standard
+CUST02238,3,18,16406.88,Home & Kitchen,32.08,5,3,2,10,Standard
+CUST01291,26,13,16400.53,Apparel,86.32,2,2,2,6,Potentially Inactive
+CUST00321,131,3,16389.31,Electronics,100.0,1,1,2,4,Potentially Inactive
+CUST02025,22,14,16355.9,Apparel,94.42,2,3,2,7,Category-Concentrated
+CUST00887,26,14,16355.64,Grocery,52.62,2,3,2,7,Standard
+CUST00776,99,6,16345.45,Electronics,67.84,1,1,2,4,Potentially Inactive
+CUST01479,62,26,16241.71,Grocery,72.98,1,4,2,7,Category-Concentrated
+CUST00537,1,23,16224.55,Grocery,60.27,5,4,2,11,Category-Concentrated
+CUST00729,23,14,16201.67,Beauty & Personal Care,46.08,2,3,2,7,Standard
+CUST02368,21,10,16168.12,Electronics,53.38,2,2,2,6,Potentially Inactive
+CUST01150,45,7,16135.59,Electronics,86.88,2,2,2,6,Potentially Inactive
+CUST01096,50,9,16105.17,Sports & Outdoors,73.09,2,2,2,6,Potentially Inactive
+CUST00441,45,10,16083.94,Sports & Outdoors,68.21,2,2,2,6,Potentially Inactive
+CUST01423,71,18,16058.33,Grocery,67.47,1,3,2,6,Category-Concentrated
+CUST00996,63,14,16054.61,Apparel,58.76,1,2,2,5,Potentially Inactive
+CUST01187,42,9,16047.36,Home & Kitchen,96.56,2,2,2,6,Potentially Inactive
+CUST02457,17,9,16020.85,Sports & Outdoors,86.56,3,2,2,7,Category-Concentrated
+CUST01254,7,11,15993.6,Sports & Outdoors,74.14,4,2,2,8,Category-Concentrated
+CUST00133,9,19,15973.26,Grocery,70.06,4,3,2,9,Category-Concentrated
+CUST00336,27,15,15965.23,Apparel,93.97,2,3,2,7,Category-Concentrated
+CUST01650,19,9,15950.69,Electronics,46.79,3,2,2,7,Standard
+CUST01569,49,20,15905.58,Grocery,84.33,2,3,2,7,Category-Concentrated
+CUST00626,46,18,15896.27,Grocery,59.43,2,3,2,7,Standard
+CUST01059,11,16,15856.73,Apparel,86.24,3,3,2,8,Category-Concentrated
+CUST01192,33,11,15856.02,Apparel,95.11,2,2,2,6,Potentially Inactive
+CUST01883,20,18,15835.8,Books & Media,50.09,3,3,2,8,Standard
+CUST01728,70,7,15835.57,Electronics,54.16,1,2,2,5,Potentially Inactive
+CUST00246,64,10,15819.77,Electronics,56.73,1,2,2,5,Potentially Inactive
+CUST01960,3,12,15767.19,Electronics,59.52,5,2,2,9,Standard
+CUST01265,6,19,15712.64,Beauty & Personal Care,77.16,4,3,2,9,Category-Concentrated
+CUST01474,4,10,15696.34,Apparel,95.02,4,2,2,8,Category-Concentrated
+CUST01751,15,15,15685.71,Books & Media,33.47,3,3,2,8,Standard
+CUST01293,43,17,15672.38,Grocery,48.87,2,3,2,7,Standard
+CUST01746,18,23,15611.53,Grocery,81.1,3,4,2,9,Category-Concentrated
+CUST00680,1,21,15598.23,Grocery,68.18,5,3,2,10,Category-Concentrated
+CUST00754,35,15,15569.53,Grocery,33.25,2,3,2,7,Standard
+CUST01957,26,15,15564.57,Beauty & Personal Care,71.03,2,3,2,7,Category-Concentrated
+CUST01296,4,19,15532.28,Grocery,70.18,5,3,2,10,Category-Concentrated
+CUST00394,2,11,15519.66,Electronics,78.18,5,2,2,9,Category-Concentrated
+CUST02475,17,19,15468.08,Grocery,65.59,3,3,2,8,Category-Concentrated
+CUST01574,40,6,15445.22,Electronics,62.54,2,1,2,5,Potentially Inactive
+CUST01381,5,16,15409.29,Grocery,41.76,4,3,2,9,Standard
+CUST00079,23,12,15356.41,Electronics,44.87,2,2,2,6,Potentially Inactive
+CUST01189,10,18,15302.05,Beauty & Personal Care,32.74,3,3,2,8,Standard
+CUST00237,6,22,15276.35,Grocery,56.55,4,4,2,10,Standard
+CUST01280,26,11,15256.57,Sports & Outdoors,92.66,2,2,2,6,Potentially Inactive
+CUST01552,2,21,15247.12,Grocery,56.1,5,3,2,10,Standard
+CUST00582,40,20,15186.9,Grocery,72.77,2,3,2,7,Category-Concentrated
+CUST00344,24,18,15179.05,Beauty & Personal Care,58.49,2,3,2,7,Standard
+CUST00027,20,11,15178.31,Apparel,68.04,3,2,2,7,Category-Concentrated
+CUST00120,13,22,15128.99,Grocery,68.5,3,4,2,9,Category-Concentrated
+CUST00232,42,16,15127.31,Grocery,66.43,2,3,2,7,Category-Concentrated
+CUST01581,42,7,15116.65,Sports & Outdoors,49.1,2,2,2,6,Potentially Inactive
+CUST01775,36,9,15115.31,Home & Kitchen,95.45,2,2,2,6,Potentially Inactive
+CUST01461,16,10,15114.3,Electronics,48.29,3,2,2,7,Standard
+CUST00291,51,9,15074.22,Electronics,64.59,2,2,2,6,Potentially Inactive
+CUST00306,10,15,15061.86,Grocery,74.8,3,3,2,8,Category-Concentrated
+CUST00446,46,4,15043.11,Electronics,90.39,2,1,2,5,Potentially Inactive
+CUST00579,15,6,15040.38,Electronics,58.6,3,1,2,6,Standard
+CUST00372,82,13,14991.41,Sports & Outdoors,29.43,1,2,2,5,Potentially Inactive
+CUST00428,95,8,14972.27,Electronics,66.31,1,2,2,5,Potentially Inactive
+CUST02087,18,11,14950.93,Apparel,65.72,3,2,2,7,Category-Concentrated
+CUST02460,52,13,14915.41,Apparel,88.81,2,2,2,6,Potentially Inactive
+CUST00501,41,8,14891.37,Electronics,58.07,2,2,2,6,Potentially Inactive
+CUST00414,10,7,14867.03,Electronics,79.56,4,2,2,8,Category-Concentrated
+CUST01864,3,21,14861.98,Grocery,79.54,5,3,2,10,Category-Concentrated
+CUST02268,67,14,14842.75,Grocery,51.79,1,2,2,5,Potentially Inactive
+CUST02176,15,15,14809.79,Beauty & Personal Care,42.81,3,3,2,8,Standard
+CUST00251,13,12,14683.62,Electronics,50.34,3,2,2,7,Standard
+CUST00673,67,3,14676.43,Electronics,100.0,1,1,2,4,Potentially Inactive
+CUST00832,53,13,14633.39,Home & Kitchen,42.14,2,2,2,6,Potentially Inactive
+CUST00274,9,21,14622.96,Grocery,59.29,4,3,2,9,Standard
+CUST00412,68,9,14608.74,Electronics,41.8,1,2,2,5,Potentially Inactive
+CUST00216,23,12,14576.34,Electronics,43.05,2,2,2,6,Potentially Inactive
+CUST01380,1,9,14560.47,Apparel,52.89,5,2,2,9,Standard
+CUST01311,1,18,14533.34,Grocery,51.98,5,3,2,10,Standard
+CUST01718,54,13,14512.93,Grocery,46.65,2,2,2,6,Potentially Inactive
+CUST00863,67,10,14475.56,Apparel,39.87,1,2,2,5,Potentially Inactive
+CUST01075,6,11,14473.58,Home & Kitchen,63.24,4,2,2,8,Category-Concentrated
+CUST01630,1,19,14423.04,Grocery,69.58,5,3,2,10,Category-Concentrated
+CUST02213,26,11,14388.23,Apparel,61.38,2,2,2,6,Potentially Inactive
+CUST00867,67,7,14375.47,Electronics,82.97,1,2,2,5,Potentially Inactive
+CUST00773,54,16,14335.27,Grocery,64.58,2,3,2,7,Category-Concentrated
+CUST02461,72,10,14321.82,Sports & Outdoors,43.55,1,2,2,5,Potentially Inactive
+CUST01825,6,11,14306.29,Electronics,40.98,4,2,2,8,Standard
+CUST00601,49,16,14300.5,Grocery,51.86,2,3,2,7,Standard
+CUST00592,36,19,14300.0,Grocery,69.12,2,3,2,7,Category-Concentrated
+CUST02070,4,18,14279.1,Grocery,84.63,5,3,2,10,Category-Concentrated
+CUST01419,34,7,14274.36,Electronics,76.81,2,2,2,6,Potentially Inactive
+CUST01779,5,14,14243.48,Home & Kitchen,48.87,4,3,2,9,Standard
+CUST00630,3,14,14225.89,Electronics,44.13,5,3,2,10,Standard
+CUST01501,228,6,14210.33,Electronics,40.93,1,1,2,4,Potentially Inactive
+CUST00649,7,7,14196.38,Home & Kitchen,53.94,4,2,2,8,Standard
+CUST01216,126,10,14115.53,Apparel,53.32,1,2,2,5,Potentially Inactive
+CUST02393,25,12,14057.0,Electronics,56.43,2,2,2,6,Potentially Inactive
+CUST01942,65,17,14031.41,Beauty & Personal Care,65.71,1,3,2,6,Category-Concentrated
+CUST01786,68,6,14014.34,Electronics,84.81,1,2,2,5,Potentially Inactive
+CUST00651,27,21,14012.68,Beauty & Personal Care,79.48,2,3,2,7,Category-Concentrated
+CUST01705,6,15,14006.42,Electronics,54.04,4,3,2,9,Standard
+CUST01572,21,12,14005.5,Apparel,37.64,3,2,2,7,Standard
+CUST01714,2,10,13908.88,Electronics,31.26,5,2,2,9,Standard
+CUST01536,9,12,13876.14,Grocery,54.06,4,2,2,8,Standard
+CUST01392,11,10,13841.99,Sports & Outdoors,67.71,3,2,2,7,Category-Concentrated
+CUST00198,7,13,13821.24,Sports & Outdoors,50.13,4,2,2,8,Standard
+CUST00031,12,8,13821.22,Electronics,79.55,3,2,2,7,Category-Concentrated
+CUST00997,66,12,13808.35,Sports & Outdoors,86.51,1,2,2,5,Potentially Inactive
+CUST02239,9,14,13803.73,Electronics,57.21,4,2,2,8,Standard
+CUST01953,23,6,13786.97,Electronics,50.54,2,1,2,5,Potentially Inactive
+CUST00699,4,12,13775.42,Apparel,58.37,4,2,2,8,Standard
+CUST01480,1,17,13769.91,Grocery,53.05,5,3,2,10,Standard
+CUST00167,5,8,13758.24,Apparel,46.65,4,2,2,8,Standard
+CUST00958,38,15,13756.97,Beauty & Personal Care,50.05,2,3,2,7,Standard
+CUST00984,33,17,13746.35,Grocery,55.53,2,3,2,7,Standard
+CUST01890,5,20,13727.78,Grocery,59.13,4,3,2,9,Standard
+CUST00932,4,14,13692.59,Grocery,37.48,5,3,2,10,Standard
+CUST01570,46,17,13689.23,Grocery,77.59,2,3,2,7,Category-Concentrated
+CUST01495,11,19,13657.97,Beauty & Personal Care,94.4,3,3,2,8,Category-Concentrated
+CUST00846,35,9,13651.3,Electronics,44.36,2,2,2,6,Potentially Inactive
+CUST00047,5,19,13645.98,Grocery,66.39,4,3,2,9,Category-Concentrated
+CUST01914,13,20,13640.0,Grocery,87.47,3,3,2,8,Category-Concentrated
+CUST01208,42,12,13630.7,Electronics,51.11,2,2,2,6,Potentially Inactive
+CUST00288,39,15,13619.92,Grocery,33.91,2,3,2,7,Standard
+CUST00598,26,10,13609.04,Apparel,65.1,2,2,2,6,Potentially Inactive
+CUST00448,8,16,13579.58,Grocery,59.6,4,3,2,9,Standard
+CUST01204,85,11,13550.0,Apparel,35.17,1,2,2,5,Potentially Inactive
+CUST01625,18,13,13510.34,Grocery,46.22,3,2,2,7,Standard
+CUST00250,50,11,13509.97,Electronics,53.6,2,2,2,6,Potentially Inactive
+CUST01527,5,14,13505.42,Beauty & Personal Care,73.93,4,3,2,9,Category-Concentrated
+CUST01087,224,4,13477.06,Electronics,99.25,1,1,2,4,Potentially Inactive
+CUST01921,65,9,13472.33,Apparel,100.0,1,2,2,5,Potentially Inactive
+CUST01658,12,7,13470.3,Home & Kitchen,57.34,3,2,2,7,Standard
+CUST01416,2,6,13447.79,Electronics,82.51,5,1,2,8,Category-Concentrated
+CUST02426,139,5,13440.92,Electronics,65.38,1,1,2,4,Potentially Inactive
+CUST00895,135,8,13432.14,Apparel,37.86,1,2,2,5,Potentially Inactive
+CUST00472,12,17,13368.22,Grocery,68.47,3,3,2,8,Category-Concentrated
+CUST02449,13,19,13341.95,Grocery,76.98,3,3,2,8,Category-Concentrated
+CUST01824,4,17,13309.39,Beauty & Personal Care,74.28,4,3,2,9,Category-Concentrated
+CUST00338,23,7,13289.65,Electronics,79.39,2,2,2,6,Potentially Inactive
+CUST00212,8,17,13255.44,Grocery,59.32,4,3,2,9,Standard
+CUST00030,19,12,13233.08,Grocery,30.37,3,2,2,7,Standard
+CUST02403,1,9,13224.13,Apparel,58.61,5,2,2,9,Standard
+CUST00817,101,7,13201.44,Apparel,52.54,1,2,2,5,Potentially Inactive
+CUST00160,24,9,13183.26,Apparel,55.0,2,2,2,6,Potentially Inactive
+CUST01637,48,15,13153.98,Grocery,80.97,2,3,2,7,Category-Concentrated
+CUST01802,16,13,13053.04,Beauty & Personal Care,55.42,3,2,2,7,Standard
+CUST01973,102,11,13045.89,Apparel,45.79,1,2,2,5,Potentially Inactive
+CUST01815,40,9,13038.17,Electronics,53.33,2,2,2,6,Potentially Inactive
+CUST02195,8,11,13026.56,Sports & Outdoors,55.67,4,2,2,8,Standard
+CUST02495,214,4,12990.87,Electronics,98.02,1,1,2,4,Potentially Inactive
+CUST00357,24,7,12989.53,Electronics,64.01,2,2,2,6,Potentially Inactive
+CUST01383,1,21,12979.94,Grocery,84.94,5,3,2,10,Category-Concentrated
+CUST00710,4,15,12970.8,Grocery,49.8,4,3,2,9,Standard
+CUST02456,52,8,12969.98,Home & Kitchen,53.41,2,2,2,6,Potentially Inactive
+CUST01319,17,9,12968.06,Home & Kitchen,61.03,3,2,2,7,Category-Concentrated
+CUST00165,27,10,12923.29,Apparel,96.51,2,2,2,6,Potentially Inactive
+CUST00719,4,6,12915.07,Electronics,49.16,4,1,2,7,Standard
+CUST00285,3,15,12903.34,Grocery,78.89,5,3,2,10,Category-Concentrated
+CUST01754,55,8,12889.56,Home & Kitchen,41.4,1,2,2,5,Potentially Inactive
+CUST01171,56,14,12881.6,Grocery,72.58,1,3,2,6,Category-Concentrated
+CUST00102,82,9,12872.38,Electronics,61.36,1,2,2,5,Potentially Inactive
+CUST02261,47,7,12850.41,Sports & Outdoors,51.5,2,2,2,6,Potentially Inactive
+CUST01865,3,15,12849.05,Grocery,57.76,5,3,2,10,Standard
+CUST00977,8,9,12842.84,Sports & Outdoors,95.09,4,2,2,8,Category-Concentrated
+CUST00070,21,10,12839.37,Grocery,34.86,2,2,2,6,Potentially Inactive
+CUST02488,4,10,12786.67,Apparel,72.15,4,2,2,8,Category-Concentrated
+CUST02431,148,11,12725.42,Electronics,44.08,1,2,2,5,Potentially Inactive
+CUST01145,15,15,12712.88,Grocery,56.32,3,3,2,8,Standard
+CUST01595,20,9,12706.7,Apparel,45.19,3,2,2,7,Standard
+CUST00599,110,4,12681.86,Electronics,100.0,1,1,2,4,Potentially Inactive
+CUST00848,58,6,12680.49,Electronics,63.73,1,1,2,4,Potentially Inactive
+CUST01340,7,15,12663.91,Books & Media,46.46,4,3,2,9,Standard
+CUST00002,1,18,12663.81,Grocery,43.69,5,3,2,10,Standard
+CUST00576,58,18,12638.92,Books & Media,41.37,1,3,2,6,Standard
+CUST01776,15,12,12615.95,Grocery,74.37,3,2,2,7,Category-Concentrated
+CUST02221,97,18,12596.4,Books & Media,48.19,1,3,2,6,Standard
+CUST00777,24,18,12587.72,Books & Media,61.43,2,3,2,7,Category-Concentrated
+CUST00956,75,8,12579.27,Electronics,49.04,1,2,2,5,Potentially Inactive
+CUST00351,53,16,12546.79,Beauty & Personal Care,66.61,2,3,2,7,Category-Concentrated
+CUST00879,12,17,12508.53,Grocery,68.25,3,3,2,8,Category-Concentrated
+CUST01421,11,6,12494.81,Electronics,60.96,3,1,2,6,Category-Concentrated
+CUST01618,10,18,12492.76,Books & Media,39.06,3,3,2,8,Standard
+CUST01292,1,8,12489.8,Home & Kitchen,36.31,5,2,2,9,Standard
+CUST00058,15,14,12481.36,Books & Media,47.85,3,2,2,7,Standard
+CUST01006,52,15,12469.56,Beauty & Personal Care,58.08,2,3,2,7,Standard
+CUST00135,23,18,12455.26,Grocery,91.53,2,3,2,7,Category-Concentrated
+CUST00143,38,2,12437.62,Electronics,100.0,2,1,2,5,Potentially Inactive
+CUST01632,96,4,12423.49,Home & Kitchen,73.12,1,1,2,4,Potentially Inactive
+CUST02365,13,10,12402.44,Home & Kitchen,71.5,3,2,2,7,Category-Concentrated
+CUST01500,97,8,12366.08,Apparel,63.99,1,2,2,5,Potentially Inactive
+CUST00253,34,17,12361.05,Grocery,63.01,2,3,2,7,Category-Concentrated
+CUST01999,75,7,12334.59,Electronics,69.4,1,2,2,5,Potentially Inactive
+CUST02313,9,14,12319.14,Grocery,63.68,4,2,2,8,Category-Concentrated
+CUST00837,80,10,12314.79,Sports & Outdoors,39.53,1,2,2,5,Potentially Inactive
+CUST01324,76,9,12290.5,Sports & Outdoors,46.64,1,2,2,5,Potentially Inactive
+CUST00238,67,10,12286.41,Sports & Outdoors,40.76,1,2,2,5,Potentially Inactive
+CUST00371,3,5,12284.44,Sports & Outdoors,48.47,5,1,2,8,Standard
+CUST00942,63,9,12280.46,Electronics,42.72,1,2,2,5,Potentially Inactive
+CUST01907,5,8,12274.05,Electronics,70.15,4,2,2,8,Category-Concentrated
+CUST00130,40,11,12264.4,Apparel,75.84,2,2,2,6,Potentially Inactive
+CUST02440,23,8,12257.94,Electronics,61.08,2,2,2,6,Potentially Inactive
+CUST00645,9,7,12248.25,Home & Kitchen,80.52,4,2,2,8,Category-Concentrated
+CUST00452,38,8,12244.93,Electronics,56.7,2,2,2,6,Potentially Inactive
+CUST01374,41,6,12207.4,Electronics,65.33,2,1,2,5,Potentially Inactive
+CUST00211,7,9,12191.12,Apparel,56.17,4,2,2,8,Standard
+CUST01828,19,17,12186.32,Grocery,69.21,3,3,2,8,Category-Concentrated
+CUST01460,6,19,12170.07,Books & Media,46.06,4,3,2,9,Standard
+CUST02072,2,16,12168.31,Beauty & Personal Care,78.05,5,3,2,10,Category-Concentrated
+CUST00912,16,12,12158.02,Electronics,45.99,3,2,2,7,Standard
+CUST01691,80,10,12153.23,Electronics,37.86,1,2,2,5,Potentially Inactive
+CUST00189,7,9,12137.79,Apparel,79.51,4,2,2,8,Category-Concentrated
+CUST01498,11,15,12122.53,Grocery,64.06,3,3,2,8,Category-Concentrated
+CUST01772,275,3,12120.72,Electronics,83.06,1,1,2,4,Potentially Inactive
+CUST01449,25,12,12117.85,Beauty & Personal Care,70.79,2,2,2,6,Potentially Inactive
+CUST02015,13,14,12087.41,Grocery,52.16,3,2,2,7,Standard
+CUST02499,53,10,11942.4,Electronics,61.93,2,2,2,6,Potentially Inactive
+CUST01029,19,9,11931.12,Electronics,70.59,3,2,2,7,Category-Concentrated
+CUST00025,14,7,11920.9,Electronics,52.22,3,2,2,7,Standard
+CUST00915,94,3,11905.37,Electronics,100.0,1,1,2,4,Potentially Inactive
+CUST01355,4,8,11904.72,Electronics,48.42,5,2,2,9,Standard
+CUST02304,53,13,11902.91,Grocery,56.09,2,2,2,6,Potentially Inactive
+CUST01687,3,20,11862.89,Books & Media,57.78,5,3,2,10,Standard
+CUST01342,14,9,11859.0,Home & Kitchen,78.22,3,2,2,7,Category-Concentrated
+CUST01322,18,16,11832.54,Beauty & Personal Care,67.25,3,3,2,8,Category-Concentrated
+CUST01578,34,6,11800.21,Electronics,44.19,2,1,2,5,Potentially Inactive
+CUST02371,3,16,11727.07,Grocery,74.11,5,3,2,10,Category-Concentrated
+CUST02467,46,5,11719.27,Electronics,91.81,2,1,2,5,Potentially Inactive
+CUST02358,8,12,11718.35,Books & Media,43.72,4,2,2,8,Standard
+CUST01147,99,10,11700.96,Apparel,35.8,1,2,2,5,Potentially Inactive
+CUST01930,77,14,11690.64,Grocery,42.8,1,3,2,6,Standard
+CUST00329,21,13,11690.35,Apparel,88.49,2,2,2,6,Potentially Inactive
+CUST00358,2,6,11684.9,Apparel,58.62,5,1,2,8,Standard
+CUST00616,40,11,11662.17,Grocery,43.44,2,2,2,6,Potentially Inactive
+CUST01855,48,7,11635.77,Home & Kitchen,70.9,2,2,2,6,Potentially Inactive
+CUST01123,127,9,11625.6,Sports & Outdoors,46.68,1,2,2,5,Potentially Inactive
+CUST01889,85,4,11602.76,Electronics,97.5,1,1,2,4,Potentially Inactive
+CUST00906,49,9,11601.63,Home & Kitchen,42.55,2,2,2,6,Potentially Inactive
+CUST01525,74,8,11601.46,Sports & Outdoors,39.5,1,2,2,5,Potentially Inactive
+CUST01134,1,11,11564.58,Sports & Outdoors,57.18,5,2,2,9,Standard
+CUST00602,33,8,11544.91,Electronics,69.34,2,2,2,6,Potentially Inactive
+CUST00041,19,8,11541.1,Home & Kitchen,75.9,3,2,2,7,Category-Concentrated
+CUST00315,38,19,11529.69,Grocery,61.91,2,3,2,7,Category-Concentrated
+CUST01505,55,8,11497.33,Apparel,47.67,1,2,2,5,Potentially Inactive
+CUST01514,141,11,11482.17,Grocery,36.07,1,2,2,5,Potentially Inactive
+CUST00662,56,6,11480.78,Home & Kitchen,53.06,1,2,2,5,Potentially Inactive
+CUST00477,6,11,11446.95,Beauty & Personal Care,39.9,4,2,2,8,Standard
+CUST01838,7,14,11440.92,Grocery,50.74,4,2,2,8,Standard
+CUST02479,21,17,11388.79,Books & Media,54.75,2,3,2,7,Standard
+CUST02308,64,20,11375.91,Grocery,84.22,1,3,2,6,Category-Concentrated
+CUST01429,6,8,11370.62,Electronics,61.23,4,2,2,8,Category-Concentrated
+CUST00397,81,8,11347.01,Electronics,39.04,1,2,2,5,Potentially Inactive
+CUST02153,3,3,11344.72,Electronics,91.78,5,1,2,8,Category-Concentrated
+CUST00674,36,9,11343.05,Home & Kitchen,43.64,2,2,2,6,Potentially Inactive
+CUST00736,22,8,11284.98,Home & Kitchen,61.16,2,2,2,6,Potentially Inactive
+CUST02454,12,5,11265.19,Electronics,90.76,3,1,2,6,Category-Concentrated
+CUST02054,56,7,11256.64,Electronics,46.66,1,2,2,5,Potentially Inactive
+CUST02071,50,12,11251.9,Home & Kitchen,41.13,2,2,2,6,Potentially Inactive
+CUST01175,3,18,11230.25,Books & Media,67.09,5,3,2,10,Category-Concentrated
+CUST02156,81,6,11196.82,Electronics,53.06,1,2,2,5,Potentially Inactive
+CUST02090,11,22,11145.61,Grocery,89.06,3,4,2,9,Category-Concentrated
+CUST00622,3,14,11136.8,Grocery,49.3,5,3,2,10,Standard
+CUST01627,40,15,11127.78,Beauty & Personal Care,68.9,2,3,2,7,Category-Concentrated
+CUST00907,33,14,11114.09,Grocery,84.51,2,2,2,6,Potentially Inactive
+CUST00019,145,11,11109.08,Electronics,25.63,1,2,2,5,Potentially Inactive
+CUST02435,102,7,11100.74,Home & Kitchen,37.51,1,2,2,5,Potentially Inactive
+CUST01777,39,4,11092.96,Electronics,43.06,2,1,2,5,Potentially Inactive
+CUST00632,20,7,11079.86,Sports & Outdoors,50.81,3,2,2,7,Standard
+CUST02468,5,17,11055.64,Grocery,100.0,4,3,2,9,Category-Concentrated
+CUST00774,7,10,11055.54,Home & Kitchen,59.09,4,2,2,8,Standard
+CUST00241,6,6,11038.21,Electronics,46.53,4,1,2,7,Standard
+CUST01172,65,7,11023.66,Electronics,86.87,1,2,2,5,Potentially Inactive
+CUST00064,141,4,11009.45,Electronics,82.44,1,1,2,4,Potentially Inactive
+CUST01683,35,7,10967.0,Home & Kitchen,51.44,2,2,2,6,Potentially Inactive
+CUST00244,5,15,10959.88,Grocery,63.47,4,3,2,9,Category-Concentrated
+CUST01152,17,8,10952.82,Home & Kitchen,65.81,3,2,2,7,Category-Concentrated
+CUST01129,74,4,10939.11,Electronics,64.17,1,1,2,4,Potentially Inactive
+CUST00761,98,11,10918.55,Apparel,54.8,1,2,2,5,Potentially Inactive
+CUST01928,72,12,10917.47,Grocery,39.2,1,2,2,5,Potentially Inactive
+CUST01695,41,9,10902.02,Apparel,57.08,2,2,2,6,Potentially Inactive
+CUST02252,32,10,10826.33,Apparel,62.72,2,2,2,6,Potentially Inactive
+CUST02348,97,9,10799.81,Electronics,33.64,1,2,2,5,Potentially Inactive
+CUST01906,21,19,10777.73,Books & Media,62.09,2,3,2,7,Category-Concentrated
+CUST01935,53,11,10740.84,Apparel,45.04,2,2,2,6,Potentially Inactive
+CUST00046,158,6,10696.22,Sports & Outdoors,67.76,1,1,2,4,Potentially Inactive
+CUST01933,4,7,10676.23,Apparel,39.04,5,2,2,9,Standard
+CUST02149,56,8,10675.92,Electronics,42.47,1,2,2,5,Potentially Inactive
+CUST00114,1,10,10653.05,Apparel,42.87,5,2,2,9,Standard
+CUST00055,20,5,10650.66,Electronics,77.62,3,1,2,6,Category-Concentrated
+CUST00666,36,13,10632.69,Grocery,50.49,2,2,2,6,Potentially Inactive
+CUST02423,36,7,10632.21,Sports & Outdoors,54.3,2,2,2,6,Potentially Inactive
+CUST00460,15,14,10617.36,Grocery,76.35,3,2,2,7,Category-Concentrated
+CUST01347,37,9,10583.86,Beauty & Personal Care,39.4,2,2,2,6,Potentially Inactive
+CUST02265,6,15,10543.53,Grocery,70.08,4,3,2,9,Category-Concentrated
+CUST01011,45,8,10523.75,Home & Kitchen,56.56,2,2,2,6,Potentially Inactive
+CUST01403,314,2,10439.93,Electronics,100.0,1,1,2,4,Potentially Inactive
+CUST01780,16,13,10400.81,Grocery,42.88,3,2,2,7,Standard
+CUST00890,45,8,10379.58,Electronics,36.85,2,2,2,6,Potentially Inactive
+CUST01424,7,19,10378.95,Books & Media,62.44,4,3,2,9,Category-Concentrated
+CUST02389,11,8,10358.55,Home & Kitchen,56.26,3,2,2,7,Standard
+CUST01033,74,15,10293.16,Grocery,77.77,1,3,2,6,Category-Concentrated
+CUST01712,83,13,10284.31,Grocery,67.52,1,2,2,5,Potentially Inactive
+CUST00049,165,6,10264.27,Electronics,64.41,1,1,2,4,Potentially Inactive
+CUST01458,15,15,10260.76,Grocery,77.29,3,3,2,8,Category-Concentrated
+CUST01813,55,5,10248.6,Electronics,76.78,2,1,2,5,Potentially Inactive
+CUST02178,84,4,10247.44,Electronics,70.46,1,1,2,4,Potentially Inactive
+CUST01467,4,17,10247.3,Grocery,86.09,5,3,2,10,Category-Concentrated
+CUST00346,147,5,10246.96,Electronics,85.38,1,1,2,4,Potentially Inactive
+CUST01308,42,5,10221.74,Electronics,79.42,2,1,2,5,Potentially Inactive
+CUST00638,25,5,10216.58,Electronics,66.31,2,1,2,5,Potentially Inactive
+CUST00040,95,6,10216.07,Electronics,79.73,1,1,2,4,Potentially Inactive
+CUST01510,119,4,10198.78,Electronics,63.06,1,1,2,4,Potentially Inactive
+CUST02466,16,8,10191.84,Sports & Outdoors,36.78,3,2,2,7,Standard
+CUST01229,81,2,10115.93,Electronics,100.0,1,1,2,4,Potentially Inactive
+CUST02207,7,9,10112.19,Electronics,42.49,4,2,2,8,Standard
+CUST01262,7,13,10107.01,Grocery,57.45,4,2,2,8,Standard
+CUST02006,76,9,10025.35,Electronics,40.05,1,2,2,5,Potentially Inactive
+CUST00333,54,10,9990.12,Apparel,38.34,2,2,2,6,Potentially Inactive
+CUST01698,85,9,9864.82,Home & Kitchen,39.03,1,2,2,5,Potentially Inactive
+CUST00697,94,6,9863.43,Apparel,66.14,1,1,2,4,Potentially Inactive
+CUST01201,24,12,9832.15,Grocery,48.28,2,2,2,6,Potentially Inactive
+CUST00491,40,6,9807.86,Apparel,75.49,2,2,2,6,Potentially Inactive
+CUST00689,116,7,9798.3,Apparel,40.86,1,2,2,5,Potentially Inactive
+CUST00116,108,8,9772.39,Electronics,35.99,1,2,2,5,Potentially Inactive
+CUST01967,49,5,9760.78,Electronics,84.54,2,1,2,5,Potentially Inactive
+CUST00152,33,5,9709.14,Electronics,65.31,2,1,2,5,Potentially Inactive
+CUST00509,28,13,9699.73,Grocery,86.5,2,2,2,6,Potentially Inactive
+CUST00853,46,6,9698.08,Electronics,68.76,2,1,2,5,Potentially Inactive
+CUST02029,25,16,9686.8,Grocery,77.34,2,3,2,7,Category-Concentrated
+CUST01071,41,8,9683.39,Home & Kitchen,81.61,2,2,2,6,Potentially Inactive
+CUST00864,2,17,9668.13,Beauty & Personal Care,78.61,5,3,2,10,Category-Concentrated
+CUST00755,43,5,9631.79,Home & Kitchen,48.16,2,1,2,5,Potentially Inactive
+CUST01537,52,4,9602.39,Electronics,73.96,2,1,2,5,Potentially Inactive
+CUST01017,108,7,9521.4,Home & Kitchen,94.71,1,2,2,5,Potentially Inactive
+CUST00920,12,14,9514.35,Beauty & Personal Care,74.83,3,2,2,7,Category-Concentrated
+CUST02473,107,6,9512.76,Electronics,59.92,1,2,2,5,Potentially Inactive
+CUST01018,20,8,9498.61,Apparel,74.18,3,2,2,7,Category-Concentrated
+CUST01613,102,5,9464.79,Electronics,90.97,1,1,2,4,Potentially Inactive
+CUST02021,2,7,9459.68,Electronics,76.69,5,2,2,9,Category-Concentrated
+CUST02133,120,2,9455.4,Electronics,100.0,1,1,2,4,Potentially Inactive
+CUST00493,11,10,9431.68,Grocery,39.64,3,2,2,7,Standard
+CUST01494,144,8,9417.54,Apparel,53.16,1,2,2,5,Potentially Inactive
+CUST00772,10,12,9408.1,Beauty & Personal Care,100.0,3,2,2,7,Category-Concentrated
+CUST01507,10,8,9385.92,Electronics,41.86,3,2,2,7,Standard
+CUST00432,36,8,9352.47,Electronics,46.94,2,2,2,6,Potentially Inactive
+CUST01141,8,14,9350.68,Grocery,71.31,4,3,2,9,Category-Concentrated
+CUST01850,45,4,9333.61,Electronics,80.38,2,1,2,5,Potentially Inactive
+CUST01541,115,7,9299.81,Apparel,44.02,1,2,2,5,Potentially Inactive
+CUST00279,19,5,9291.67,Electronics,46.97,3,1,2,6,Standard
+CUST02258,39,7,9280.91,Electronics,43.57,2,2,2,6,Potentially Inactive
+CUST01060,1,6,9261.27,Sports & Outdoors,85.93,5,1,2,8,Category-Concentrated
+CUST00249,2,12,9256.34,Grocery,46.7,5,2,2,9,Standard
+CUST01679,12,6,9255.39,Home & Kitchen,82.16,3,2,2,7,Category-Concentrated
+CUST00749,8,9,9242.96,Grocery,29.28,4,2,2,8,Standard
+CUST01200,70,6,9238.91,Home & Kitchen,70.85,1,1,2,4,Potentially Inactive
+CUST01211,114,5,9229.62,Electronics,51.08,1,1,2,4,Potentially Inactive
+CUST00489,21,7,9221.94,Electronics,38.44,2,2,2,6,Potentially Inactive
+CUST00275,74,9,9196.68,Beauty & Personal Care,41.98,1,2,2,5,Potentially Inactive
+CUST00042,32,6,9194.88,Apparel,54.81,2,2,2,6,Potentially Inactive
+CUST01977,72,12,9153.79,Grocery,53.95,1,2,2,5,Potentially Inactive
+CUST00825,4,5,9133.31,Electronics,80.1,5,1,2,8,Category-Concentrated
+CUST00151,101,3,9108.37,Electronics,91.65,1,1,2,4,Potentially Inactive
+CUST00529,132,9,9106.89,Home & Kitchen,37.63,1,2,2,5,Potentially Inactive
+CUST00566,114,5,9093.33,Electronics,33.13,1,1,2,4,Potentially Inactive
+CUST01305,1,5,9066.89,Electronics,70.15,5,1,2,8,Category-Concentrated
+CUST01334,328,2,9056.37,Electronics,100.0,1,1,2,4,Potentially Inactive
+CUST00800,17,7,9037.06,Home & Kitchen,41.75,3,2,2,7,Standard
+CUST01351,27,5,8990.05,Electronics,50.96,2,1,2,5,Potentially Inactive
+CUST00992,58,9,8949.11,Home & Kitchen,32.76,1,2,2,5,Potentially Inactive
+CUST01168,15,12,8946.84,Apparel,51.97,3,2,2,7,Standard
+CUST00377,77,2,8936.63,Electronics,100.0,1,1,2,4,Potentially Inactive
+CUST00803,17,6,8896.65,Home & Kitchen,59.57,3,2,2,7,Standard
+CUST00840,15,15,8848.04,Grocery,81.07,3,3,2,8,Category-Concentrated
+CUST01594,20,15,8810.79,Grocery,88.9,3,3,2,8,Category-Concentrated
+CUST00717,22,9,8750.06,Grocery,74.68,2,2,2,6,Potentially Inactive
+CUST02140,36,5,8749.1,Electronics,63.12,2,1,2,5,Potentially Inactive
+CUST00495,14,9,8740.61,Beauty & Personal Care,42.16,3,2,2,7,Standard
+CUST01909,79,5,8722.66,Home & Kitchen,66.07,1,1,2,4,Potentially Inactive
+CUST02093,18,12,8710.26,Grocery,60.69,3,2,2,7,Category-Concentrated
+CUST00916,137,3,8699.33,Home & Kitchen,100.0,1,1,2,4,Potentially Inactive
+CUST00215,215,7,8690.15,Apparel,55.22,1,2,2,5,Potentially Inactive
+CUST02223,6,16,8674.06,Books & Media,60.68,4,3,2,9,Category-Concentrated
+CUST01387,25,4,8666.71,Electronics,59.51,2,1,2,5,Potentially Inactive
+CUST00181,69,4,8657.66,Electronics,47.16,1,1,2,4,Potentially Inactive
+CUST01142,6,8,8634.15,Home & Kitchen,83.28,4,2,2,8,Category-Concentrated
+CUST01992,26,7,8631.41,Grocery,30.76,2,2,2,6,Potentially Inactive
+CUST00383,200,5,8630.84,Home & Kitchen,40.34,1,1,2,4,Potentially Inactive
+CUST00743,57,7,8622.47,Home & Kitchen,70.58,1,2,2,5,Potentially Inactive
+CUST00834,21,12,8621.25,Grocery,53.9,3,2,2,7,Standard
+CUST00433,176,6,8616.69,Electronics,60.49,1,1,2,4,Potentially Inactive
+CUST00370,18,8,8616.64,Sports & Outdoors,49.47,3,2,2,7,Standard
+CUST00884,48,15,8604.74,Grocery,78.07,2,3,2,7,Category-Concentrated
+CUST01548,3,9,8596.03,Beauty & Personal Care,39.31,5,2,2,9,Standard
+CUST02193,6,8,8593.4,Sports & Outdoors,42.61,4,2,2,8,Standard
+CUST01195,66,7,8592.12,Electronics,43.58,1,2,2,5,Potentially Inactive
+CUST01538,3,6,8584.21,Grocery,60.07,5,1,2,8,Category-Concentrated
+CUST00481,53,14,8580.64,Grocery,86.24,2,2,2,6,Potentially Inactive
+CUST02279,39,10,8558.47,Grocery,61.71,2,2,2,6,Potentially Inactive
+CUST01465,27,7,8553.16,Electronics,45.81,2,2,2,6,Potentially Inactive
+CUST02487,68,7,8519.67,Home & Kitchen,78.64,1,2,2,5,Potentially Inactive
+CUST01169,68,10,8513.96,Apparel,57.52,1,2,2,5,Potentially Inactive
+CUST02214,10,13,8507.02,Books & Media,56.29,3,2,2,7,Standard
+CUST01043,8,10,8500.79,Grocery,51.62,4,2,2,8,Standard
+CUST00078,15,4,8498.74,Electronics,79.58,3,1,2,6,Category-Concentrated
+CUST00421,65,7,8472.0,Electronics,69.65,1,2,2,5,Potentially Inactive
+CUST01385,195,2,8461.74,Electronics,100.0,1,1,2,4,Potentially Inactive
+CUST00257,36,5,8449.11,Electronics,56.06,2,1,2,5,Potentially Inactive
+CUST01910,38,6,8414.87,Electronics,52.69,2,1,2,5,Potentially Inactive
+CUST01643,41,14,8396.34,Grocery,70.28,2,3,2,7,Category-Concentrated
+CUST00949,21,7,8364.87,Apparel,37.36,2,2,2,6,Potentially Inactive
+CUST00061,24,9,8356.09,Sports & Outdoors,46.87,2,2,2,6,Potentially Inactive
+CUST00948,79,4,8356.09,Electronics,47.38,1,1,2,4,Potentially Inactive
+CUST01626,3,6,8343.04,Sports & Outdoors,79.78,5,1,2,8,Category-Concentrated
+CUST02236,6,8,8336.19,Electronics,44.88,4,2,2,8,Standard
+CUST01373,129,13,8334.04,Grocery,64.29,1,2,2,5,Potentially Inactive
+CUST00532,22,6,8319.66,Home & Kitchen,77.99,2,1,2,5,Potentially Inactive
+CUST00021,22,3,8308.34,Electronics,71.14,2,1,2,5,Potentially Inactive
+CUST00480,19,15,8287.96,Books & Media,63.59,3,3,2,8,Category-Concentrated
+CUST01996,119,6,8284.88,Home & Kitchen,60.29,1,1,2,4,Potentially Inactive
+CUST02430,57,7,8281.2,Home & Kitchen,42.95,1,2,2,5,Potentially Inactive
+CUST00201,70,6,8270.13,Apparel,72.57,1,1,2,4,Potentially Inactive
+CUST01098,13,9,8255.44,Grocery,39.55,3,2,2,7,Standard
+CUST00563,108,7,8232.79,Sports & Outdoors,54.77,1,2,2,5,Potentially Inactive
+CUST01560,11,9,8231.32,Beauty & Personal Care,32.12,3,2,2,7,Standard
+CUST01682,26,7,8164.89,Apparel,59.18,2,2,2,6,Potentially Inactive
+CUST01924,46,10,8103.71,Apparel,47.07,2,2,2,6,Potentially Inactive
+CUST02472,38,11,8076.21,Grocery,74.98,2,2,2,6,Potentially Inactive
+CUST01377,136,7,8029.65,Apparel,49.09,1,2,2,5,Potentially Inactive
+CUST01656,6,13,8026.27,Beauty & Personal Care,78.14,4,2,2,8,Category-Concentrated
+CUST01983,109,8,8022.88,Electronics,33.22,1,2,2,5,Potentially Inactive
+CUST00807,14,7,8021.01,Beauty & Personal Care,46.18,3,2,2,7,Standard
+CUST01856,32,4,8017.59,Sports & Outdoors,100.0,2,1,2,5,Potentially Inactive
+CUST01981,49,9,8012.96,Home & Kitchen,45.24,2,2,2,6,Potentially Inactive
+CUST00013,36,15,7979.81,Grocery,97.89,2,3,2,7,Category-Concentrated
+CUST00990,168,6,7973.33,Home & Kitchen,41.03,1,1,2,4,Potentially Inactive
+CUST01056,107,8,7941.65,Home & Kitchen,48.61,1,2,2,5,Potentially Inactive
+CUST00787,103,9,7937.76,Grocery,48.57,1,2,2,5,Potentially Inactive
+CUST01539,1,4,7936.39,Home & Kitchen,100.0,5,1,2,8,Category-Concentrated
+CUST01203,50,9,7890.33,Apparel,58.78,2,2,2,6,Potentially Inactive
+CUST01398,235,2,7869.94,Electronics,100.0,1,1,1,3,Potentially Inactive
+CUST00393,34,10,7861.02,Grocery,79.43,2,2,1,5,Potentially Inactive
+CUST00871,15,6,7821.55,Home & Kitchen,47.94,3,1,1,5,Standard
+CUST01302,43,10,7782.01,Grocery,57.95,2,2,1,5,Potentially Inactive
+CUST01320,17,6,7748.6,Home & Kitchen,61.02,3,1,1,5,Category-Concentrated
+CUST00177,13,14,7720.48,Grocery,92.1,3,3,1,7,Category-Concentrated
+CUST00003,115,7,7704.59,Home & Kitchen,50.59,1,2,1,4,Potentially Inactive
+CUST01333,135,11,7690.59,Beauty & Personal Care,100.0,1,2,1,4,Potentially Inactive
+CUST00715,44,7,7671.76,Apparel,64.02,2,2,1,5,Potentially Inactive
+CUST02288,25,7,7661.22,Sports & Outdoors,34.16,2,2,1,5,Potentially Inactive
+CUST00843,62,9,7653.91,Grocery,65.47,1,2,1,4,Potentially Inactive
+CUST00543,11,6,7625.89,Apparel,34.71,3,1,1,5,Standard
+CUST00861,14,7,7605.75,Home & Kitchen,62.91,3,2,1,6,Category-Concentrated
+CUST01817,23,7,7597.07,Home & Kitchen,80.38,2,2,1,5,Potentially Inactive
+CUST00522,1,13,7596.48,Grocery,91.85,5,2,1,8,Category-Concentrated
+CUST00540,22,8,7553.86,Electronics,46.03,2,2,1,5,Potentially Inactive
+CUST01120,7,10,7545.04,Grocery,53.07,4,2,1,7,Standard
+CUST00459,36,4,7532.68,Electronics,67.89,2,1,1,4,Potentially Inactive
+CUST00471,34,10,7468.83,Grocery,73.21,2,2,1,5,Potentially Inactive
+CUST01226,252,6,7423.22,Apparel,79.83,1,1,1,3,Potentially Inactive
+CUST00056,8,8,7383.53,Apparel,66.09,4,2,1,7,Category-Concentrated
+CUST00158,2,6,7382.03,Apparel,57.91,5,1,1,7,Standard
+CUST00461,8,8,7381.36,Beauty & Personal Care,78.15,4,2,1,7,Category-Concentrated
+CUST01806,175,5,7341.75,Electronics,41.87,1,1,1,3,Potentially Inactive
+CUST00911,25,7,7331.08,Sports & Outdoors,35.87,2,2,1,5,Potentially Inactive
+CUST01831,126,11,7301.19,Grocery,91.75,1,2,1,4,Potentially Inactive
+CUST00612,194,6,7291.95,Apparel,88.65,1,1,1,3,Potentially Inactive
+CUST01694,20,6,7275.08,Apparel,64.17,3,2,1,6,Category-Concentrated
+CUST00194,115,4,7263.08,Electronics,95.23,1,1,1,3,Potentially Inactive
+CUST00331,9,6,7211.07,Sports & Outdoors,92.93,4,2,1,7,Category-Concentrated
+CUST00434,16,6,7169.27,Grocery,39.41,3,2,1,6,Standard
+CUST00627,68,3,7135.08,Electronics,68.82,1,1,1,3,Potentially Inactive
+CUST02462,6,6,7091.71,Home & Kitchen,43.54,4,1,1,6,Standard
+CUST01565,136,8,7086.55,Apparel,74.92,1,2,1,4,Potentially Inactive
+CUST00567,34,10,7060.46,Beauty & Personal Care,59.13,2,2,1,5,Potentially Inactive
+CUST01563,32,4,7052.59,Electronics,80.19,2,1,1,4,Potentially Inactive
+CUST01359,45,5,7035.98,Home & Kitchen,59.85,2,1,1,4,Potentially Inactive
+CUST00783,43,14,7035.46,Books & Media,79.95,2,2,1,5,Potentially Inactive
+CUST01378,50,5,7031.73,Sports & Outdoors,58.63,2,1,1,4,Potentially Inactive
+CUST02126,4,9,7019.12,Grocery,61.9,5,2,1,8,Category-Concentrated
+CUST00712,135,7,7008.33,Sports & Outdoors,57.9,1,2,1,4,Potentially Inactive
+CUST02036,13,3,7002.71,Home & Kitchen,65.52,3,1,1,5,Category-Concentrated
+CUST02181,40,8,6994.46,Apparel,70.13,2,2,1,5,Potentially Inactive
+CUST02267,97,5,6980.9,Home & Kitchen,90.87,1,1,1,3,Potentially Inactive
+CUST02275,5,6,6975.46,Home & Kitchen,49.53,4,1,1,6,Standard
+CUST02089,11,10,6951.44,Grocery,72.34,3,2,1,6,Category-Concentrated
+CUST00468,17,3,6945.85,Electronics,100.0,3,1,1,5,Category-Concentrated
+CUST00508,33,3,6908.86,Electronics,94.44,2,1,1,4,Potentially Inactive
+CUST00824,71,9,6905.56,Home & Kitchen,36.87,1,2,1,4,Potentially Inactive
+CUST00081,11,8,6892.24,Apparel,57.32,3,2,1,6,Standard
+CUST01395,93,6,6882.75,Apparel,63.44,1,2,1,4,Potentially Inactive
+CUST02151,7,6,6880.84,Electronics,39.67,4,2,1,7,Standard
+CUST02300,65,6,6842.68,Home & Kitchen,48.05,1,1,1,3,Potentially Inactive
+CUST01778,48,9,6840.24,Grocery,63.24,2,2,1,5,Potentially Inactive
+CUST00387,27,5,6808.61,Apparel,46.25,2,1,1,4,Potentially Inactive
+CUST00004,124,7,6793.85,Books & Media,30.73,1,2,1,4,Potentially Inactive
+CUST02148,298,2,6789.15,Electronics,100.0,1,1,1,3,Potentially Inactive
+CUST01469,94,4,6728.8,Apparel,73.39,1,1,1,3,Potentially Inactive
+CUST00080,44,2,6728.79,Electronics,74.53,2,1,1,4,Potentially Inactive
+CUST01623,145,7,6725.39,Grocery,54.19,1,2,1,4,Potentially Inactive
+CUST01903,164,5,6677.2,Electronics,64.77,1,1,1,3,Potentially Inactive
+CUST02183,20,6,6649.69,Home & Kitchen,53.55,3,2,1,6,Standard
+CUST01241,101,7,6646.5,Apparel,38.03,1,2,1,4,Potentially Inactive
+CUST02378,52,12,6643.81,Books & Media,85.65,2,2,1,5,Potentially Inactive
+CUST00118,153,7,6639.01,Electronics,45.68,1,2,1,4,Potentially Inactive
+CUST00640,1,6,6614.78,Home & Kitchen,53.45,5,1,1,7,Standard
+CUST01112,5,12,6606.28,Books & Media,49.85,4,2,1,7,Standard
+CUST02386,55,6,6601.73,Electronics,35.37,1,2,1,4,Potentially Inactive
+CUST01088,56,8,6587.87,Beauty & Personal Care,42.85,1,2,1,4,Potentially Inactive
+CUST02187,42,6,6554.52,Apparel,71.35,2,2,1,5,Potentially Inactive
+CUST00179,37,6,6525.27,Apparel,80.76,2,1,1,4,Potentially Inactive
+CUST00604,6,6,6482.11,Electronics,47.91,4,1,1,6,Standard
+CUST02452,97,8,6472.5,Grocery,51.58,1,2,1,4,Potentially Inactive
+CUST01805,67,6,6459.34,Home & Kitchen,62.37,1,1,1,3,Potentially Inactive
+CUST01258,84,9,6449.96,Beauty & Personal Care,57.49,1,2,1,4,Potentially Inactive
+CUST02269,96,9,6447.29,Apparel,53.4,1,2,1,4,Potentially Inactive
+CUST00343,24,7,6446.32,Beauty & Personal Care,52.94,2,2,1,5,Potentially Inactive
+CUST02132,54,5,6432.26,Apparel,93.76,2,1,1,4,Potentially Inactive
+CUST00947,1,5,6431.95,Home & Kitchen,81.03,5,1,1,7,Category-Concentrated
+CUST00011,33,11,6428.97,Grocery,73.12,2,2,1,5,Potentially Inactive
+CUST00528,105,1,6414.38,Electronics,100.0,1,1,1,3,Potentially Inactive
+CUST01745,99,5,6391.88,Electronics,45.16,1,1,1,3,Potentially Inactive
+CUST00087,112,7,6360.94,Apparel,75.72,1,2,1,4,Potentially Inactive
+CUST01876,10,6,6342.65,Apparel,53.12,3,2,1,6,Standard
+CUST00857,34,7,6335.04,Grocery,47.5,2,2,1,5,Potentially Inactive
+CUST00380,10,8,6315.45,Beauty & Personal Care,58.12,4,2,1,7,Standard
+CUST00549,17,6,6297.38,Home & Kitchen,91.72,3,1,1,5,Category-Concentrated
+CUST00875,19,8,6282.97,Sports & Outdoors,42.02,3,2,1,6,Standard
+CUST01970,9,11,6269.24,Books & Media,37.64,4,2,1,7,Standard
+CUST00606,73,6,6248.58,Home & Kitchen,84.19,1,1,1,3,Potentially Inactive
+CUST02232,76,6,6246.91,Beauty & Personal Care,72.4,1,2,1,4,Potentially Inactive
+CUST00779,143,10,6227.09,Grocery,69.81,1,2,1,4,Potentially Inactive
+CUST01854,128,3,6222.0,Electronics,52.23,1,1,1,3,Potentially Inactive
+CUST01711,129,6,6205.46,Electronics,35.09,1,1,1,3,Potentially Inactive
+CUST02167,125,4,6172.71,Home & Kitchen,88.47,1,1,1,3,Potentially Inactive
+CUST00862,163,4,6130.97,Home & Kitchen,42.31,1,1,1,3,Potentially Inactive
+CUST00799,87,5,6100.13,Apparel,70.73,1,1,1,3,Potentially Inactive
+CUST02196,44,4,6056.36,Electronics,64.8,2,1,1,4,Potentially Inactive
+CUST00326,1,6,6056.28,Apparel,44.22,5,1,1,7,Standard
+CUST00639,49,5,6053.74,Sports & Outdoors,49.97,2,1,1,4,Potentially Inactive
+CUST00453,1,5,6030.15,Apparel,75.7,5,1,1,7,Category-Concentrated
+CUST01181,81,4,6002.64,Home & Kitchen,71.24,1,1,1,3,Potentially Inactive
+CUST00466,81,4,5932.97,Beauty & Personal Care,36.08,1,1,1,3,Potentially Inactive
+CUST02106,209,4,5926.32,Home & Kitchen,64.78,1,1,1,3,Potentially Inactive
+CUST01706,232,4,5897.68,Sports & Outdoors,100.0,1,1,1,3,Potentially Inactive
+CUST00641,19,7,5874.5,Grocery,53.83,3,2,1,6,Standard
+CUST01234,279,4,5858.44,Electronics,79.83,1,1,1,3,Potentially Inactive
+CUST00043,70,3,5857.85,Electronics,82.46,1,1,1,3,Potentially Inactive
+CUST02051,52,5,5851.42,Home & Kitchen,100.0,2,1,1,4,Potentially Inactive
+CUST01066,186,2,5848.1,Home & Kitchen,100.0,1,1,1,3,Potentially Inactive
+CUST01042,25,5,5824.35,Electronics,49.96,2,1,1,4,Potentially Inactive
+CUST02404,4,9,5810.96,Grocery,61.42,5,2,1,8,Category-Concentrated
+CUST01794,118,5,5807.54,Apparel,43.55,1,1,1,3,Potentially Inactive
+CUST02144,42,11,5793.0,Books & Media,49.51,2,2,1,5,Potentially Inactive
+CUST01545,78,5,5712.7,Apparel,95.38,1,1,1,3,Potentially Inactive
+CUST01219,35,6,5651.86,Home & Kitchen,57.77,2,2,1,5,Potentially Inactive
+CUST00637,8,8,5644.56,Grocery,76.83,4,2,1,7,Category-Concentrated
+CUST02273,66,6,5628.09,Electronics,43.76,1,1,1,3,Potentially Inactive
+CUST00092,52,5,5615.54,Apparel,91.79,2,1,1,4,Potentially Inactive
+CUST00667,103,7,5595.38,Beauty & Personal Care,63.55,1,2,1,4,Potentially Inactive
+CUST01104,54,8,5594.0,Beauty & Personal Care,61.79,2,2,1,5,Potentially Inactive
+CUST00704,63,7,5591.28,Home & Kitchen,49.12,1,2,1,4,Potentially Inactive
+CUST01025,33,6,5584.03,Electronics,40.06,2,1,1,4,Potentially Inactive
+CUST00318,117,8,5565.7,Beauty & Personal Care,46.58,1,2,1,4,Potentially Inactive
+CUST00935,10,7,5546.42,Apparel,43.03,3,2,1,6,Standard
+CUST02101,22,8,5532.11,Grocery,46.04,2,2,1,5,Potentially Inactive
+CUST01677,75,6,5520.36,Apparel,69.27,1,2,1,4,Potentially Inactive
+CUST02333,152,3,5505.27,Electronics,86.25,1,1,1,3,Potentially Inactive
+CUST01747,111,5,5503.23,Apparel,93.12,1,1,1,3,Potentially Inactive
+CUST00298,55,6,5499.77,Home & Kitchen,49.26,1,2,1,4,Potentially Inactive
+CUST01603,20,5,5491.0,Home & Kitchen,58.85,3,1,1,5,Standard
+CUST01870,3,6,5483.66,Home & Kitchen,73.36,5,1,1,7,Category-Concentrated
+CUST01299,36,9,5476.1,Grocery,47.29,2,2,1,5,Potentially Inactive
+CUST00575,47,6,5462.71,Apparel,39.59,2,1,1,4,Potentially Inactive
+CUST01166,42,7,5440.4,Apparel,50.21,2,2,1,5,Potentially Inactive
+CUST01681,77,4,5439.77,Sports & Outdoors,44.44,1,1,1,3,Potentially Inactive
+CUST00139,106,8,5411.81,Apparel,76.32,1,2,1,4,Potentially Inactive
+CUST01782,45,6,5411.08,Apparel,51.61,2,1,1,4,Potentially Inactive
+CUST01648,35,6,5404.79,Grocery,81.18,2,1,1,4,Potentially Inactive
+CUST01143,48,3,5388.62,Home & Kitchen,72.87,2,1,1,4,Potentially Inactive
+CUST02345,50,5,5385.73,Apparel,69.38,2,1,1,4,Potentially Inactive
+CUST01099,33,7,5362.32,Home & Kitchen,39.42,2,2,1,5,Potentially Inactive
+CUST01061,148,2,5357.67,Electronics,100.0,1,1,1,3,Potentially Inactive
+CUST00186,164,4,5343.35,Home & Kitchen,60.4,1,1,1,3,Potentially Inactive
+CUST00185,96,3,5315.29,Apparel,74.13,1,1,1,3,Potentially Inactive
+CUST02092,17,4,5307.97,Apparel,77.93,3,1,1,5,Category-Concentrated
+CUST00191,17,1,5300.6,Electronics,100.0,3,1,1,5,Category-Concentrated
+CUST01612,20,6,5300.47,Apparel,52.24,3,2,1,6,Standard
+CUST01737,297,6,5245.36,Home & Kitchen,47.19,1,1,1,3,Potentially Inactive
+CUST01716,17,6,5232.19,Grocery,59.12,3,1,1,5,Standard
+CUST02402,111,5,5228.83,Home & Kitchen,38.76,1,1,1,3,Potentially Inactive
+CUST01451,2,5,5225.26,Apparel,74.21,5,1,1,7,Category-Concentrated
+CUST01436,187,1,5223.51,Electronics,100.0,1,1,1,3,Potentially Inactive
+CUST02337,52,7,5211.21,Home & Kitchen,54.54,2,2,1,5,Potentially Inactive
+CUST02010,99,3,5185.28,Apparel,40.65,1,1,1,3,Potentially Inactive
+CUST01586,32,3,5176.19,Apparel,100.0,2,1,1,4,Potentially Inactive
+CUST01106,9,4,5171.9,Grocery,47.88,4,1,1,6,Standard
+CUST01702,259,1,5161.78,Home & Kitchen,100.0,1,1,1,3,Potentially Inactive
+CUST00922,62,6,5161.57,Apparel,81.46,1,1,1,3,Potentially Inactive
+CUST00156,115,6,5112.18,Grocery,31.52,1,1,1,3,Potentially Inactive
+CUST00014,70,4,5093.05,Electronics,53.88,1,1,1,3,Potentially Inactive
+CUST02392,54,9,5073.37,Grocery,82.17,2,2,1,5,Potentially Inactive
+CUST00054,39,5,5059.74,Apparel,83.49,2,1,1,4,Potentially Inactive
+CUST01596,45,7,5050.06,Grocery,39.09,2,2,1,5,Potentially Inactive
+CUST01144,116,6,5030.43,Grocery,44.1,1,2,1,4,Potentially Inactive
+CUST01186,283,4,5017.64,Sports & Outdoors,58.2,1,1,1,3,Potentially Inactive
+CUST01577,49,4,4998.77,Electronics,59.62,2,1,1,4,Potentially Inactive
+CUST00007,154,5,4981.43,Electronics,57.26,1,1,1,3,Potentially Inactive
+CUST02375,2,10,4979.33,Books & Media,79.1,5,2,1,8,Category-Concentrated
+CUST01005,20,9,4973.85,Grocery,83.64,3,2,1,6,Category-Concentrated
+CUST01048,162,3,4973.0,Apparel,65.36,1,1,1,3,Potentially Inactive
+CUST00896,79,4,4944.25,Home & Kitchen,53.5,1,1,1,3,Potentially Inactive
+CUST01753,49,5,4941.74,Sports & Outdoors,90.2,2,1,1,4,Potentially Inactive
+CUST00842,28,5,4927.16,Apparel,62.62,2,1,1,4,Potentially Inactive
+CUST01256,11,6,4899.45,Home & Kitchen,38.24,3,2,1,6,Standard
+CUST00518,26,5,4890.47,Apparel,87.12,2,1,1,4,Potentially Inactive
+CUST00463,62,2,4888.07,Electronics,100.0,1,1,1,3,Potentially Inactive
+CUST00236,44,5,4883.37,Apparel,66.23,2,1,1,4,Potentially Inactive
+CUST01420,80,2,4881.88,Electronics,100.0,1,1,1,3,Potentially Inactive
+CUST01409,9,6,4873.46,Grocery,58.16,4,2,1,7,Standard
+CUST01701,14,1,4827.25,Electronics,100.0,3,1,1,5,Category-Concentrated
+CUST00418,169,5,4774.88,Electronics,68.66,1,1,1,3,Potentially Inactive
+CUST00835,71,5,4767.93,Apparel,61.56,1,1,1,3,Potentially Inactive
+CUST01086,86,3,4763.27,Electronics,68.69,1,1,1,3,Potentially Inactive
+CUST00982,15,11,4762.88,Grocery,89.5,3,2,1,6,Category-Concentrated
+CUST00334,55,3,4757.09,Apparel,89.73,1,1,1,3,Potentially Inactive
+CUST01556,23,5,4738.65,Apparel,47.82,2,1,1,4,Potentially Inactive
+CUST00408,25,6,4688.87,Grocery,45.96,2,1,1,4,Potentially Inactive
+CUST00750,23,5,4687.19,Grocery,84.54,2,1,1,4,Potentially Inactive
+CUST01844,427,3,4662.52,Apparel,100.0,1,1,1,3,Potentially Inactive
+CUST00180,8,3,4660.5,Electronics,64.65,4,1,1,6,Category-Concentrated
+CUST01791,15,5,4589.59,Apparel,69.37,3,1,1,5,Category-Concentrated
+CUST02262,95,2,4586.8,Electronics,100.0,1,1,1,3,Potentially Inactive
+CUST01023,56,2,4572.39,Home & Kitchen,100.0,1,1,1,3,Potentially Inactive
+CUST00876,103,4,4558.1,Electronics,48.85,1,1,1,3,Potentially Inactive
+CUST01249,71,2,4551.75,Electronics,73.6,1,1,1,3,Potentially Inactive
+CUST01167,94,6,4531.28,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST00506,3,4,4520.46,Sports & Outdoors,62.26,5,1,1,7,Category-Concentrated
+CUST02074,65,3,4518.44,Home & Kitchen,84.13,1,1,1,3,Potentially Inactive
+CUST02411,86,5,4499.49,Apparel,39.09,1,1,1,3,Potentially Inactive
+CUST00008,315,4,4482.64,Home & Kitchen,87.15,1,1,1,3,Potentially Inactive
+CUST01968,283,1,4444.83,Electronics,100.0,1,1,1,3,Potentially Inactive
+CUST01979,45,7,4425.71,Grocery,70.94,2,2,1,5,Potentially Inactive
+CUST01601,168,2,4364.83,Sports & Outdoors,100.0,1,1,1,3,Potentially Inactive
+CUST02491,196,3,4352.58,Home & Kitchen,100.0,1,1,1,3,Potentially Inactive
+CUST02103,43,7,4343.93,Grocery,100.0,2,2,1,5,Potentially Inactive
+CUST02343,43,4,4342.21,Apparel,37.18,2,1,1,4,Potentially Inactive
+CUST01804,105,3,4333.69,Apparel,100.0,1,1,1,3,Potentially Inactive
+CUST01945,59,4,4320.5,Home & Kitchen,39.68,1,1,1,3,Potentially Inactive
+CUST00299,36,5,4304.91,Sports & Outdoors,45.58,2,1,1,4,Potentially Inactive
+CUST00214,36,5,4296.76,Home & Kitchen,51.11,2,1,1,4,Potentially Inactive
+CUST02225,72,4,4291.07,Apparel,44.06,1,1,1,3,Potentially Inactive
+CUST01027,103,2,4288.26,Electronics,100.0,1,1,1,3,Potentially Inactive
+CUST00168,74,4,4274.25,Home & Kitchen,89.5,1,1,1,3,Potentially Inactive
+CUST01190,251,3,4251.86,Electronics,66.56,1,1,1,3,Potentially Inactive
+CUST00707,4,4,4241.75,Apparel,46.8,5,1,1,7,Standard
+CUST00327,34,5,4229.98,Apparel,44.51,2,1,1,4,Potentially Inactive
+CUST01103,145,5,4229.37,Apparel,81.45,1,1,1,3,Potentially Inactive
+CUST00426,2,6,4223.57,Grocery,63.05,5,1,1,7,Category-Concentrated
+CUST00780,4,6,4220.12,Apparel,57.46,4,1,1,6,Standard
+CUST01303,44,6,4164.17,Beauty & Personal Care,86.48,2,2,1,5,Potentially Inactive
+CUST00597,33,3,4160.35,Apparel,100.0,2,1,1,4,Potentially Inactive
+CUST02381,199,7,4148.3,Beauty & Personal Care,100.0,1,2,1,4,Potentially Inactive
+CUST02004,79,4,4143.29,Sports & Outdoors,77.38,1,1,1,3,Potentially Inactive
+CUST01497,276,4,4090.99,Home & Kitchen,63.78,1,1,1,3,Potentially Inactive
+CUST02352,64,5,4031.05,Home & Kitchen,48.5,1,1,1,3,Potentially Inactive
+CUST01453,4,4,4024.21,Electronics,49.55,5,1,1,7,Standard
+CUST00325,58,6,4017.86,Grocery,50.85,1,1,1,3,Potentially Inactive
+CUST00605,202,1,4003.92,Electronics,100.0,1,1,1,3,Potentially Inactive
+CUST02485,18,4,3980.35,Electronics,46.15,3,1,1,5,Standard
+CUST01361,39,5,3952.59,Beauty & Personal Care,91.25,2,1,1,4,Potentially Inactive
+CUST01022,64,5,3940.62,Apparel,68.87,1,1,1,3,Potentially Inactive
+CUST00609,25,5,3918.46,Grocery,56.39,2,1,1,4,Potentially Inactive
+CUST00388,133,2,3905.56,Sports & Outdoors,100.0,1,1,1,3,Potentially Inactive
+CUST01163,96,5,3885.94,Home & Kitchen,60.45,1,1,1,3,Potentially Inactive
+CUST01934,54,5,3861.11,Grocery,100.0,2,1,1,4,Potentially Inactive
+CUST00646,23,4,3860.16,Apparel,52.17,2,1,1,4,Potentially Inactive
+CUST01951,346,1,3836.76,Home & Kitchen,100.0,1,1,1,3,Potentially Inactive
+CUST01665,186,2,3823.52,Home & Kitchen,100.0,1,1,1,3,Potentially Inactive
+CUST00406,139,2,3821.36,Home & Kitchen,100.0,1,1,1,3,Potentially Inactive
+CUST01760,57,4,3742.9,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST02085,71,3,3734.64,Home & Kitchen,87.22,1,1,1,3,Potentially Inactive
+CUST00957,50,4,3733.6,Apparel,66.19,2,1,1,4,Potentially Inactive
+CUST00053,38,5,3725.67,Grocery,53.7,2,1,1,4,Potentially Inactive
+CUST01663,1,4,3701.53,Apparel,89.29,5,1,1,7,Category-Concentrated
+CUST00345,9,6,3684.1,Apparel,46.71,4,2,1,7,Standard
+CUST01579,338,1,3674.02,Home & Kitchen,100.0,1,1,1,3,Potentially Inactive
+CUST00642,255,3,3672.35,Apparel,79.8,1,1,1,3,Potentially Inactive
+CUST02274,12,3,3663.49,Sports & Outdoors,94.68,3,1,1,5,Category-Concentrated
+CUST00202,4,3,3640.82,Beauty & Personal Care,100.0,5,1,1,7,Category-Concentrated
+CUST00132,125,2,3638.72,Home & Kitchen,100.0,1,1,1,3,Potentially Inactive
+CUST02027,27,3,3630.92,Home & Kitchen,65.8,2,1,1,4,Potentially Inactive
+CUST02257,202,2,3612.65,Apparel,100.0,1,1,1,3,Potentially Inactive
+CUST02405,12,5,3577.83,Apparel,71.32,3,1,1,5,Category-Concentrated
+CUST01372,153,2,3574.17,Home & Kitchen,100.0,1,1,1,3,Potentially Inactive
+CUST01641,50,6,3573.61,Grocery,87.99,2,1,1,4,Potentially Inactive
+CUST00527,313,1,3567.81,Home & Kitchen,100.0,1,1,1,3,Potentially Inactive
+CUST01407,164,2,3564.69,Apparel,100.0,1,1,1,3,Potentially Inactive
+CUST02042,268,2,3559.29,Electronics,91.3,1,1,1,3,Potentially Inactive
+CUST02361,76,3,3552.4,Home & Kitchen,100.0,1,1,1,3,Potentially Inactive
+CUST02203,27,5,3548.38,Beauty & Personal Care,59.47,2,1,1,4,Potentially Inactive
+CUST01736,27,5,3546.52,Apparel,48.48,2,1,1,4,Potentially Inactive
+CUST01223,10,7,3535.72,Grocery,57.27,3,2,1,6,Standard
+CUST00242,54,7,3533.15,Books & Media,45.92,2,2,1,5,Potentially Inactive
+CUST00724,440,1,3532.08,Home & Kitchen,100.0,1,1,1,3,Potentially Inactive
+CUST02270,9,4,3530.32,Grocery,52.4,4,1,1,6,Standard
+CUST01345,52,2,3521.39,Home & Kitchen,100.0,2,1,1,4,Potentially Inactive
+CUST01352,43,6,3515.35,Grocery,62.65,2,2,1,5,Potentially Inactive
+CUST00939,147,3,3512.01,Electronics,43.76,1,1,1,3,Potentially Inactive
+CUST01673,202,2,3465.22,Home & Kitchen,100.0,1,1,1,3,Potentially Inactive
+CUST01580,19,2,3458.05,Home & Kitchen,68.12,3,1,1,5,Category-Concentrated
+CUST01557,88,2,3429.7,Home & Kitchen,100.0,1,1,1,3,Potentially Inactive
+CUST02143,40,6,3422.16,Grocery,100.0,2,1,1,4,Potentially Inactive
+CUST00928,17,6,3415.85,Grocery,100.0,3,1,1,5,Category-Concentrated
+CUST01115,188,2,3394.52,Home & Kitchen,100.0,1,1,1,3,Potentially Inactive
+CUST00361,111,2,3393.27,Apparel,100.0,1,1,1,3,Potentially Inactive
+CUST01615,13,4,3361.81,Home & Kitchen,70.12,3,1,1,5,Category-Concentrated
+CUST00692,25,6,3354.65,Books & Media,61.2,2,2,1,5,Potentially Inactive
+CUST00001,80,7,3318.21,Grocery,49.67,1,2,1,4,Potentially Inactive
+CUST00655,8,3,3291.37,Apparel,77.6,4,1,1,6,Category-Concentrated
+CUST01874,35,3,3281.94,Apparel,100.0,2,1,1,4,Potentially Inactive
+CUST00967,200,2,3265.87,Home & Kitchen,100.0,1,1,1,3,Potentially Inactive
+CUST02154,10,5,3253.78,Beauty & Personal Care,56.49,3,1,1,5,Standard
+CUST00829,172,5,3251.28,Apparel,58.43,1,1,1,3,Potentially Inactive
+CUST02141,162,4,3229.94,Beauty & Personal Care,58.08,1,1,1,3,Potentially Inactive
+CUST00930,51,5,3222.32,Beauty & Personal Care,87.0,2,1,1,4,Potentially Inactive
+CUST02083,15,4,3218.58,Apparel,35.36,3,1,1,5,Standard
+CUST00892,101,1,3213.49,Electronics,100.0,1,1,1,3,Potentially Inactive
+CUST00502,312,3,3208.9,Grocery,69.75,1,1,1,3,Potentially Inactive
+CUST01675,190,3,3194.46,Home & Kitchen,55.41,1,1,1,3,Potentially Inactive
+CUST01162,15,4,3164.25,Apparel,80.26,3,1,1,5,Category-Concentrated
+CUST01492,100,6,3159.04,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST00297,347,2,3156.42,Sports & Outdoors,100.0,1,1,1,3,Potentially Inactive
+CUST01489,1,4,3117.07,Sports & Outdoors,42.5,5,1,1,7,Standard
+CUST02235,9,6,3109.59,Grocery,74.27,4,1,1,6,Category-Concentrated
+CUST01733,11,3,3095.07,Sports & Outdoors,61.74,3,1,1,5,Category-Concentrated
+CUST02301,316,1,3080.74,Electronics,100.0,1,1,1,3,Potentially Inactive
+CUST00838,185,2,2992.91,Apparel,100.0,1,1,1,3,Potentially Inactive
+CUST00677,463,2,2992.42,Sports & Outdoors,100.0,1,1,1,3,Potentially Inactive
+CUST00439,24,2,2988.21,Home & Kitchen,87.68,2,1,1,4,Potentially Inactive
+CUST01918,15,4,2961.74,Grocery,100.0,3,1,1,5,Category-Concentrated
+CUST01121,73,3,2960.29,Apparel,100.0,1,1,1,3,Potentially Inactive
+CUST01271,129,2,2956.59,Apparel,100.0,1,1,1,3,Potentially Inactive
+CUST01478,204,1,2955.11,Home & Kitchen,100.0,1,1,1,3,Potentially Inactive
+CUST01032,82,3,2930.77,Grocery,61.3,1,1,1,3,Potentially Inactive
+CUST00382,327,1,2915.99,Electronics,100.0,1,1,1,3,Potentially Inactive
+CUST01829,314,1,2915.06,Electronics,100.0,1,1,1,3,Potentially Inactive
+CUST01720,208,4,2906.96,Apparel,66.23,1,1,1,3,Potentially Inactive
+CUST01212,18,5,2893.51,Grocery,60.25,3,1,1,5,Category-Concentrated
+CUST01638,343,4,2874.24,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST01774,33,7,2794.3,Grocery,87.19,2,2,1,5,Potentially Inactive
+CUST00256,106,5,2777.22,Beauty & Personal Care,76.78,1,1,1,3,Potentially Inactive
+CUST00905,263,1,2746.83,Apparel,100.0,1,1,1,3,Potentially Inactive
+CUST01917,77,2,2736.32,Electronics,91.19,1,1,1,3,Potentially Inactive
+CUST00262,73,5,2735.43,Beauty & Personal Care,84.73,1,1,1,3,Potentially Inactive
+CUST01515,210,5,2732.29,Grocery,57.46,1,1,1,3,Potentially Inactive
+CUST00531,42,4,2681.01,Grocery,70.91,2,1,1,4,Potentially Inactive
+CUST00295,96,5,2668.58,Grocery,71.46,1,1,1,3,Potentially Inactive
+CUST00789,77,4,2617.83,Apparel,42.34,1,1,1,3,Potentially Inactive
+CUST01413,137,5,2615.61,Grocery,84.73,1,1,1,3,Potentially Inactive
+CUST01384,7,2,2600.34,Beauty & Personal Care,100.0,4,1,1,6,Category-Concentrated
+CUST00801,101,2,2586.85,Electronics,83.06,1,1,1,3,Potentially Inactive
+CUST01524,65,3,2583.1,Apparel,86.5,1,1,1,3,Potentially Inactive
+CUST00182,12,4,2574.53,Grocery,73.8,3,1,1,5,Category-Concentrated
+CUST02297,131,4,2571.87,Apparel,60.2,1,1,1,3,Potentially Inactive
+CUST01049,42,4,2570.18,Grocery,71.28,2,1,1,4,Potentially Inactive
+CUST02425,15,2,2564.98,Home & Kitchen,100.0,3,1,1,5,Category-Concentrated
+CUST00430,210,3,2554.72,Books & Media,54.36,1,1,1,3,Potentially Inactive
+CUST00653,125,3,2471.79,Grocery,53.14,1,1,1,3,Potentially Inactive
+CUST00390,200,5,2459.06,Grocery,58.47,1,1,1,3,Potentially Inactive
+CUST01339,127,3,2432.16,Grocery,76.51,1,1,1,3,Potentially Inactive
+CUST00965,322,1,2425.89,Apparel,100.0,1,1,1,3,Potentially Inactive
+CUST01257,195,3,2396.03,Beauty & Personal Care,74.23,1,1,1,3,Potentially Inactive
+CUST02107,183,2,2376.26,Sports & Outdoors,100.0,1,1,1,3,Potentially Inactive
+CUST02165,206,3,2348.85,Electronics,58.77,1,1,1,3,Potentially Inactive
+CUST02396,233,1,2306.42,Home & Kitchen,100.0,1,1,1,3,Potentially Inactive
+CUST00105,58,5,2296.81,Grocery,76.76,1,1,1,3,Potentially Inactive
+CUST00983,129,4,2296.62,Grocery,65.81,1,1,1,3,Potentially Inactive
+CUST02377,105,4,2289.22,Sports & Outdoors,61.69,1,1,1,3,Potentially Inactive
+CUST01956,191,1,2260.58,Apparel,100.0,1,1,1,3,Potentially Inactive
+CUST01744,192,2,2258.39,Home & Kitchen,100.0,1,1,1,3,Potentially Inactive
+CUST00045,78,6,2254.43,Grocery,100.0,1,2,1,4,Potentially Inactive
+CUST00411,28,5,2245.67,Beauty & Personal Care,60.91,2,1,1,4,Potentially Inactive
+CUST01955,389,2,2244.88,Apparel,100.0,1,1,1,3,Potentially Inactive
+CUST00224,114,2,2224.49,Apparel,100.0,1,1,1,3,Potentially Inactive
+CUST00955,27,2,2175.67,Beauty & Personal Care,100.0,2,1,1,4,Potentially Inactive
+CUST00117,20,2,2175.22,Apparel,69.15,3,1,1,5,Category-Concentrated
+CUST01051,179,3,2165.41,Beauty & Personal Care,44.75,1,1,1,3,Potentially Inactive
+CUST01788,108,4,2121.85,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST01619,308,3,2107.99,Beauty & Personal Care,100.0,1,1,1,3,Potentially Inactive
+CUST00854,97,2,2081.25,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST02311,68,3,2068.19,Apparel,100.0,1,1,1,3,Potentially Inactive
+CUST00993,74,3,2065.85,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST00219,401,2,2014.69,Apparel,100.0,1,1,1,3,Potentially Inactive
+CUST01057,33,1,1985.17,Home & Kitchen,100.0,2,1,1,4,Potentially Inactive
+CUST01604,38,2,1908.55,Home & Kitchen,62.67,2,1,1,4,Potentially Inactive
+CUST01285,111,2,1893.98,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST00405,130,1,1875.95,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST02068,96,4,1861.94,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST00457,295,2,1860.83,Beauty & Personal Care,100.0,1,1,1,3,Potentially Inactive
+CUST01502,156,2,1849.24,Apparel,100.0,1,1,1,3,Potentially Inactive
+CUST02200,252,3,1842.41,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST01700,8,3,1812.33,Grocery,100.0,4,1,1,6,Category-Concentrated
+CUST01459,219,2,1809.09,Apparel,100.0,1,1,1,3,Potentially Inactive
+CUST01074,84,4,1790.07,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST01564,66,2,1780.3,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST02045,68,1,1777.16,Home & Kitchen,100.0,1,1,1,3,Potentially Inactive
+CUST00713,110,2,1771.15,Electronics,58.02,1,1,1,3,Potentially Inactive
+CUST01723,121,4,1768.47,Grocery,60.23,1,1,1,3,Potentially Inactive
+CUST01839,66,3,1766.51,Grocery,50.27,1,1,1,3,Potentially Inactive
+CUST01131,201,2,1745.42,Beauty & Personal Care,100.0,1,1,1,3,Potentially Inactive
+CUST01719,210,1,1743.14,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST00320,121,3,1737.07,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST01640,216,4,1730.96,Beauty & Personal Care,44.71,1,1,1,3,Potentially Inactive
+CUST01021,98,3,1706.21,Apparel,58.73,1,1,1,3,Potentially Inactive
+CUST01264,111,3,1656.14,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST01266,17,4,1652.23,Books & Media,44.33,3,1,1,5,Standard
+CUST00420,58,2,1643.24,Beauty & Personal Care,100.0,1,1,1,3,Potentially Inactive
+CUST01875,277,2,1636.49,Apparel,100.0,1,1,1,3,Potentially Inactive
+CUST00265,188,2,1617.19,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST01832,140,2,1592.29,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST01795,183,2,1561.21,Sports & Outdoors,100.0,1,1,1,3,Potentially Inactive
+CUST01176,4,4,1533.29,Grocery,100.0,5,1,1,7,Category-Concentrated
+CUST00668,105,2,1525.58,Beauty & Personal Care,100.0,1,1,1,3,Potentially Inactive
+CUST02436,198,1,1505.56,Electronics,100.0,1,1,1,3,Potentially Inactive
+CUST02040,233,1,1472.41,Apparel,100.0,1,1,1,3,Potentially Inactive
+CUST01389,155,1,1471.88,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST01440,328,2,1470.55,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST01447,17,3,1463.34,Grocery,100.0,3,1,1,5,Category-Concentrated
+CUST01148,133,3,1440.43,Home & Kitchen,50.42,1,1,1,3,Potentially Inactive
+CUST01034,160,1,1437.79,Apparel,100.0,1,1,1,3,Potentially Inactive
+CUST01731,76,1,1430.16,Apparel,100.0,1,1,1,3,Potentially Inactive
+CUST00137,397,2,1422.99,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST01412,63,2,1397.57,Beauty & Personal Care,100.0,1,1,1,3,Potentially Inactive
+CUST00765,37,1,1378.57,Home & Kitchen,100.0,2,1,1,4,Potentially Inactive
+CUST00986,431,1,1364.11,Apparel,100.0,1,1,1,3,Potentially Inactive
+CUST01068,70,3,1350.22,Grocery,50.26,1,1,1,3,Potentially Inactive
+CUST00541,101,2,1341.61,Sports & Outdoors,100.0,1,1,1,3,Potentially Inactive
+CUST02292,84,3,1317.07,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST00368,280,1,1312.81,Home & Kitchen,100.0,1,1,1,3,Potentially Inactive
+CUST00625,252,1,1299.16,Sports & Outdoors,100.0,1,1,1,3,Potentially Inactive
+CUST00688,168,1,1299.08,Books & Media,100.0,1,1,1,3,Potentially Inactive
+CUST02182,290,1,1283.9,Sports & Outdoors,100.0,1,1,1,3,Potentially Inactive
+CUST01920,122,2,1272.4,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST00554,330,1,1230.73,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST00934,255,2,1205.18,Grocery,55.78,1,1,1,3,Potentially Inactive
+CUST00032,346,2,1189.17,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST02302,57,3,1141.47,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST01523,35,3,1123.56,Grocery,62.51,2,1,1,4,Potentially Inactive
+CUST00443,481,1,1118.21,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST02234,176,3,1109.56,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST02356,290,3,1104.84,Grocery,71.03,1,1,1,3,Potentially Inactive
+CUST01873,163,2,1101.12,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST02218,292,1,1094.97,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST02219,320,1,1085.17,Apparel,100.0,1,1,1,3,Potentially Inactive
+CUST01130,290,1,1081.74,Beauty & Personal Care,100.0,1,1,1,3,Potentially Inactive
+CUST01160,106,2,1043.69,Beauty & Personal Care,100.0,1,1,1,3,Potentially Inactive
+CUST01085,410,1,1040.49,Apparel,100.0,1,1,1,3,Potentially Inactive
+CUST01471,125,2,1007.63,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST00711,49,1,1006.04,Sports & Outdoors,100.0,2,1,1,4,Potentially Inactive
+CUST02104,369,2,1005.23,Beauty & Personal Care,100.0,1,1,1,3,Potentially Inactive
+CUST01670,275,2,1004.76,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST01667,160,2,998.47,Books & Media,100.0,1,1,1,3,Potentially Inactive
+CUST01561,87,1,974.76,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST00342,178,2,971.2,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST01989,213,2,914.06,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST01862,250,1,897.04,Apparel,100.0,1,1,1,3,Potentially Inactive
+CUST00981,452,1,894.08,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST01950,197,1,882.21,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST00503,123,1,877.45,Beauty & Personal Care,100.0,1,1,1,3,Potentially Inactive
+CUST01867,279,1,871.33,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST01375,105,1,852.49,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST00585,18,1,840.54,Beauty & Personal Care,100.0,3,1,1,5,Category-Concentrated
+CUST01410,1,2,840.53,Grocery,59.16,5,1,1,7,Standard
+CUST01286,197,2,837.45,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST02387,344,1,818.66,Beauty & Personal Care,100.0,1,1,1,3,Potentially Inactive
+CUST02180,2,1,768.76,Sports & Outdoors,100.0,5,1,1,7,Category-Concentrated
+CUST02428,280,2,747.8,Grocery,50.8,1,1,1,3,Potentially Inactive
+CUST02037,296,1,736.35,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST01312,233,2,725.43,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST00512,326,1,723.81,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST01852,240,1,712.81,Beauty & Personal Care,100.0,1,1,1,3,Potentially Inactive
+CUST00403,21,2,691.23,Grocery,73.55,2,1,1,4,Potentially Inactive
+CUST02480,94,2,689.19,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST01789,315,2,688.65,Beauty & Personal Care,100.0,1,1,1,3,Potentially Inactive
+CUST02420,381,1,651.14,Apparel,100.0,1,1,1,3,Potentially Inactive
+CUST00296,375,1,649.91,Apparel,100.0,1,1,1,3,Potentially Inactive
+CUST02255,86,1,649.3,Beauty & Personal Care,100.0,1,1,1,3,Potentially Inactive
+CUST00293,293,1,647.74,Books & Media,100.0,1,1,1,3,Potentially Inactive
+CUST00100,97,1,620.29,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST01593,357,1,606.33,Books & Media,100.0,1,1,1,3,Potentially Inactive
+CUST02291,102,1,596.19,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST00937,127,1,591.39,Beauty & Personal Care,100.0,1,1,1,3,Potentially Inactive
+CUST02284,353,1,543.05,Beauty & Personal Care,100.0,1,1,1,3,Potentially Inactive
+CUST01083,292,1,541.96,Books & Media,100.0,1,1,1,3,Potentially Inactive
+CUST01635,232,1,524.11,Beauty & Personal Care,100.0,1,1,1,3,Potentially Inactive
+CUST01193,311,1,512.93,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST00162,301,1,495.32,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST01986,200,1,476.78,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST01316,7,1,470.89,Grocery,100.0,4,1,1,6,Category-Concentrated
+CUST00617,138,1,462.01,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST02320,174,1,447.47,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST00999,116,1,444.43,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST00170,162,1,443.1,Beauty & Personal Care,100.0,1,1,1,3,Potentially Inactive
+CUST00631,135,1,438.3,Books & Media,100.0,1,1,1,3,Potentially Inactive
+CUST01431,230,1,430.22,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST01863,280,1,422.43,Books & Media,100.0,1,1,1,3,Potentially Inactive
+CUST02095,245,1,420.55,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST00850,82,1,412.29,Books & Media,100.0,1,1,1,3,Potentially Inactive
+CUST01174,237,1,411.03,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST00913,18,1,391.29,Grocery,100.0,3,1,1,5,Category-Concentrated
+CUST00340,235,1,389.08,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST01518,372,1,361.94,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST02441,441,1,355.33,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST01084,347,1,346.96,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST01082,267,1,298.12,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST01414,97,1,280.13,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST01109,388,1,274.92,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST00159,71,1,273.91,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST00614,178,1,234.95,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST02211,53,1,234.05,Grocery,100.0,2,1,1,4,Potentially Inactive
+CUST01310,315,1,206.54,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST00995,83,1,170.18,Grocery,100.0,1,1,1,3,Potentially Inactive
+CUST00883,468,1,162.75,Books & Media,100.0,1,1,1,3,Potentially Inactive

@@ -1,0 +1,6 @@
+rfm_segment,num_customers,pct_of_customers,avg_monetary,avg_frequency,avg_recency_days,segment_total_spend,pct_of_total_spend
+High-Value,348,14.39,138368.85,48.14,4.1,48152358.5,45.25
+Standard,604,24.97,31455.27,20.79,13.4,18998984.2,17.85
+Category-Concentrated,602,24.89,31225.9,17.08,17.2,18797989.4,17.67
+Frequent Buyer,170,7.03,85063.1,40.32,13.0,14460726.43,13.59
+Potentially Inactive,695,28.73,8636.32,5.82,110.6,6002240.47,5.64
